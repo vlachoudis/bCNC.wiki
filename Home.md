@@ -1,7 +1,7 @@
 Welcome to the bCNC wiki!
 =========================
 
-![bCNC screenshot](https://github.com/vlachoudis/bCNC/blob/master/bCNC.png)
+![bCNC screenshot](https://github.com/vlachoudis/bCNC/blob/master/screenshots/bCNC.png)
 
 # Contents
 - [Configuration](Configuration)
