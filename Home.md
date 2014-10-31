@@ -1,5 +1,5 @@
 Welcome to the bCNC wiki!
 
 # Contents
-[Installation]
+(Configuration)[Configuration]
 
