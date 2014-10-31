@@ -12,3 +12,6 @@ Note: Keyboard jogging works only when the Canvas is selected or any non-editabl
 **&lt;-&gt;** or **&lt;_&gt;** Decrease step by one unit (=current decade)<br>
 **&lt;*&gt;** Multiply step by x10<br>
 **&lt;/&gt;** Divide step by /10<br>
+
+### Mouse
+**&lt;Control&gt;** + **&lt;Shift&gt;** + **&lt;Left Mouse Button&gt;** on the canvas moves gantry to the hit location
