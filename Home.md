@@ -10,6 +10,7 @@ Welcome to the bCNC wiki!
 - [Workspaces](WorkSpaces)
 - [Auto Level](AutoLevel)
 - [Editor](Editor)
-- [Command Line][CommandLine]
+- [Pendant Web remote control](Pendant)
+- [Command Line](CommandLine)
 
 
