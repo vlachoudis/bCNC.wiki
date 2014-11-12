@@ -15,37 +15,36 @@ The sections that maybe need to be modified are:
    ; 1 to start automatically the pendant web server
 
 [CNC]
+- units = 0
+   ; 0=mm, 1=inches
 
-; 0=mm, 1=inches
-units = 0
+- acceleration_x = 25<br>
+  acceleration_y = 25<br>
+  acceleration_z = 50<br>
+  ; acceleration in units/s^2 for time calculation
 
-; acceleration in units/s^2 for time calculation
-acceleration_x = 25
-acceleration_y = 25
-acceleration_z = 50
+- feedmax_x = 3000<br>
+  feedmax_y = 3000<br>
+  feedmax_z = 2000<br>
+  ; maximum feed rates in units/min for time calculation
 
-; maximum feed rates in units/min for time calculation
-feedmax_x = 3000
-feedmax_y = 3000
-feedmax_z = 2000
+- travel_x = 200<br>
+- travel_y = 200<br>
+- travel_z = 100<br>
+  ; maximum travel of your machine in the three axes
 
-; maximum travel of your machine in the three axes
-travel_x = 200
-travel_y = 200
-travel_z = 100
+-  round = 4
+   ; rounding accuracy in decimal digits .dddd
 
-; rounding accuracy in decimal digits
-round = 4
+- accuracy = 0.1
+  ; accuracy of displaying arcs (maximum allowed sagita)
 
-; accuracy of displaying arcs (maximum allowed sagita)
-accuracy = 0.1
+- startup = G90
+  ; startup g-code to send to machine before executing any program
 
-; startup g-code to send to machine before executing any program
-startup = G90
+- safe_z = 3
+  ; safe z height on free moves
 
-; safe z height on free moves
-safe_z = 3
-
-; spindle maximum/minimum in rpm/min
-spindlemax = 12000
-spindlemin = 0
+- spindlemin = 0<br>
+  spindlemax = 12000<br>
+  ; spindle maximum/minimum in rpm/min
