@@ -24,3 +24,7 @@ relative to this X/Y location.<br>
   - G2/G3 commands will be converted to multi-line segments (unfortunately). The precision
     of the conversion is controlled in the [Configuration](Configuration) with the variable
     accuracy.
+
+***Note*** Probing information can be saved/recall from a file. Menu->File->probe.<br>
+If exists a file with the same filename as the g-code and with an extension .probe it will
+automatically be loaded. _This can be dangerous if it is done by mistake!_
