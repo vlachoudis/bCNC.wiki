@@ -5,12 +5,12 @@ Welcome to the bCNC wiki!
 
 # Contents
 - [Configuration](Configuration)
-- [Connecting](Connecting)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/serial.gif)[Connecting](Connecting)
 - [Jogging](Jogging)
-- [Workspaces](WorkSpaces)
-- [Auto Level](AutoLevel)
-- [Editor](Editor)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/axes.gif)[Workspaces](WorkSpaces)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/measure.gif)[Probe/Auto Level](AutoLevel)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/edit.gif)[Editor](Editor)
 - [Pendant Web remote control](Pendant)
-- [Command Line](CommandLine)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/terminal.gif)[Command Line](CommandLine)
 
 
