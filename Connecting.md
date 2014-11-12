@@ -1,1 +1,1 @@
-- Please configure in the port/baud rate as described in the [Configure](Configure) section
+- Please configure in the port/baud rate as described in the [Configuration](Configuration) section
