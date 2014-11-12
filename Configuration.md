@@ -1,5 +1,3 @@
-Configuration
-
 For the moment there is no graphical interface to modify the configuration, it will be created one once in the future.
 
 The easiest way is first to launch bCNC and close it. The first time it will create a clone
@@ -8,43 +6,43 @@ of the bCNC.ini in your $HOME directory as $HOME/.bCNC
 Open with a text editor the .bCNC and modify it according to your CNC machine setup.
 The sections that maybe need to be modified are:
 ***
-[Connection]
+*[Connection]*
 - baud = 115200
 - port = /dev/ttyACM0
 - pendant = 0/1
-   ; 1 to start automatically the pendant web server
+   ***; 1 to start automatically the pendant web server***
 
-[CNC]
+*[CNC]*
 - units = 0
-   ; 0=mm, 1=inches
+   ***; 0=mm, 1=inches***
 
 - acceleration_x = 25<br>
   acceleration_y = 25<br>
   acceleration_z = 50<br>
-  ; acceleration in units/s^2 for time calculation
+  ***; acceleration in units/s^2 for time calculation***
 
 - feedmax_x = 3000<br>
   feedmax_y = 3000<br>
   feedmax_z = 2000<br>
-  ; maximum feed rates in units/min for time calculation
+  ***; maximum feed rates in units/min for time calculation***
 
 - travel_x = 200<br>
 - travel_y = 200<br>
 - travel_z = 100<br>
-  ; maximum travel of your machine in the three axes
+  ***; maximum travel of your machine in the three axes***
 
 -  round = 4
-   ; rounding accuracy in decimal digits .dddd
+   ***; rounding accuracy in decimal digits .dddd***
 
 - accuracy = 0.1
-  ; accuracy of displaying arcs (maximum allowed sagita)
+  ***; accuracy of displaying arcs (maximum allowed sagita)***
 
 - startup = G90
-  ; startup g-code to send to machine before executing any program
+  ***; startup g-code to send to machine before executing any program***
 
 - safe_z = 3
-  ; safe z height on free moves
+  ***; safe z height on free moves***
 
 - spindlemin = 0<br>
   spindlemax = 12000<br>
-  ; spindle maximum/minimum in rpm/min
+  ***; spindle maximum/minimum in rpm/min***
