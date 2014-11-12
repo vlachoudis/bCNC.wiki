@@ -1,0 +1,1 @@
+- Please configure in the port/baud rate as described in the [Configure](Configure) section
