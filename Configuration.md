@@ -7,13 +7,15 @@ of the bCNC.ini in your $HOME directory as $HOME/.bCNC
 
 Open with a text editor the .bCNC and modify it according to your CNC machine setup.
 The sections that maybe need to be modified are:
-
+***
 [Connection]
-baud = 115200
-port = /dev/ttyACM0
-pendant = 0/1                  ; 1 to start automatically the pendant web server
+- baud = 115200
+- port = /dev/ttyACM0
+- pendant = 0/1
+   ; 1 to start automatically the pendant web server
 
 [CNC]
+
 ; 0=mm, 1=inches
 units = 0
 
