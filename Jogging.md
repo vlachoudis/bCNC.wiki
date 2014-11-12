@@ -14,4 +14,7 @@ Note: Keyboard jogging works only when the Canvas is selected or any non-editabl
 **&lt;/&gt;** Divide step by /10<br>
 
 ### Mouse
-**&lt;Control&gt;** + **&lt;Shift&gt;** + **&lt;Left Mouse Button&gt;** on the canvas moves gantry to the hit location
+**&lt;Control&gt;** + **&lt;Shift&gt;** + **&lt;Left Mouse Button&gt;** on the canvas moves gantry to the hit location **Be careful**
+
+### Command line
+Enter directly a ***G0 X## Y## Z##*** in the command line to move to the desired location
