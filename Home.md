@@ -10,7 +10,7 @@ Welcome to the bCNC wiki!
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/axes.gif) [Workspaces](WorkSpaces)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/measure.gif) [Probe/Auto Level](AutoLevel)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/edit.gif) [Editor](Editor)
-- [Pendant Web remote control](Pendant)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/empty.gif) [Pendant Web remote control](Pendant)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/terminal.gif) [Command Line](CommandLine)
 
 
