@@ -1,1 +1,2 @@
 - Please configure in the port/baud rate as described in the [Configuration](Configuration) section
+- Start ***bCNC*** and press the ***Open*** button
