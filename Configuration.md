@@ -11,6 +11,9 @@ The sections that maybe need to be modified are:
 - port = /dev/ttyACM0
 - pendant = 0/1
    ***; 1 to start automatically the pendant web server***
+- pendantport = 8080
+   ;specify the port where bCNC will listen for browser
+- openserial = 0/1 ; allow to automatically open serial connection to grbl upon startup
 
 *[CNC]*
 - units = 0
