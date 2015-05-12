@@ -1,4 +1,4 @@
-The ***Probe*** tab provides:
+The ***WCS*** tab provides:
 - an easy way to use the probe function of Grbl
 - z mapping of a desired area for possible deformation in the z, and to compensate during the milling process, very useful for PCB milling when errors of a few microns can destroy the board.
 
