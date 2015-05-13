@@ -4,8 +4,8 @@ Welcome to the bCNC wiki!
 ![bCNC screenshot](https://github.com/vlachoudis/bCNC/blob/master/screenshots/bCNC.png)
 
 # Contents
-- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/config.gif) [Configuration](Configuration)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/serial.gif) [Connecting](Connecting)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/config.gif) [Configuration](Configuration)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/hand.gif) [Jogging](Jogging)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/axes.gif) [WCS/Workspaces](WorkSpaces)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/measure.gif) [Probe/Auto Level](AutoLevel)
