@@ -4,10 +4,12 @@
 - Press the ![Open](https://github.com/vlachoudis/bCNC/blob/master/icons/serial.gif)
   ***Open*** button (this operation can be automated by setting openserial=1 in [Configuration](Configuration) file)
 
-- Once connected the status will display ***Locked***
+- Once connected the status will display ***Locked*** use the ![Unlock] (https://github.com/vlachoudis/bCNC/blob/master/icons/unlock.gif) ***unlock*** button to move grbl to an idle state.
 
 - Click on the ![Terminal](https://github.com/vlachoudis/bCNC/blob/master/icons/terminal.gif)
   ***Terminal*** tab to see the welcome message of Grbl or any possible error messages
+
+- Now you're ready to do some work, **load** a gcode file, use some of the **tools** to create, or **modify** something using the integrated [Editor](Editor).
 
 
 
