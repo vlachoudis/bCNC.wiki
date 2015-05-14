@@ -12,5 +12,15 @@ Accessing pendant from external network involve configuring your router by port 
 ### Using pendant
 After page loaded you'll see some familiar buttons and with the same functionality of the usual interface. Enjoy the progress of your work comfortably away.
 
-## Configuring
+### Configuring
 You can stop running pendant or specify a different listening port using the [Configuration](Configuration) file.
+
+###Under the hood
+Pendant works thanks a local web server created by bCNC. It also accepts a couple of special requests:  
+**/send?cmd=xxx** as something being typed from the command line  
+**/send?gcode=xxx** send gcode directly to the machine, multiple lines with %0D  
+**/state** return the position and state of the machine as json  
+**/config** returns the rpmmax of the spindle  
+**/icon?name** serve any icon name.gif file from the icons folder  
+**/** return the index.html  
+
