@@ -48,4 +48,8 @@ The sections that maybe need to be modified are:
 
 - spindlemin = 0<br>
   spindlemax = 12000<br>
+
   ***; spindle maximum/minimum in rpm/min***
+
+*** 
+**From version 0.4 parameters equals to default ones will not be present in user configuration file. So it's normal to have some some sections missing from your file.**
