@@ -26,6 +26,7 @@ relative to this X/Y location.<br>
     accuracy.
 
 ***Note***
+
 1. Probing information can be saved/recall from a file. Menu->File->probe.<br>
 2. If exists a file with the same filename as the g-code and with an extension .probe it will
 automatically be loaded. ***This can be dangerous if it is done by mistake!***
