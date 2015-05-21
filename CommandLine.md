@@ -4,7 +4,7 @@ Command line accept **MDI** commands (example: G1 X## Y## F##) but also some rea
 
 For example **ABOUT** shows information "about" bCNC. The **asterix** in the documentation below means that you can JUST type **ABO** or **ABOU** to make bCNC understand the right command.  
 Some commands accepts arguments that you should give separated by space, in the documentations parameters are inside [square brackets].  
-All commands are **not** case sensitives.  
+All commands are **not** case sensitive.  
 
 + ABO*UT:
 Surprise! It shows the about box.
