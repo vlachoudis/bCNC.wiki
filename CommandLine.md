@@ -33,6 +33,9 @@ Surprise! It shows the about box.
 
 + HOLE: ???
 
++ IM*PORT <filename>: import filename with gcode or dxf at cursor location
+		# or at the end of the file
+
 + INK*SCAPE: remove uneccessary Z motion as a result of inkscape gcodetools
 
 + ISO1: switch to ISO1 projection
