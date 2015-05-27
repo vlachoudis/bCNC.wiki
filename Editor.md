@@ -30,6 +30,6 @@ You can insert new line int the Gcode program selecting the line and using the m
 
 then edit the new line and enjoy the result in main window:
 
-<img src="https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/Editor_11.PNG">
+<img src="https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/Editor_12.PNG">
 
 Editor support **Undo [Ctrl-Z]** and **Redo [Ctrl-Y]** so feel free to try to write and modify Gcode files. Save them to new file or overwrite original ones.
