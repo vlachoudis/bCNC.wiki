@@ -1,8 +1,8 @@
 Welcome to the bCNC wiki!
 =========================
 
-![bCNC screenshot](https://github.com/vlachoudis/bCNC/blob/master/screenshots/bCNC.png)
-
+![bCNC screenshot](https://github.com/vlachoudis/bCNC/doc/Screenshots/bCNC.png)
+https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Connecting.PNG
 # Contents
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/serial.gif) [Connecting](Connecting)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/config.gif) [Configuration](Configuration)
