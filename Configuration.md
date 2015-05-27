@@ -15,7 +15,8 @@ The sections that maybe need to be modified are:
    ;specify the port where bCNC will listen for browser
 - openserial = 0/1 ; allow to automatically open serial connection to grbl upon startup
 
-*[CNC]*
+*[CNC]*  
+_(CNC section is also modifiable from Tools Tab in bCNC software)_
 - units = 0
    ***; 0=mm, 1=inches***
 
@@ -32,7 +33,9 @@ The sections that maybe need to be modified are:
 - travel_x = 200<br>
 - travel_y = 200<br>
 - travel_z = 100<br>
-  ***; maximum travel of your machine in the three axes***
+  ***; maximum travel of your machine in the three axes***  
+_These values will define the WorkArea int the main canvas (enabled/disable from View-->WorkArea)  
+Be aware: for historical reasons  values are always referenced from top/right corner even if your home switch position is in the bottom/left corner._
 
 -  round = 4
    ***; rounding accuracy in decimal digits .dddd***
@@ -52,4 +55,4 @@ The sections that maybe need to be modified are:
   ***; spindle maximum/minimum in rpm/min***
 
 *** 
-**From version 0.4 parameters equals to default ones will not be present in user configuration file. So it's normal to have some some sections missing from your file.**
+**From version 0.4 parameters equal to default will not be present in user configuration file. So it's common have some sections missing from your file.**
