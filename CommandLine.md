@@ -31,7 +31,7 @@ Surprise! It shows the about box.
 
 + HOME: perform a homing cycle
 
-+ HOLE: ???
++ HOLE: create a hole
 
 + IM*PORT <filename>: import filename with gcode or dxf at cursor location
 		# or at the end of the file
