@@ -14,4 +14,8 @@ Welcome to the bCNC wiki!
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/start.gif) [Pendant Web remote control](Pendant)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/terminal.gif) [Command Line](CommandLine)
 
+=========================
+### Installation
+- [Requirements](Requirements)
+- List of successful [OS](OS) installations
 
