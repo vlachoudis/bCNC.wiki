@@ -11,6 +11,7 @@ I'm using an old VGA monitor so i have to use the VGA output and I followed the 
 To do so you need two accesories:
 
 **1. The "A20-VGA-CABLE" to connect the monitor**
+
 **2. The "USB-Serial-Cable-F"**
 
 You have to connect the "USB-Serial-Cable-F" at the required pins (UART0) the instructions say:
