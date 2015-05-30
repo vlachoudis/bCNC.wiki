@@ -3,18 +3,20 @@ It work on this platform:
 
 ## Preparation
 
-Using the **Olimex official  Debian Wheezy image** (Tested with the A20_OLinuxino_Micro_debian_34_90_release_10.torrent on the site).
+You can order the SD card with the preinstalled **Olimex official  Debian Wheezy image (rel 10)**
 
-After writing the image on the SD card you should do some tweaking as  as stated on the site _"The default SD card setup is made with settings for HDMI 720p/60H"_
+Or you can download and write the same image on a  SD card as described in the above link, around the mid of the page (it is a long page and there you will find all the information you need)  
+
+## VGA Output
+
+_"The default SD card setup is made with settings for HDMI 720p/60H"_ so if you want to use a VGA monitor you have to use the board VGA output (the cheap "A20-VGA-CABLE" is needed or you can DIY it with the appropriated connectors) and follow the instructions under the FAQ: _"How to change HDMI, VGA and LCD resolutions in the official Debian image?"_ to set the resolution, and/or the preferred display type (The board  could use HDMI, VGA and even a dedicated LCD attached to a dedicated connector on the board)
+
+## Connecting to the board
 
 
-I'm using an old VGA monitor so i have to use the VGA output and I followed the instruction on the above page at the FAQ: _"How to change HDMI, VGA and LCD resolutions in the official Debian image?"_ and set your resolution, or preferred display (it can use the HDMI and even a dedicated LCD attached to the board)
+To do so you have to connect to the board using some other method as described in:
 
-To do so you need two accesories:
-
-**1. The "A20-VGA-CABLE" to connect the monitor**
-
-**2. The "USB-Serial-Cable-F"**
+**I don't have neither serial cable, nor HDMI monitor. I also can't access the local Ethernet network. Can I somehow access the board anyway?**
 
 You have to connect the "USB-Serial-Cable-F" at the required pins (UART0) the instructions say:
 
