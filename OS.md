@@ -1,4 +1,4 @@
-Here a list of successful running configuration, and special requirements:
+Here a list of working configurations and special requirements for operating.
 
 ### Linux
 
@@ -15,7 +15,13 @@ Raspberry Pi
 
   
 ### Windows 
-Generally download or clone the repository to your system, then run bCNC.bat  
+Usually python is missing from Windows, so you need to install [python](https://www.python.org/downloads/), choose between version 2 or 3, bCNC works on both.  
+Install also [pyserial](https://pypi.python.org/pypi/pyserial), use the correct installer for the same version of your python installation.  
+[Download](https://github.com/vlachoudis/bCNC/archive/master.zip) or clone the repository to your system.  
+If downloaded as zip file, extract it to a preferred location,  
+run **bCNC.bat**  
 
-- Windows XP SP3 + Python 2.7
-- Windows 7 + Python 2.7
+| OS| Python | Notes |
+|:-------------:|----|----|
+| Windows XP SP3 | 2.7.5 |  |
+| Windows 7 | 2.7 |  |
