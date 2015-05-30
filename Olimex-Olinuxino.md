@@ -3,24 +3,26 @@ It work on this platform:
 
 ## Preparation
 
-You can order the SD card with the preinstalled **Olimex official  Debian Wheezy image (rel 10)**
+You can order the SD card with the **Olimex official  Debian Wheezy image (rel 10)**
 
 Or you can download and write the same image on a  SD card as described in the above link, around the mid of the page (it is a long page and there you will find all the information you need)  
 
 ## VGA Output
 
-_"The default SD card setup is made with settings for HDMI 720p/60H"_ so if you want to use a VGA monitor you have to use the board VGA output (the cheap "A20-VGA-CABLE" is needed or you can DIY it with the appropriated connectors) and follow the instructions under the FAQ: _"How to change HDMI, VGA and LCD resolutions in the official Debian image?"_ to set the resolution, and/or the preferred display type (The board  could use HDMI, VGA and even a dedicated LCD attached to a dedicated connector on the board)
+_"The default SD card setup is made with settings for HDMI 720p/60H"_ so if you want to use a VGA monitor you have to:
+
+* use the board VGA output (the cheap "A20-VGA-CABLE" is needed or you can DIY it with the appropriated connectors) 
+* follow the instructions under the FAQ: _"How to change HDMI, VGA and LCD resolutions in the official Debian image?"_ to set the resolution, and/or the preferred display type (The board  could use HDMI, VGA and even a dedicated LCD attached to a dedicated connector on the board)
+
+To do so you have to connect to the board in some manner.
 
 ## Connecting to the board
 
+Follow the direction in the **How To..**
 
-To do so you have to connect to the board using some other method as described in:
+* **I don't have neither serial cable, nor HDMI monitor. I also can't access the local Ethernet network. Can I somehow access the board anyway?**
 
-**I don't have neither serial cable, nor HDMI monitor. I also can't access the local Ethernet network. Can I somehow access the board anyway?**
-
-You have to connect the "USB-Serial-Cable-F" at the required pins (UART0) the instructions say:
-
-The RX line of the cable (GREEN wire) should go to TX line of the target board; the TX line of the cable (RED wire) should go to the RX line of the target board. The BLUE wire should go to the target's GND line.
+* Using the the [USB-Serial-Cable-F](https://www.olimex.com/Products/Components/Cables/USB-Serial-Cable/USB-Serial-Cable-F/) connected to the UART0,  The RX line of the cable (GREEN wire) should go to TX line of the target board; the TX line of the cable (RED wire) should go to the RX line of the target board. The BLUE wire should go to the target's GND line. 
 After you install the drivers the default terminal settings for the port associated with USB-SERIAL-CABLE-F are: 115200 baud, 8-N-1
 
 When you are connected with the board you are in a serial console and you can launch the command needed to install the required additional software (apt-get and friends) and to set the display resolution.
@@ -39,5 +41,4 @@ I have tested also some python G-code generators in the control box (an old comp
 
 
    
-
 
