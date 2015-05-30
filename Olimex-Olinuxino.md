@@ -35,7 +35,6 @@ I have installed also F-engrave and it work out of the box.
 
 I have tested also some python G-code generators in the control box (an old computer case with the Olinuxino, Arduino+one the GShield chinese clone, a 12V power supply for the logic, a 24V power supply for the stepper motors and some other stuff like filter capacitors and so on).
 
-I can't wait as bCNC implement a scripting functionality so i can use the control box to interactively control the machine (an eShapeoko 750x1000mm).
 
    
 
