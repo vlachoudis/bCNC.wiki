@@ -9,7 +9,7 @@ Here a list of working configurations and special requirements for operating.
 1. Setup a fresh Raspberry Pi image on an SD card and get it connected to the internet
  - Download the most recent Raspbian image from raspberrypi.org. Make sure to use their recommended methods to upload Raspbian to an SD card.
  - Connect to power, a monitor/TV, keyboard, and mouse. Do the standard setup of an RPi image, expanding the file system and setting it boot to the GUI.
- - **Optional:** Connect the RPi to the internet via Ethernet or using a Wifi dongle and GUI Wifi setup tool.
+ - **Optional:** Connect the RPi to the internet via Ethernet or using a Wifi dongle and GUI Wifi setup tool. If not, bCNC runs great as a stand-alone Grbl GUI!
 2. Load bCNC onto your Raspberry Pi!
  - If connected to the internet, open the RPi web browser and download bCNC from github. Unzip the downloaded file.
  - If not connected to the internet, you'll need to download bCNC onto a USB stick and copy it onto your RPi.
