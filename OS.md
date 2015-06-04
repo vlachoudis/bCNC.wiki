@@ -6,11 +6,18 @@ Here a list of working configurations and special requirements for operating.
 
   
 ### Raspberry Pi
-- Download and copy onto an SD card the most recent Raspbian image from raspberrypi.org  
-- Do the standard setup of an RPi image, expanding the file system and setting it boot to the GUI.
-- Connect the RPi to the internet via Ethernet or using a Wifi dongle and GUI Wifi setup tool.
-- Open the web browser and download bCNC from github. Unpack and run ./bCNC from the terminal in its unpacked directory.
- - On the RPi 2 (confirmed), all dependent libraries should already be part of the standard RPi image. On the RPi 1, you may need to update pyserial manually, if bCNC doesn't load and gives an error. To fix, install pip via `sudo apt-get install pip`, followed by `sudo pip install pyserial --upgrade`.
+1. Setup a fresh Raspberry Pi image on an SD card and get it connected to the internet
+ - Download the most recent Raspbian image from raspberrypi.org. Make sure to use their recommended methods to upload Raspbian to an SD card.
+ - Connect to power, a monitor/TV, keyboard, and mouse. Do the standard setup of an RPi image, expanding the file system and setting it boot to the GUI.
+ - **Optional:** Connect the RPi to the internet via Ethernet or using a Wifi dongle and GUI Wifi setup tool.
+2. Load bCNC onto your Raspberry Pi!
+ - If connected to the internet, open the RPi web browser and download bCNC from github. Unzip the downloaded file.
+ - If not connected to the internet, you'll need to download bCNC onto a USB stick and copy it onto your RPi.
+3. Run bCNC! 
+ - Simply run bCNC by clicking on the bCNC icon. When asked, it's recommended that you select `Execute from terminal` the first you run it to know if there are any problems. Or, you run it from terminal directly. That's it!
+
+All of the dependent libraries should already be part of the standard RPi image (confirmed on RPi 2). If bCNC doesn't load and gives a serial error, you may need to update pyserial manually. To fix, install pip via `sudo apt-get install pip`, followed by `sudo pip install pyserial --upgrade`. (You may want to run `sudo apt-get update` and `sudo apt-get upgrade` beforehand.)
+
 ***
 
 ###BananaPi
