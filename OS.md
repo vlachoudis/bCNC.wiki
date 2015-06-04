@@ -9,11 +9,8 @@ Here a list of working configurations and special requirements for operating.
 - Download and copy onto an SD card the most recent Raspbian image from raspberrypi.org  
 - Do the standard setup of an RPi image, expanding the file system and setting it boot to the GUI.
 - Connect the RPi to the internet via Ethernet or using a Wifi dongle and GUI Wifi setup tool.
-- Open terminal and run sudo apt-get update, followed by sudo apt-get upgrade (Not sure if this was necessary, It doesn't hurt to do it anyway though.)
-- Open the web browser and download bCNC from github. Unpack and run ./bCNC from the terminal in its unpacked directory. So, it turns out the RPi build of pyserial via apt-get was not compatible with bCNC and did not support the pyserial.tools() module.
-- To update pyserial, install pip via a sudo apt-get install pip.  
-Then installed a newer version of pyserial with sudo pip install pyserial --upgrade
-- Re-ran ./bCNC and it popped up on screen.
+- Open the web browser and download bCNC from github. Unpack and run ./bCNC from the terminal in its unpacked directory.
+ - On the RPi 2 (confirmed), all dependent libraries should already be part of the standard RPi image. On the RPi 1, you may need to update pyserial manually, if bCNC doesn't load and gives an error. To fix, install pip via `sudo apt-get install pip`, followed by `sudo pip install pyserial --upgrade`.
 ***
 
 ###BananaPi
