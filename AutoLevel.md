@@ -1,15 +1,15 @@
 The ***WCS*** tab provides:
-- [Work Coordinate Systems](http://www.shapeoko.com/wiki/index.php/G-Code#Using_the_Work_Coordinate_Systems) and TLO  
-- an easy way to use the probe function of Grbl  
-- z mapping of a desired area for possible deformation in the z, and to compensate during the milling process, very useful for PCB milling when errors of a few microns can destroy the board  
+- [Work Coordinate Systems](http://www.shapeoko.com/wiki/index.php/G-Code#Using_the_Work_Coordinate_Systems) and TLO  (Tool Length Offset)
+- An easy way to use the probe function of Grbl  
+- Z mapping of a desired area for possible deformation in the z, and to compensate during the milling process, very useful for PCB milling when errors of a few microns can destroy the board  
 
-###WCS
-**G54** to **G59** buttons switch between different coordinate system  
-**set** button force coordinate for not null values of X,Y and Z input box  
-**Zero** button force all coordinate to zero  
-**X=0**, **Y=0** and **Z=0** force specific axis reference to zero  
-**TLO set** button save Tool Offset as specify into input box  
-[**G28**, **G30**](http://www.shapeoko.com/wiki/index.php/G-Code#What_about_G28_and_G30.3F) and [**G92**](http://www.shapeoko.com/wiki/index.php/G-Code#What_about_G92.3F) send their relative commands to grbl  
+###WCS (Work Coordinate System)
+- **G54** to **G59** buttons switch between different coordinate system  
+- **set** button force coordinate for not null values of X,Y and Z input box  
+- **Zero** button force all coordinate to zero  
+- **X=0**, **Y=0** and **Z=0** force specific axis reference to zero  
+- **TLO set** button save Tool Offset as specify into input box  
+- [**G28**, **G30**](http://www.shapeoko.com/wiki/index.php/G-Code#What_about_G28_and_G30.3F) and [**G92**](http://www.shapeoko.com/wiki/index.php/G-Code#What_about_G92.3F) send their relative commands to grbl  
 
 ### Probe
  Just enter the 3 coordinates of the probe direction and click ***Probe***. Once the probe hits or the path is ended the probed coordinate (Machine coordinate) will be displayed
@@ -39,3 +39,9 @@ relative to this X/Y location.<br>
 1. Probing information can be saved/recall from a file. Menu->File->probe.<br>
 2. If exists a file with the same filename as the g-code and with an extension .probe it will
 automatically be loaded. ***This can be dangerous if it is done by mistake!***
+  
+
+***
+
+***External Reference***
+- A good post on [PCB-Milling](http://frankpiesik.org/2014/11/24/my-pcb-milling-toolchain/) experience using bCNC as autoleveler (courtesy of Frank Piesik)
