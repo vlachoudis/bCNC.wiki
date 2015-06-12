@@ -2,7 +2,7 @@
 
 My old handmade clamps needed a replacement, even though they served me quite well. They were made as a rectangular block of MDF 30x100mm, with a "rounded" piece of MDF glued on one side. The main difficulty was to clamp thin pieces of material (e.g. MDF of 3mm), since the height of the clamp was fixed it forced the clamp to bend too much and and sleeped away.
 
-(Old vs New)[https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/2015-04-03%2015.32.41.jpg?raw=true]
+![Old vs New](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/2015-04-03%2015.32.41.jpg)
 
 The idea was to make a new set of clamps using T-nuts and an inverse screw to adjust for the height of the material
 
@@ -11,7 +11,7 @@ I sketched something very quickly with [librecad](http://librecad.org). A rectan
 
 The hole of 6.5mm is to insert the Tnut for the inverted screw, M5 as well.
 
-[Image]Tnut
+![Tnut](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/Tnut.jpg)
 
 # Generating the gcode
 * Start the **bCNC** program an open the dxf file from the menu, or directly from the command line `$ bCNC MyClamps.dxf` 
