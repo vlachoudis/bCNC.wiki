@@ -9,14 +9,17 @@ The idea was to make a new set of clamps using T-nuts and an inverse screw to ad
 # Design
 I sketched something very quickly with [librecad](http://librecad.org). A rectangle of 30x100mm, with round edges, containing a slit in the middle of 70mm x 5.2mm and a hole of 6.5mm.The slit is for letting the top screw to move freely and adjust it to the right position. I am using *M5* screws, so I let some tolerances of .2mm that the screw can freely move. After constructing the clamps I would say that maybe a bit more wouldn't hurt e.g. 0.4mm tolerances.
 
+![LibreCad Screenshot](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/clamps_librecad.png)
+
 The hole of 6.5mm is to insert the Tnut for the inverted screw, M5 as well.
 
-![Tnut](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/Tnut.jpg)
+![Tnut](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/tnut.jpg)
 
 # Generating the gcode
 * Start the **bCNC** program an open the dxf file from the menu, or directly from the command line `$ bCNC MyClamps.dxf` 
 
 * Click on the Tools tab and select the proper EndMill (Bit) you are going to use. The first time there is nothing there so just click on [+] and add a new one. The most important parameter is the diameter
+![bCNC](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/bCNC%20settings.jpg)
 
 * Select the Material and modify it accordingly. For the MDF material with the 1 flute end mill I use 1200mm/min with DOC 1.5mm z step.
 
@@ -29,6 +32,8 @@ The hole of 6.5mm is to insert the Tnut for the inverted screw, M5 as well.
 * Set the proper endmill
 * Select the **outside** cut
 * Click on **Execute** on the bottom of the screen
+
+![Profile](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/bcnc-profile.jpg)
 
 Alternatively you could do from the command line, just typing the command
 `profile out`
@@ -43,6 +48,8 @@ Do the same with the internal *Inside* paths. Click [Control] to select both and
 * Click **Execute**  (or alternatively type the command `cut`)
 
 Selecting the ISO1 view you should have the cut paths like the following image
+
+![Profile](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/clamps-cut2.png)
 
 ***Important:*** Before sending to the machine you need to reorder the paths to cut the inner parts first. To do this go to the "Editor" tab select from the editor the path to be moved and move it up/down with the "Control-Up" or "Control-Down" keys.
 
