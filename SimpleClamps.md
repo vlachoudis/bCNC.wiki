@@ -51,26 +51,17 @@ Selecting the ISO1 view you should have the cut paths like the following image
 
 ![Profile](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/clamps-cut2.png)
 
-***Important:*** Before sending to the machine you need to reorder the paths to cut the inner parts first. To do this go to the "Editor" tab select from the editor the path to be moved and move it up/down with the "Control-Up" or "Control-Down" keys.
+***Important:*** Before sending to the machine you need to reorder the paths to cut the inner parts first. To do this go to the ***Editor*** tab select from the editor the path to be moved and move it up/down with the `Control-Up` or `Control-Down` keys.
 
 # Milling
 * Place the stock piece in the worksurface.
 * Run a homing cycle
-* Manually move the gantry to the desired zero location (either with the keys) or with the mouse (Control+Shift+Click) or type "g"antry key in the canvas and click with the mouse in a desired location. It works only with the X-Y,Y-Z,X-Z plots.
-* Set the 0 location on the "WCS" tab or by typing "set 0 0 0" on the command line. You could send one by one the axis by entering "set 0" for the X axis or
-    "set . 0" for the Y axis etc.
-* I typically use a paper to find the 0 on the Z direction and move the gantry with steps of 0.1mm until it touches the paper (you can no longer move the paper). Then I set 0.1mm as the Z coordinate "set . . 0.1", since the typical thickness of the paper I am using is 0.1mm.
+* Manually move the gantry to the desired zero location (either with the keys) or with the mouse (Control+Shift+Click) or type ***g***antry key in the canvas and click with the mouse in a desired location. It works only with the X-Y,Y-Z,X-Z plots.
+* Set the 0 location on the ***WCS*** tab or by typing `set 0 0 0` on the command line. You could send one by one the axis by entering `set 0` for the X axis or
+    `set . 0` for the Y axis etc.
+* I typically use a paper to find the 0 on the Z direction and move the gantry with steps of 0.1mm until it touches the paper (you can no longer move the paper). Then I set 0.1mm as the Z coordinate `set . . 0.1`, since the typical thickness of the paper I am using is 0.1mm.
 * Lift the gantry a bit 3-5mm
-* Click "Run". 
+* Click ***Run*** 
 
-Milling started cutting the 5th clamp
-
-Progress on the bCNC controller
-
-Clamp after polishing with a sand paper
-
-Inserting the Tnut with a hammer
-
-With the Tnut inserted
-
-New clamp (bottom) vs old one (top)
+![Final Clamp](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/2015-04-03%2019.03.15.jpg)
+Final Clamp
