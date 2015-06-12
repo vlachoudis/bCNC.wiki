@@ -21,4 +21,4 @@ Welcome to the bCNC wiki!
 
 =========================
 ### Tutorials
-- [Simple Clamps](SimpleClamps)
+- [Simple Clamps](Simple Clamps)
