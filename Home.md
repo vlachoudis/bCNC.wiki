@@ -19,3 +19,6 @@ Welcome to the bCNC wiki!
 - [Requirements](Requirements)
 - List of successful [OS](OS) installations
 
+=========================
+### Tutorials
+- [Simple Clamps](SimpleClamps)
