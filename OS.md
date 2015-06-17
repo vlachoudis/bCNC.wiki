@@ -11,6 +11,7 @@ Ubuntu 14.04.2 LTS  x64
 * To update pyserial install pip
 
  	sudo apt-get install pip
+
  Then upgrade pyserial
 
 	sudo pip install pyserial --upgrade
