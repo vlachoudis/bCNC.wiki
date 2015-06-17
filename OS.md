@@ -3,7 +3,7 @@ Here a list of working configurations and special requirements for operating.
 ### Linux
 Ubuntu 14.04.2 LTS  x64
 
-*Update your system
+* Update your system
 
  	_sudo apt-get update_
 
@@ -15,10 +15,10 @@ Ubuntu 14.04.2 LTS  x64
  Then upgrade pyserial
 
 	_sudo pip install pyserial --upgrade_
-* Install tkinter
+*Install tkinter
 
 	_sudo apt-get install python python-tk idle python-pmw python-imaging_
-* Run ./bCNC
+*Run ./bCNC
 
 Happy milling!
 
