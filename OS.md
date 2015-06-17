@@ -3,12 +3,12 @@ Here a list of working configurations and special requirements for operating.
 ### Linux
 Ubuntu 14.04.2 LTS  x64
 
-* Update your system
+*Update your system
 
  	_sudo apt-get update_
 
  	_sudo apt-get upgrade_
-* To update pyserial install pip
+*To update pyserial install pip
 
  	_sudo apt-get install pip_
 
