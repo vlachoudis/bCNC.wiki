@@ -5,19 +5,19 @@ Ubuntu 14.04.2 LTS  x64
 
 * Update your system
 
- 	sudo apt-get update
+ 	_sudo apt-get update_
 
- 	sudo apt-get upgrade
+ 	_sudo apt-get upgrade_
 * To update pyserial install pip
 
- 	sudo apt-get install pip
+ 	_sudo apt-get install pip_
 
  Then upgrade pyserial
 
-	sudo pip install pyserial --upgrade
+	_sudo pip install pyserial --upgrade_
 * Install tkinter
 
-	sudo apt-get install python python-tk idle python-pmw python-imaging
+	_sudo apt-get install python python-tk idle python-pmw python-imaging_
 * Run ./bCNC
 
 Happy milling!
