@@ -38,6 +38,9 @@ Happy milling!
 
 All of the dependent libraries should already be part of the standard RPi image (confirmed on RPi 2). If bCNC doesn't load and gives a serial error, you may need to update pyserial manually. To fix, install pip via `sudo apt-get install pip`, followed by `sudo pip install pyserial --upgrade`. (You may want to run `sudo apt-get update` and `sudo apt-get upgrade` beforehand.)
 
+
+There is also a a **RPI image** with bCNC, XRDP, CuteCom at [http://wiki.protoneer.co.nz/Raspberry_Pi_CNC#bCNC_.5BPython.5D.5BRecommended.5D](http://wiki.protoneer.co.nz/Raspberry_Pi_CNC#bCNC_.5BPython.5D.5BRecommended.5D)
+
 ***
 
 ###BananaPi
