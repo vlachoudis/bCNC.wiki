@@ -36,7 +36,8 @@ Note: Do not uncomment the lines:
     #		tkExtra.Balloon.set(b, "Move to Z0")
     #		self.widgets.append(b)
 
-as they are for a diffrent function (adding a Z0 button) and unfortunately use the same space of the zstep listbox
+as they are for a different feature (adding a "Z0" button) that use the same space of the zstep listbox.
+If you need both you can use a user button for the Z0 feature. 
 
 And last thing, modify the functions, moveZup and moveZdown as follows:
 
