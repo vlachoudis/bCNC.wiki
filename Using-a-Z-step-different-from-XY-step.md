@@ -41,6 +41,7 @@ Note: Do not uncomment the lines:
 as they are for a different feature (adding a "Z0" button) that use the same space of the zstep listbox.
 If you need both you can use a user button for the Z0 feature. 
 
+
 * Modify the functions, `moveZup` and `moveZdown` as follows:
 
 	def moveZup(self, event=None):
