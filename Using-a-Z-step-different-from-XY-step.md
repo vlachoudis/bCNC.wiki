@@ -1,13 +1,15 @@
 For doing this you have to modify two file:
 
-bCNC.ini adding in the [Control] a zstep line as follow:
+**bCNC.ini** adding in the [Control] a zstep line as follow:
 
     [Control]
     step = 1
     wcs = 54
     zstep = 1
 
-And then uncomment the lines:
+in **bCNC.py** you have to do two modification:
+
+1. uncomment the lines:
 
 		# -- Addition --
 		col = 0
@@ -39,7 +41,7 @@ Note: Do not uncomment the lines:
 as they are for a different feature (adding a "Z0" button) that use the same space of the zstep listbox.
 If you need both you can use a user button for the Z0 feature. 
 
-And last thing, modify the functions, moveZup and moveZdown as follows:
+2. Modify the functions, `moveZup` and `moveZdown` as follows:
 
 	def moveZup(self, event=None):
 		if event is not None and not self.acceptKey(): return
