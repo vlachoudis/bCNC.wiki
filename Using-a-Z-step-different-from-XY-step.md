@@ -9,7 +9,9 @@ For doing this you have to modify two file:
 
 in **bCNC.py** you have to do two modification:
 
-* uncomment the lines:
+### 1
+
+Uncomment the lines:
 
 		# -- Addition --
 		col = 0
@@ -42,7 +44,9 @@ as they are for a different feature (adding a "Z0" button) that use the same spa
 If you need both you can use a user button for the Z0 feature. 
 
 
-* Modify the functions, `moveZup` and `moveZdown` as follows:
+### 2
+
+Modify the functions, `moveZup` and `moveZdown` as follows:
 
         def moveZup(self, event=None):
             if event is not None and not self.acceptKey(): return
