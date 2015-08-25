@@ -9,7 +9,7 @@ For doing this you have to modify two file:
 
 in **bCNC.py** you have to do two modification:
 
-1. uncomment the lines:
+* uncomment the lines:
 
 		# -- Addition --
 		col = 0
@@ -41,7 +41,7 @@ Note: Do not uncomment the lines:
 as they are for a different feature (adding a "Z0" button) that use the same space of the zstep listbox.
 If you need both you can use a user button for the Z0 feature. 
 
-2. Modify the functions, `moveZup` and `moveZdown` as follows:
+* Modify the functions, `moveZup` and `moveZdown` as follows:
 
 	def moveZup(self, event=None):
 		if event is not None and not self.acceptKey(): return
