@@ -44,13 +44,17 @@ If you need both you can use a user button for the Z0 feature.
 
 * Modify the functions, `moveZup` and `moveZdown` as follows:
 
-	def moveZup(self, event=None):
-		if event is not None and not self.acceptKey(): return
-		self.sendGrbl("G91G0Z%s\nG90\n"%(self.zstep.get()))
-
-	def moveZdown(self, event=None):
-		if event is not None and not self.acceptKey(): return
-		self.sendGrbl("G91G0Z-%s\nG90\n"%(self.zstep.get()))
+        def moveZup(self, event=None):
+            if event is not None and not self.acceptKey(): return
+            self.sendGrbl("G91G0Z%s\nG90\n"%(self.zstep.get()))
+        
+        def moveZdown(self, event=None):
+            if event is not None and not self.acceptKey(): return
+            self.sendGrbl("G91G0Z-%s\nG90\n"%(self.zstep.get()))
 
 It's only a matter to add a z in front of the `self.step.get()` call.
+
+Bye
+
+_**Onekk**_
 
