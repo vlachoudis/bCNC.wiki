@@ -60,4 +60,5 @@ If downloaded as zip file, extract it to a preferred location, open the folder a
 | OS| Python | Notes |
 |:-------------:|----|----|
 | Windows XP SP3 | 2.7.5 |  |
+| Windows Vista SP2 | 2.7.9 | |
 | Windows 7 | 2.7 |  |
