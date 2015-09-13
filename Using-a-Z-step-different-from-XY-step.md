@@ -1,3 +1,10 @@
+# New interface
+
+You have to insert one line:
+
+**bCNC.ini** under `[Control]` you have to add only this line `zstep = 1.0`.
+
+# Old Interface
 For doing this you have to modify two file:
 
 **bCNC.ini** adding in the [Control] a zstep line as follow:
@@ -61,4 +68,3 @@ It's only a matter to add a z in front of the `self.step.get()` call.
 Bye
 
 _**Onekk**_
-
