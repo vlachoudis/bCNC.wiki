@@ -10,7 +10,7 @@ In the tab "Probe" click on "Tool" and you can setup how bCNC will treat the M6 
 3. Replace with a "tool change" macro
 
 
-## The tool change macro 
+## Preparation
 
 You have to set the  Change, Probe locations (which are absolute machine coordinates) by jogging to the desired location and click the "get" button.
  
@@ -26,8 +26,9 @@ Doing so it will move the gantry to the change -> probe location and start a pro
 
 Once the probe is finished, the calibration field will be set, with the height of the probe plate/switch versus the 0 of your work piece.
 
+## The tool change macro
 
-The Change Tool macro will perform these operations:
+The tool change macro will perform these operations:
 
 * Stops the spindle
 * Raises to the Change-Z height
