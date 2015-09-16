@@ -4,9 +4,25 @@
 The log awaited Tool change function is now inside bCNC.
 
 In the tab "Probe" click on "Tool" and you can setup how bCNC will treat the M6 (Tool change commands)
+
 1. Send to Grbl as is
-1. Ignore completly
-1. Replace with a "tool change" macro which
+2. Ignore completly
+3. Replace with a "tool change" macro
+
+
+## The tool change macro 
+
+You have to set the  Change, Probe locations (which are absolute machine coordinates) by jogging to the desired location and click the "get" button.
+ 
+The probez / distance should be selected such as to cover the range of all possible tools to use.
+
+The first time you need to perform a calibration cycle, so bCNC to find the height of the probe tester (plate or switch) vs the 0 of your surface
+
+TODO (Description of the calibration cycle)
+
+
+The macro will perform these operations:
+
 * Stops the spindle
 * Raises to the Change-Z height
 * Rapid move to Change X,Y
@@ -18,9 +34,6 @@ In the tab "Probe" click on "Tool" and you can setup how bCNC will treat the M6 
 * reset the 0 of the workspace to match the new tool (maybe I should set it to the offset)
 * and go back inverting the order -> ChangeZ -> ChangeX,Y and continue the gcode
 
-The first time you need to perform a calibration cycle, so bCNC to find the height of the probe tester (plate or switch) vs the 0 of your surface
 
-TODO 
 
 You can also activate manually the tool change by clicking on the "Change" button
-
