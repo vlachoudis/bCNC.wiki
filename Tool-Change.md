@@ -18,7 +18,7 @@ The probez / distance should be selected such as to cover the range of all possi
 
 The first time you need to perform a calibration cycle so bCNC to find the height of the probe tester (plate or switch) vs the 0 of your surface
 
-## calibration cycle
+## Calibration cycle
 
 First zero your z-axis with the current tool on your workpiece, and if you have set the change, probe location and probe distance, click on the "Calibrate"
 
