@@ -16,12 +16,18 @@ You have to set the  Change, Probe locations (which are absolute machine coordin
  
 The probez / distance should be selected such as to cover the range of all possible tools to use.
 
-The first time you need to perform a calibration cycle, so bCNC to find the height of the probe tester (plate or switch) vs the 0 of your surface
+The first time you need to perform a calibration cycle so bCNC to find the height of the probe tester (plate or switch) vs the 0 of your surface
 
-TODO (Description of the calibration cycle)
+## calibration cycle
+
+First zero your z-axis with the current tool on your workpiece, and if you have set the change, probe location and probe distance, click on the "Calibrate"
+
+Doing so it will move the gantry to the change -> probe location and start a probe cycle.
+
+Once the probe is finished, the calibration field will be set, with the height of the probe plate/switch versus the 0 of your work piece.
 
 
-The macro will perform these operations:
+The Change Tool macro will perform these operations:
 
 * Stops the spindle
 * Raises to the Change-Z height
