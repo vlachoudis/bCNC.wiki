@@ -1,7 +1,7 @@
-# WARNING: This is only a stub, copied from a Issues post, but better than nothing for now.
+# WARNING: This is only a preliminary wiki, copied from an Issues post, but better than nothing for now.
 
 
-The log awaited Tool change function is now inside bCNC.
+The long awaited Tool change function is now inside bCNC.
 
 In the tab "Probe" click on "Tool" and you can setup how bCNC will treat the M6 (Tool change commands)
 
