@@ -34,8 +34,8 @@ _(CNC section is also modifiable from Tools Tab in bCNC software)_
 - travel_y = 200<br>
 - travel_z = 100<br>
   ***; maximum travel of your machine in the three axes***  
-_These values will define the WorkArea int the main canvas (enabled/disable from View-->WorkArea)  
-Be aware: for historical reasons  values are always referenced from top/right corner even if your home switch position is in the bottom/left corner._
+_These values will define the WorkArea int the main canvas (enabled/disable from View-->WorkArea)_  
+***Be aware: for historical reasons  values are always referenced from top/right corner even if your home switch position is in the bottom/left corner.***
 
 -  round = 4
    ***; rounding accuracy in decimal digits .dddd***
