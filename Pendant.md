@@ -10,7 +10,9 @@ Accessing pendant from external network involves configuring your router by port
 
 
 ### Using pendant
-After page loaded you'll see some familiar buttons and with the same functionality of the usual interface. Enjoy the progress of your work comfortably away from the computer bCNC is running on.
+After page loaded you'll see some familiar buttons and with the same functionality of the usual interface. Enjoy the progress of your work comfortably away from the computer bCNC is running on.  
+It's also possible to use pendat to ***upload*** a file to the host pc running bCNC. There is an "select file" button that will open a file chooser Dialog. This will allow to browser the local file system and, once confirmed, will upload the file to a user folder in the remote pc. If bCNC is not already running, the new file will be ***automatically loaded***, ready to be lunch.  
+It's a easy way to move file from a cam station to bCNC without configuring shared folder or use usb key.
 
 ### Configuring
 You can stop running the pendant function or specify a different listening port using the [Configuration](Configuration) file.
