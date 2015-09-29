@@ -18,7 +18,10 @@ Ubuntu 14.04.2 LTS  x64
 *Install tkinter
 
 	sudo apt-get install python python-tk idle python-pmw python-imaging
-*Run ./bCNC
+* [Download](https://github.com/vlachoudis/bCNC/archive/master.zip) or clone the repository to your system.  
+If downloaded as zip file, extract it to a preferred location, open the folder and run:
+
+	./bCNC
 
 Happy milling!
 
