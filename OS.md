@@ -4,21 +4,24 @@ Here a list of working configurations and special requirements for operating.
 Ubuntu 14.04.2 LTS  x64
 
 1. Update your system:
-
+```
  	sudo apt-get update
  	sudo apt-get upgrade
+```
 2. To update pyserial install pip and upgrade pyserial:
-
+```
  	sudo apt-get install python-pip
 	sudo pip install pyserial --upgrade
+```
 3. Install tkinter:
-
+```
 	sudo apt-get install python python-tk idle python-pmw python-imaging
+```
 4. [Download](https://github.com/vlachoudis/bCNC/archive/master.zip) or clone the repository to your system.  
 If downloaded as zip file, extract it to a preferred location, open the folder and run:
-
+```
 	./bCNC
-
+```
 Happy milling!
 
 ***
