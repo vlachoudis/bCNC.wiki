@@ -30,10 +30,10 @@ Happy milling!
 # Windows 
 - Usually python is missing from Windows, so you need to [install it](https://www.python.org/downloads/). Python 2 is more tested at present time, but efforts are made to allow bCNC run also on Python 3.
 - Install also [pyserial](https://pypi.python.org/pypi/pyserial), use the correct installer for the same version of your python installation.
-From a terminal (**cmd**) you can execute the command
----
+From a terminal (**cmd**) you can execute the command (where PythonXX is your python installation directory)
+```
 C:\PythonXX\Scripts\easy_install pyserial
----
+```
 - [Download](https://github.com/vlachoudis/bCNC/archive/master.zip) or clone the repository to your system.  
 If downloaded as zip file, extract it to a preferred location, open the folder and run **bCNC.bat**  
 
