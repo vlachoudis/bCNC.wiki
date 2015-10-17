@@ -44,9 +44,9 @@ However it is strongly recommended to install the latest python release of V2.
 |:-------------:|----|----|
 | Windows XP SP3 | 2.7.5 |  |
 | Windows Vista SP2 | 2.7.9 | |
-| Windows 7 | 2.7 |
+| Windows 7 | 2.7.* | Any 2.7 version should work |
 | Windows 8.1 | 2.7.10 is known to work |
-| Windows 10 | 2.7 |  |
+| Windows 10 | 2.7.* | Any 2.7 version should work |
   
 # Raspberry Pi
 1. Setup a fresh Raspberry Pi image on an SD card and get it connected to the internet
