@@ -3,6 +3,6 @@ General requirements to run bCNC are:
 - Tkinter the graphical toolkit for python.  
 Depending your Python/OS it should be installed with Python, either as a default, or module.
 - [pyserial](http://pyserial.sourceforge.net/) module for serial comunication  
-can be found under the name python-serial, python-pyserial. [https://pypi.python.org/pypi/pyserial](Installation links).
+can be found under the name python-serial, python-pyserial. [Installation links](https://pypi.python.org/pypi/pyserial).
 
 Some other tweaks could be needed for particular [OS](OS)
