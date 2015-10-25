@@ -1,0 +1,24 @@
+Are you tired of that never ending pocket job?  
+Wanna impress some girl with something totally mind blowing? (please don't try this!)  
+Wanna start a jam session and you guitarist/pianist is late?  
+
+This's the missing plugin! 
+
+Use your cnc machine as a Music Box. It will generate a gCode path with variable feed "tuned" with notes taken from an input **midi file**. 
+This is simply a port of that great work by [midi2cnc](https://github.com/michthom/MIDI-to-CNC)
+
+![midi2cnc screenshoot](https://cloud.githubusercontent.com/assets/1007007/10615692/773117da-7761-11e5-9afd-0b5b337d6ea1.png)
+
+For the math behind have a look at this [link](http://tim.cexx.org/?tag=midi2cnc)
+
+Anyway setup is quite easy:  
+* Pulse per unit X/Y/Z: define how many step are needs for travel one unit (mm/inch) in you machine. This equals to parameters $100/$101/$102 in your Grbl.
+* Maximum travel X/Y/Z: limit the path in that direction. When rich it will reverse the motion
+* Axis used : tracks in the midi file will be mapped to this Axis. With some songs is better use fewer axis. Also the main track should be mapped to the most noisy axis.
+* Midi to process : The midi track that will be decoded. Here some usefull test files: https://github.com/michthom/MIDI-to-CNC/tree/master/midi_files
+
+N.B. Feed override work great to slow down the track! But it'll change also the tune.
+
+Here a list of **performance**:  
+https://www.youtube.com/watch?v=Zg9FbhsxJDY   
+https://www.youtube.com/watch?v=gCjTCCysMcA  
