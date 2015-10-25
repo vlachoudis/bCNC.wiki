@@ -8,6 +8,7 @@ Here a list of actual plugins:
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/bowl.gif) [Bowl](Bowl)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/box.gif) [Box](Box)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.gif) [Gear](Gear)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/midi2cnc.gif) [Midi2CNC](Midi2CNC)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/spirograph.gif) [Spirograph](Spirograph)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/flatten.gif) [Flatten](Flatten)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/pyrograph.gif) [Pyrograph](Pyrograph)
