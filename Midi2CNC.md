@@ -19,6 +19,8 @@ Anyway setup is quite easy:
 
 N.B. Feed override work great to slow down the track! But it'll change also the tune.
 
+Changing acceleration in grbl also can improve audio quality. A value of 500 vs the stock 400 for a Shapeoko 3 yielded noticeable improvement. Setting the acceleration too high can result in missed steps.
+
 Here a list of **performance**:  
 https://www.youtube.com/watch?v=Zg9FbhsxJDY   
 https://www.youtube.com/watch?v=gCjTCCysMcA  
