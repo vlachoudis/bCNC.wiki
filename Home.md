@@ -25,6 +25,33 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 - List of successful [OS](OS) installations
 
 =========================
+### File formats
+- **G-Code** Native import/export of g-code, with automatic expansion of canned cycles
+- **DXF** importing and exporting with some limitations (e.g. text is ignored, unless exploded)
+  Setting the
+
+  `[File]`
+  `dxfloopmerge=1`
+
+  in the `.bCNC` ini file will try to merge closed path loops with others.
+  It can be time consuming, but will result in more optimized g-code. Default is off.
+
+- **STL** exporting probe data in STL format
+
+- **EPS** Convert EPS to DXF with `pstoedit`
+
+  `pstoedit -f 'dxf: -mm' file.eps file.dxf`
+  
+   useful options:
+   - `-xscale ##` `-yscale ##` (after pstoedit command) to scale by a fixed amount.
+   - `-mm` inside the `-f 'dxf: ...'` to convert to mm from inches
+   - `-psarg "-r90x90"` to change the dpi resolution from 72(default) to 90 
+
+- **SVG** Convert SVG or EPS with `inkscape`
+
+  `inkscape -E file.eps file.svg`
+
+=========================
 ### Tutorials
 - [Simple Clamps](Simple Clamps)
 - [Hello World! Mill a bowl](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
