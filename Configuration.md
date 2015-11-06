@@ -54,5 +54,6 @@ _These values will define the WorkArea int the main canvas (enabled/disable from
 
   ***; spindle maximum/minimum in rpm/min***
 
-*** 
-**From version 0.4 parameters equal to default will not be present in user configuration file. So it's common have some sections missing from your file.**
+## Using different Z-scale for jogging
+You have to insert one line in the [Control] section
+zstep = 1.0.
