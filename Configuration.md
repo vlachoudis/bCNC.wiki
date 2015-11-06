@@ -56,4 +56,5 @@ _These values will define the WorkArea int the main canvas (enabled/disable from
 
 ## Using different Z-scale for jogging
 You have to insert one line in the [Control] section
+
 zstep = 1.0.
