@@ -38,6 +38,8 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 
 - **STL** exporting probe data in STL format
 
+- **PROBE** import/exporting probe data as plain text format
+
 - **EPS** Convert EPS to DXF with `pstoedit`
 
   `pstoedit -f 'dxf: -mm' file.eps file.dxf`
