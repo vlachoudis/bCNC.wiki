@@ -61,6 +61,6 @@ zstep = 1.0.
 
 ***
 ## How to add the run/pause/stop buttons on the probe tab ? 
-In the .bCNC congiguration file add this line :
+In the .bCNC configuration file add this line :
 
     probe.ribbon = Connection Probe Run
