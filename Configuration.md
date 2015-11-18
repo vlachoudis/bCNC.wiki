@@ -58,3 +58,9 @@ _These values will define the WorkArea int the main canvas (enabled/disable from
 You have to insert one line in the [Control] section
 
 zstep = 1.0.
+
+***
+## How to add the run/pause/stop buttons on the probe tab ? 
+In the .bCNC congiguration file add this line :
+
+    probe.ribbon = Connection Probe Run
