@@ -34,6 +34,9 @@ relative to this X/Y location.<br>
     of the conversion is controlled in the [Configuration](Configuration) with the variable
     accuracy.
 
+![](https://groups.google.com/group/cyclone-pcb-factory-es/attach/6ae28b63629f3/bCNC_autolevel_info_esp.png?part=0.1&authuser=0)  
+
+
 ***Note***
 
 1. Probing information can be saved/recall from a file. Menu->File->probe.<br>
