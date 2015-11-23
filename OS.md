@@ -26,6 +26,11 @@ Happy milling!
 
 ***
 
+# OpenBSD
+
+OpenBSD 5.8 is known to work.  You'll need to install the dependencies, which are all available in the OpenBSD ports collection.
+
+***
 
 # Windows 
 - Usually python is missing from Windows, so you need to [install it](https://www.python.org/downloads/). Python 2 is more tested at present time and should work nicely with the latest release of v2. Efforts are made to allow bCNC run also on Python 3.
