@@ -23,6 +23,10 @@ The ***WCS*** tab provides:
 4. When everything is ready and the probe tool is connected click on ***Scan***. bCNC will run a probing cycle testing every individual point and its z coordinate will be displayed on the canvas. (If you have the Menu->View->Probe selected)
 5. Once the probe cycle is finished move the gantry to any location you wish to set the z coordinate as known/set and click the ***Set Zero***. This action will make the z-height map
 relative to this X/Y location.<br>
+ - Failure to click ***Set Zero*** under Probe -> Autolevel will prompt you with a dialog box. This is a safety feature to prevent machine crashes when loading a probe file.
+ 
+    - ![Dialog box of Error](http://i.imgur.com/9yWPdm7.png)
+
  - An easy way is to move to any desired location X/Y inside probed area
  - Use the Probe command on the Probe Group Box to probe only in negative Z direction 
  - When the tool touches the surface click on the ***Set Zero***
