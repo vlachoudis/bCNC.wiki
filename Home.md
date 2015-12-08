@@ -4,8 +4,8 @@ Welcome to the bCNC wiki!
 ![bCNC screenshot](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/bCNC.png)
 
 ###Advise:
-Most of the documentation here is shown with bCNC version 0.5.  
-From version 0.6 a **new interface** has been introduced, with a lot of new features and a complete restyle, but still need to be documented. Nevertheless all commands and concepts presented here are available in the new version, maybe in different place or form.
+Most of the documentation here is shown using screen captures from bCNC version 0.5.  
+From version 0.6 a **new interface** has been introduced, with a lot of new features and a complete restyle, but which still needs to be documented. Nevertheless all commands and concepts presented here are available in the new version, maybe in a different place or form.
 
 # Contents
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/serial.gif) [Connecting](Connecting)
