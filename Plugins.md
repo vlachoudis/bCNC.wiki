@@ -16,4 +16,6 @@ Here a list of actual plugins:
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/tile.gif) [Tile](Tile)
 
 
-Help bCNC grow making a new plugin
+Help bCNC grow making a new plugin:
+
+https://github.com/vlachoudis/bCNC/wiki/How-to-create-a-plugin
