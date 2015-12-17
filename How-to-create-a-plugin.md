@@ -1,7 +1,10 @@
 Here a short example with exhaustive comments on how to create a simply and useless plugin:
 
-You can copy everything and put in a text file with .py extension in the "plugins" directory. It will be nice to give the file the same name as your plugin. In this case myplugin.py
-Start bCNC and test. Take inspiration from all others plugins and share.
+You can copy everything and put in a text file with .py extension in the "plugins" directory. It's nice to give the file the same name as your plugin. In this case myplugin.py   
+Start bCNC and test.
+Take inspiration from all others plugins and share.
+
+**bCNC use tab for indentation, beware when copy and paste**
 
 
 ```python
@@ -83,11 +86,6 @@ class Tool(Plugin):
 		app.refresh()												#<<< refresh editor
 		app.setStatus(_("Generated: MyPlugin Result"))				#<<< feed back result
 
-		blocks.append(block)
-		active = app.activeBlock()
-		app.gcode.insBlocks(active, blocks, "MyPlugins inserted")	#<<< insert blocks over active block in the editor
-		app.refresh()												#<<< refresh editor
-		app.setStatus(_("Generated: MyPlugin Result"))				#<<< feed back result
 
 ```
 
