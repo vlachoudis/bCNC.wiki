@@ -18,4 +18,5 @@ Here a list of actual plugins:
 
 Help bCNC grow making a new plugin:
 
-https://github.com/vlachoudis/bCNC/wiki/How-to-create-a-plugin
+[How to create a plugin](How to create a plugin)
+
