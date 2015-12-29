@@ -3,6 +3,8 @@ For the moment there is no graphical interface to modify the configuration, it w
 The easiest way is first to launch bCNC and close it. The first time it will create a clone
 of the bCNC.ini in your $HOME directory as $HOME/.bCNC 
 
+> Even in windows the **.bCNC** file is created in the user folder. You can reach easily using the Environment variable %UserProfile% . Hit [Windows key + R] paste %UserProfile% in the Run prompt, then click OK. The user folder will open and there you'll find the **.bCNC** file. Right click and choose "open with" then select notepad.
+
 Open with a text editor the .bCNC and modify it according to your CNC machine setup.
 The sections that maybe need to be modified are:
 ***
