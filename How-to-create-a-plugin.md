@@ -1,4 +1,4 @@
-Here a short example with exhaustive comments on how to create a simply and useless plugin:
+Here a short example with exhaustive comments on how to create a simple and useless plugin:
 
 You can copy everything and put in a text file with .py extension in the "plugins" directory. It's nice to give the file the same name as your plugin. In this case myplugin.py   
 Start bCNC and test.
@@ -27,7 +27,8 @@ from ToolsPage import Plugin
 # My plugin
 #==============================================================================
 class Tool(Plugin):
-	"""This is my plugin"""			#<<< This comment will be show as tooltip for the ribbon button
+	# WARNING the __doc__ is needed to allow the string to be internationalized
+	__doc__ = _("""This is my plugin""")			#<<< This comment will be show as tooltip for the ribbon button
 	def __init__(self, master):
 		Plugin.__init__(self, master)
 		self.name = "MyPlugin"		#<<< This will be the name of the plugin show in the tool ribbon button
