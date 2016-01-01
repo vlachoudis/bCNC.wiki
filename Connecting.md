@@ -1,4 +1,4 @@
-- Starting from grbl firmware v0.9h the default ***Baud rate*** is now set to 115200. For this reason bCNC use 115200 as default baud rate too. If you need to change, please refer to [Configuration](Configuration) where you can manually adjust some specific settings
+- Starting from Grbl firmware v0.9h the default ***Baud rate*** is now set to 115200. For this reason bCNC uses 115200 as the default baud rate too. If you need to change, please refer to [Configuration](Configuration) where you can manually adjust some specific settings
 
 - Select the correct ***Serial port*** using the inputBox in the "Connection" groupBox either by writing the correct string or selecting one of the discovered ports enumerated in the comboBox 
 
@@ -12,7 +12,7 @@
 - Click on the ![Terminal](https://github.com/vlachoudis/bCNC/blob/master/icons/terminal.gif)
   ***Terminal*** tab to see the welcome message of Grbl or any possible error messages
 
-- Now you're ready to do some work, **load**![Load](https://github.com/vlachoudis/bCNC/blob/master/icons/load.gif) a gcode file, use some of the [Tools](Tools) to create, or **modify** something using the integrated [Editor](Editor).
+- Now you're ready to do some work, **load**![Load](https://github.com/vlachoudis/bCNC/blob/master/icons/load.gif) a G-code file, use some of the [Tools](Tools) to create, or **modify** something using the integrated [Editor](Editor).
 
 
 
