@@ -1,12 +1,12 @@
-For the moment there is no graphical interface to modify the configuration, it will be created one in the future.
+For the moment there is no graphical interface to modify the configuration, one will be created one in the future.
 
 The easiest way is first to launch bCNC and close it. The first time it will create a clone
 of the bCNC.ini in your $HOME directory as $HOME/.bCNC 
 
-> Even in windows the **.bCNC** file is created in the user folder. You can reach easily using the Environment variable %UserProfile% . Hit [Windows key + R] paste %UserProfile% in the Run prompt, then click OK. The user folder will open and there you'll find the **.bCNC** file. Right click and choose "open with" then select notepad.
+> Even in windows the **.bCNC** file is created in the user folder. You can reach it easily using the Environment variable %UserProfile% . Hit [Windows key + R] paste %UserProfile% in the Run prompt, then click OK. The user folder will open and there you'll find the **.bCNC** file. Right click and choose "open with" then select notepad.
 
-Open with a text editor the .bCNC and modify it according to your CNC machine setup.
-The sections that maybe need to be modified are:
+With a text editor, open the .bCNC file and modify it according to your CNC machine setup.
+The sections that may be necessary to modify are:
 ***
 *[Connection]*
 - baud = 115200
@@ -36,7 +36,7 @@ _(CNC section is also modifiable from Tools Tab in bCNC software)_
 - travel_y = 200<br>
 - travel_z = 100<br>
   ***; maximum travel of your machine in the three axes***  
-_These values will define the WorkArea int the main canvas (enabled/disable from View-->WorkArea)_  
+_These values will define the WorkArea in the main canvas (enabled/disable from View-->WorkArea)_  
 ***Be aware: for historical reasons  values are always referenced from top/right corner even if your home switch position is in the bottom/left corner.***
 
 -  round = 4
@@ -46,10 +46,10 @@ _These values will define the WorkArea int the main canvas (enabled/disable from
   ***; accuracy of displaying arcs (maximum allowed sagita)***
 
 - startup = G90
-  ***; startup g-code to send to machine before executing any program***
+  ***; startup G-code to send to machine before executing any program***
 
 - safe_z = 3
-  ***; safe z height on free moves***
+  ***; safe Z height on free moves***
 
 - spindlemin = 0<br>
   spindlemax = 12000<br>
