@@ -1,9 +1,9 @@
-For who loves the keyboard more than mouse here it is the **Command Line!**  
-You can jump to command line from everywhere by pressing Space or Ctrl+Space.  
-Command line accept **MDI** (example: G1 X## Y## F##) and also some really useful commands.
+For those who love the keyboard more than mouse here it is, the **Command Line!**  
+You can jump to command line from anywhere by pressing Space or Ctrl+Space.  
+Command line accepts **MDI** (example: G1 X## Y## F##) and also some really useful commands.
 
 For example **ABOUT** shows information "about" bCNC. The **asterix** in the documentation below means that you can JUST type **ABO** or **ABOU** to make bCNC understand the right command.  
-Some commands accepts arguments that you should give separated by space, in the documentations parameters are inside [square brackets].  
+Some commands accepts arguments that you should give separated by space, in the documentation, parameters are inside [square brackets].  
 All commands are **not** case sensitive.  
 
 + ABO*UT:
@@ -23,7 +23,7 @@ Surprise! It shows the about box.
 
 + UP: move upwards in cutting order the selected blocks
 
-+ DRI*LL [depth] [peck]: perform drilling at all penetrations points
++ DRI*LL [depth] [peck]: perform drilling at all penetration points
 
 + FIL*TER: filter editor blocks with text
 
@@ -52,9 +52,9 @@ Surprise! It shows the about box.
 
 + ORI*GIN x y z: move origin to x,y,z by moving all to -x -y -z
 
-+ OPEN: open serial connection to grbl
++ OPEN: open serial connection to Grbl
 
-+ CLOSE: close serial connection to grbl
++ CLOSE: close serial connection to Grbl
 
 + QU*IT: quit program
 
@@ -66,11 +66,11 @@ Surprise! It shows the about box.
 
 + REL*ATIVE: switch to relative coordinates (G91)
 
-+ RESET: perform a soft reset to grbl
++ RESET: perform a soft reset of Grbl
 
 + REV*ERSE: reverse path direction
 
-+ RUN: run loaded g-code
++ RUN: run loaded G-code
 
 + ROT*ATE [CCW|CW|FLIP|ang] [x0 [y0]]: rotate selected blocks counter-clockwise(90) / clockwise(-90) / flip(180) 90deg or by a specific angle and a pivot point
 
@@ -78,7 +78,7 @@ Surprise! It shows the about box.
 
 + RU*LER: measure distances with mouse ruler
 
-+ SAFE [z]: safe z to move
++ SAFE [z]: safe Z to move
 
 + SA*VE [filename]: save to filename or to default name
 
@@ -96,7 +96,7 @@ Surprise! It shows the about box.
 
 + TOOLS: change to tab Tools
 
-+ UNL*OCK: unlock grbl
++ UNL*OCK: unlock Grbl
 
 + WCS [n]: switch to workspace index n
 
