@@ -8,7 +8,7 @@ Ubuntu 14.04.2 LTS  x64
  	sudo apt-get update
  	sudo apt-get upgrade
 ```
-2) To update pyserial install pip and upgrade pyserial:
+2) To update pyserial, install pip and upgrade pyserial:
 ```
  	sudo apt-get install python-pip
 	sudo pip install pyserial --upgrade
@@ -62,7 +62,7 @@ However it is strongly recommended to install the latest python release of V2.
  - If connected to the internet, open the RPi web browser and download bCNC from github. Unzip the downloaded file.
  - If not connected to the internet, you'll need to download bCNC onto a USB stick and copy it onto your RPi.
 3. Run bCNC! 
- - Simply run bCNC by clicking on the bCNC icon. When asked, it's recommended that you select `Execute from terminal` the first you run it to know if there are any problems. Or, you run it from terminal directly. That's it!
+ - Simply run bCNC by clicking on the bCNC icon. When asked, it's recommended that you select `Execute from terminal` the first time you run it to know if there are any problems. Or, you run it from terminal directly. That's it!
 
 All of the dependent libraries should already be part of the standard RPi image (confirmed on RPi 2). If bCNC doesn't load and gives a serial error, you may need to update pyserial manually. To fix, install pip via `sudo apt-get install pip`, followed by `sudo pip install pyserial --upgrade`. (You may want to run `sudo apt-get update` and `sudo apt-get upgrade` beforehand.)
 
