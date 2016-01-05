@@ -4,7 +4,7 @@ Most of the parameters are quite self explanatory.
 Mainly there are two **approaches** to flatten a surface:
 
 * Raster : create a Zig-Zag path from a corner to the opposite
-* Offset : create a series of bigger rectangle starting from center 
+* Offset : create a series of bigger rectangles starting from the center 
 
 **Target depth** is reach with maximum step as defined in the Stock material ![](https://github.com/vlachoudis/bCNC/blob/master/icons/stock32.gif) from material database ![](https://github.com/vlachoudis/bCNC/blob/master/icons/material.gif).
 
