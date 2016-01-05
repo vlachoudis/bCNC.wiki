@@ -1,6 +1,5 @@
-Here a plugin to create holes along selected block of code.
-The plugin avoid G0 rapid movement and all movement with same Z (it make little sense to pile hole one over the other). Then it calculate the length of the path and make holes at fixed distance. Remaining space is equally distributed at begin and end of path.
-Elaborated block are disabled after the process.
+Here is a plugin to create holes along selected block of code.
+The plugin avoids G0 rapid movement and all movement with same Z (it makes little sense to pile holes one over the other). Then it calculates the length of the path and makes holes at fixed distance. The remaining space is equally distributed at the begining and end of the path. Elaborated blocks are disabled after the process.
 
 It works also with G2/G3 arcs
 
@@ -9,6 +8,6 @@ It works also with G2/G3 arcs
 Parameters:
 
 *  Distance between holes : is the distance from the center of one hole to the next one.
-*  Target depth : is the Z deep to reach
-*  Peck : is the distance drilled before exiting to clean the hole from chips. If 0 the hole is drilled in one pass.
+*  Target depth : is the Z depth to reach
+*  Peck : is the distance drilled before exiting to clean the hole of chips. If 0 the hole is drilled in one pass.
 *  Dwell time : is a waiting time at the bottom of the hole. This increase the accuracy of the hole depth.
