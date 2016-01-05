@@ -1,13 +1,13 @@
 # Introduction
 
-My old handmade clamps needed a replacement, even though they served me quite well. They were made as a rectangular block of MDF 30x100mm, with a "rounded" piece of MDF glued on one side. The main difficulty was to clamp thin pieces of material (e.g. MDF of 3mm), since the height of the clamp was fixed it forced the clamp to bend too much and and sleeped away.
+My old handmade clamps needed a replacement, even though they served me quite well. They were made as a rectangular block of MDF 30x100mm, with a "rounded" piece of MDF glued on one side. The main difficulty was to clamp thin pieces of material (e.g. MDF of 3mm). Since the height of the clamp was fixed it forced the clamp to bend too much and the work piece slipped away.
 
 ![Old vs New](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/2015-04-03%2015.32.41.jpg)
 
 The idea was to make a new set of clamps using T-nuts and an inverse screw to adjust for the height of the material
 
 # Design
-I sketched something very quickly with [librecad](http://librecad.org). A rectangle of 30x100mm, with round edges, containing a slit in the middle of 70mm x 5.2mm and a hole of 6.5mm.The slit is for letting the top screw to move freely and adjust it to the right position. I am using *M5* screws, so I let some tolerances of .2mm that the screw can freely move. After constructing the clamps I would say that maybe a bit more wouldn't hurt e.g. 0.4mm tolerances.
+I sketched something very quickly with [librecad](http://librecad.org). A rectangle of 30x100mm, with round edges, containing a slit in the middle of 70mm x 5.2mm and a hole of 6.5mm.The slit is for letting the top screw move freely and adjust it to the right position. I am using *M5* screws, so I let some tolerance of 0.2mm that the screw can freely move. After constructing the clamps I would say that maybe a bit more wouldn't hurt; e.g. 0.4mm tolerance.
 
 ![LibreCad Screenshot](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/clamps_librecad.png)
 
@@ -16,14 +16,14 @@ The hole of 6.5mm is to insert the Tnut for the inverted screw, M5 as well.
 ![Tnut](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/tnut.jpg)
 
 # Generating the gcode
-* Start the **bCNC** program an open the dxf file from the menu, or directly from the command line `$ bCNC MyClamps.dxf` 
+1. Start the **bCNC** program and open the dxf file from the menu, or directly from the command line: `$ bCNC MyClamps.dxf` 
 
-* Click on the Tools tab and select the proper EndMill (Bit) you are going to use. The first time there is nothing there so just click on [+] and add a new one. The most important parameter is the diameter
+2. Click on the Tools tab and select the proper EndMill (Bit) you are going to use. The first time there is nothing there so just click on [+] and add a new one. The most important parameter is the diameter
 ![bCNC](https://github.com/vlachoudis/bCNC/blob/doc/Screenshots/TutorialClamps/bCNC%20settings.jpg)
 
-* Select the Material and modify it accordingly. For the MDF material with the 1 flute end mill I use 1200mm/min with DOC 1.5mm z step.
+3. Select the Material and modify it accordingly. For the MDF material with the 1 flute end mill I use 1200mm/min with DOC 1.5mm z step.
 
-* Select the Stock object and set the thickness in my case it is MDF of 19.5mm thick.
+4. Select the Stock object and set the thickness in my case it is MDF of 19.5mm thick.
 
 ## Creating the profiles
 * Goto the **Tools** tab
@@ -39,7 +39,7 @@ Alternatively you could do from the command line, just typing the command
 `profile out`
 
 You will see the new path to be created and the original to be greyed out.
-Do the same with the internal *Inside* paths. Click [Control] to select both and type
+Do the same with the two internal *Inside* paths. Click [Control] to select both and type
 
 `prof in`
 
