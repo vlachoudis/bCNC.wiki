@@ -1,10 +1,10 @@
-Here a short example with exhaustive comments on how to create a simple and useless plugin:
+Here is a short example with exhaustive comments on how to create a simple and useless plugin:
 
-You can copy everything and put in a text file with .py extension in the "plugins" directory. It's nice to give the file the same name as your plugin. In this case myplugin.py   
+You can copy everything and put it into a text file with .py extension in the "plugins" directory. It's nice to give the file the same name as your plugin. In this case myplugin.py   
 Start bCNC and test.
 Take inspiration from all others plugins and share.
 
-**bCNC use tab for indentation, beware when copy and paste**
+**bCNC uses tab for indentation, beware when using copy and paste**
 
 
 ```python
@@ -49,7 +49,7 @@ class Tool(Plugin):
 		self.buttons.append("exe")  #<<< This is the button added at bottom to call the execute method below
 
 	# ----------------------------------------------------------------------
-	# This method is executed when user press the plugin execute button 
+	# This method is executed when user presses the plugin execute button 
 	# ----------------------------------------------------------------------
 	def execute(self, app):
 		name = self["name"]
@@ -62,7 +62,7 @@ class Tool(Plugin):
 		blocks = []
 		block = Block(name)
 		
-		#use some useful bCNC function to generate gCode movement, see CNC.py for more
+		#use some useful bCNC functions to generate gCode movement, see CNC.py for more
 		x = 0
 		y = 0
 		block.append(CNC.zsafe()) 			#<<< Move rapid Z axis to the safe height in Stock Material
