@@ -1,9 +1,9 @@
-For those who love the keyboard more than mouse here it is, the **Command Line!**  
+For those who love the keyboard more than the mouse here is, the **Command Line!**  
 You can jump to command line from anywhere by pressing Space or Ctrl+Space.  
 Command line accepts **MDI** (example: G1 X## Y## F##) and also some really useful commands.
 
 For example **ABOUT** shows information "about" bCNC. The **asterix** in the documentation below means that you can JUST type **ABO** or **ABOU** to make bCNC understand the right command.  
-Some commands accepts arguments that you should give separated by space, in the documentation, parameters are inside [square brackets].  
+Some commands accepts arguments that you should give separated by a space, in the documentation, parameters are inside [square brackets].  
 All commands are **not** case sensitive.  
 
 + ABO*UT:
