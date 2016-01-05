@@ -10,7 +10,7 @@ In the tab "Probe" click on "Tool" and you can setup how bCNC will treat the M6 
 3. Replace with a "tool change" macro
 
 
-To use the tool change function you have to set obviously the choice n° 3.
+To use the tool change function you obviously have to choose no. 3.
 
 ## Initial setup
 
@@ -22,16 +22,16 @@ You have to set  two locations, which are set in absolute machine coordinates X,
 
 To do so you have to jog to the desired locations and click the "get" button.
   
-The probez / distance should be selected such as to cover the range of all possible tools to use.
-A little warning set the Z height in the Probe location high enough to accomodate your longest tool and set enough distance so the tool will touch the probe (otherwise GRBL will raise an error and you have to reset, home your machine and start all again.)  
+The probe / distance should be selected such as to cover the range of all possible tools to use.
+A little warning; set the Z height in the Probe location high enough to accomodate your longest tool and set enough distance so the tool will touch the probe (otherwise GRBL will raise an error and you have to reset, home your machine and start all again.)  
 
-The first time you need to perform a calibration cycle so bCNC to find the height of the probe tester (plate or switch) vs the 0 of your surface. 
+The first time you need to perform a calibration cycle so bCNC can find the height of the probe tester (plate or switch) vs the 0 of your surface. 
 
 ## Calibration cycle
 
 First zero your z-axis with the current tool on your workpiece
 
-if you have done the initial setup click on the "Calibrate" button.
+if you have done the initial setup, click on the "Calibrate" button.
 
 Doing so bCNC will move the gantry to the change -> probe location and start a probe cycle.
 
