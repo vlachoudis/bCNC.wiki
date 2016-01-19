@@ -9,9 +9,9 @@ Get it from: <http://poedit.net/download> (in Linux: _apt-get install poedit_ OR
 
 1. Now you will see all of the sentences that need translation, but do not start translating yet. Instead, go to **Edit->Preferences** and **type in your Name and GitHub username** (i.e. @peter).
 
-1. Save the translation file. For instance, the Spanish translation is saved as "locale/es/LC_MESSAGES/bCNC.po". You'll need to change the language code to match yours. _Note that the auto-generated bCNC.mo file that appears in that folder is also necessary for the translation._
+1. **Save the translation file.** For instance, the Spanish translation is saved as **"locale/es/LC_MESSAGES/bCNC.po"**. You'll need to change the language code to match yours. _Note that the auto-generated bCNC.mo file that appears in that folder is also necessary for the translation._
 
-1. You can now begin translating. It is a long process, so **make sure to save the file regularly**. If you open bCNC throughout the process, you'll see the translated text if your computer has the locale configured to the same language you are translating to.
+1. You can now begin translating. It is a long process, so **make sure to save the file regularly**. If you open bCNC throughout the process, you'll see the translated text _if your computer has the locale configured to the same language you are translating to._
 
 **Note:** You can leave any translation as blank, and the original text will be used instead. It is NOT necessary to duplicate the original text.
 
