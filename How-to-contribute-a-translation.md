@@ -7,7 +7,7 @@ Get it from: <http://poedit.net/download> (in Linux: _apt-get install poedit_ OR
 
 1. Load the **bCNC.pot** file (it is at the **root** folder of the bCNC repository). A dialog will then prompt you to specify the language you'll be translating to.
 
-1. Now you will see all of the sentences that need translation, but do not start translating yet. Instead, go to **Edit->Preferences** and **type in your Name and GitHub username** (i.e. @peter).
+1. Now you will see all of the sentences that need translation, but do not start translating yet. Instead, go to **Edit->Preferences** and **type in your Name and GitHub username** (i.e. _Peter Lang_ in the name field, _@peter_ in the email field).
 
 1. **Save the translation file.** For instance, the Spanish translation is saved as **"locale/es/LC_MESSAGES/bCNC.po"**. You'll need to change the language code to match yours. _Note that the auto-generated bCNC.mo file that appears in that folder is also necessary for the translation._
 
