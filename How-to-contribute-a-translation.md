@@ -15,7 +15,7 @@ Get it from: <http://poedit.net/download> (in Linux: _apt-get install poedit_ OR
 
 **Note:** You can leave any translation as blank, and the original text will be used instead. It is NOT necessary to duplicate the original text.
 
-**Note 2:** As of today (january 2016) some of the sentences are shared among different parts of the GUI, this can make it difficult to accurately describe each functionality (for instance, the "Cut" is used in the context of copy/paste AND as a machining operation).
+**Note 2:** As of today (january 2016) some of the sentences are shared among different parts of the GUI, this can make it difficult to accurately describe each functionality (for instance, "Cut" is used in the context of copy/paste AND as a machining operation).
 
-**Note 3:** There are some very paragraphs of text with detailed error information which is very technical. Don't bother too much with these if you don't have the time. Give more importance to translating the short and descriptive text.
+**Note 3:** There are some paragraphs of text with detailed error information which is very technical. Don't bother too much with these if you don't have the time. Give more importance to translating the short and descriptive text.
 
