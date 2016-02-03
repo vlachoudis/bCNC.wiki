@@ -62,3 +62,4 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 
 ### Video Tutorials
 - [Shapeoko 3 bCNC Beginner Tutorial](https://youtu.be/c-2k48TwU-8)
+- [RaspberryPI CNC](https://youtu.be/0t_-ktP29gY)
