@@ -19,3 +19,10 @@ Get it from: <http://poedit.net/download> (in Linux: _apt-get install poedit_ OR
 
 **Note 3:** There are some paragraphs of text with detailed error information which is very technical. Don't bother too much with these if you don't have the time. Give more importance to translating the short and descriptive text.
 
+Updating the translation
+--
+You may have noticed bCNC is under heavy development. It is thus desirable that you update your contributed translations frequently. In order to do this:
+
+1. Open 'poedit' and select "open existing .PO file". Load the .po file in the LC_messages folder within the directory for the language you want to edit (i.e. "locale/es/LC_MESSAGES/bCNC.po")
+1. Then go to the "Catalog" menu and select the option "Update from .POT file". Select the "bCNC.pot" file in the root directory of bCNC
+1. That's it! You can now proceed to incorporate the missing translations (don't forget to save the .po file frequently to prevent data loss)
