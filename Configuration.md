@@ -5,7 +5,9 @@ of the bCNC.ini in your $HOME directory as $HOME/.bCNC
 
 > Even in windows the **.bCNC** file is created in the user folder. You can reach it easily using the Environment variable %UserProfile% . Hit [Windows key + R] paste %UserProfile% in the Run prompt, then click OK. The user folder will open and there you'll find the **.bCNC** file. Right click and choose "open with" then select notepad.
 
-With a text editor, open the .bCNC file and modify it according to your CNC machine setup.
+You can even view the file using the button in Tool --> Config --> User file.
+
+Open the file with a text editor. Change will be overwritten by bCNC on exist, so close bCNC before save the file.  
 The sections that may be necessary to modify are:
 ***
 *[Connection]*
