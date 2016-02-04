@@ -10,9 +10,9 @@ Note: Keyboard jogging works only when the Canvas is selected or any non-editabl
 **&lt;PgDn&gt;** pan -Z<br>
 **&lt;+&gt;** or **&lt;=&gt;** Increase step by one unit (=current decade)<br>
 **&lt;-&gt;** or **&lt;_&gt;** Decrease step by one unit (=current decade)<br>
-**&lt;1%gt;** Set as step the step1 (default 0.1) value from the configuration<br>
-**&lt;2%gt;** Set as step the step2 (default 1) value from the configuration<br>
-**&lt;2%gt;** Set as step the step3 (default 10) value from the configuration<br>
+**&lt;1&gt;** Set as step the step1 (default 0.1) value from the configuration<br>
+**&lt;2&gt;** Set as step the step2 (default 1) value from the configuration<br>
+**&lt;2&gt;** Set as step the step3 (default 10) value from the configuration<br>
 **&lt;*&gt;** Multiply step by x10<br>
 **&lt;/&gt;** Divide step by /10<br>
 
