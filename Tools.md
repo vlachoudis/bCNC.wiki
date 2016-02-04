@@ -1,11 +1,17 @@
-Essentials which should always be found in your toolbox of every good CNC operator
+Essential tools which should always be in your toolbox
 
 Here you have:
 
-1. A Database of stock materials and End Mills
+* A Database of stock materials and End Mills
 
-2. Common CAM operations
+* Common CAM operations
 
-3. Powerful Macro [Plugins](Plugins) ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.gif)
+* Lot of powerful [Plugins](Plugins) ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.gif)
 
-4. Various Configuration options
+Various Configuration options like:
+
+* [Language](Language) ![](https://github.com/vlachoudis/bCNC/blob/master/icons/globe.gif) selection
+
+* [Machine](Machine) ![](https://github.com/vlachoudis/bCNC/blob/master/icons/tools.gif) parameters
+
+* [Shortcut](Shortcut) ![](https://github.com/vlachoudis/bCNC/blob/master/icons/shortcut.gif) assignation
