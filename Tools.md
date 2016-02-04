@@ -4,7 +4,12 @@ Here you have:
 
 * A Database of stock materials and End Mills
 
-* Common CAM operations
+* Common CAM operations:
+ * Cut
+ * Profile
+ * Pocket
+ * Drill
+ * Tabs
 
 * Lot of powerful [Plugins](Plugins) ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.gif)
 
