@@ -53,3 +53,19 @@ The tool change macro will perform these operations:
 * and go back inverting the order -> Raise to Change-Z -> ChangeX,Y and continue the gcode
 
 You can also activate manually the tool change by clicking on the "Change" button.
+
+Tips
+These policies are how the bCNC is expanding (or not) the tool changes commands.
+ - Send M6 commands will send the line as is to the controller. Grbl will refuse it with in error.
+ - Ignore M6 commands will skip completely the M6 and will not send it to the controller. 
+   This is, more or less, what other senders are doing.
+ - Manual Tool Change (WCS):  bCNC will expand the M6 command to a tool change cycle, 
+   and in the end will re-adjust the WCS to match the new offset of the tool. 
+   It has advantages of being persistent between reset of the controller, 
+   however the WCS will always reflect the tool mounted on the spindle and no longer the workpiece.
+ - Manual Tool Change (TLO):  bCNC will expand the M6 as before and instead of setting the WCS 
+   will set the TLO variable of Grbl to match the difference in offset between the tool you did 
+   the calibration and the new one. This is the standard way of working on big machines were the WCS
+   reflects the piece mounted and not the tool. However you would need to have a calibrated "probe" tool 
+   that gives you always the same reference. The TLO will be lost on reset of the controller.
+
