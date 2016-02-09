@@ -54,7 +54,9 @@ The tool change macro will perform these operations:
 
 You can also activate manually the tool change by clicking on the "Change" button.
 
-Tips
+
+***
+**Tips**
 These policies are how the bCNC is expanding (or not) the tool changes commands.
  - Send M6 commands will send the line as is to the controller. Grbl will refuse it with in error.
  - Ignore M6 commands will skip completely the M6 and will not send it to the controller. 
