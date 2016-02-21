@@ -43,7 +43,7 @@ Notes:<br>
 
 7. Now if you run a g-code with the probe information loaded the g-code will be altered during run-time to take care of the z-deformation.<br>
 
-***Notes***
+***Notes***<br>
 1. G1 commands will be split in multiple segments if needed.<br>
 2. G2/G3 commands will be converted to multi-line segments (unfortunately). The precision
     of the conversion is controlled in the [Configuration](Configuration) with the variable
