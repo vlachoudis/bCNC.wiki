@@ -15,15 +15,22 @@ The ***WCS*** tab provides:
  Just enter the 3 coordinates of the probe direction and click ***Probe***. Once the probe hits or the path is ended the probed coordinate (Machine coordinate) will be displayed
 
 ### Autolevel
+![](https://groups.google.com/group/cyclone-pcb-factory/attach/93255ac3d3141/bCNC_autolevel_info.png?part=0.1)  
+
 1. Be sure the machine has been homed.
+
 2. Enter the values of the working area you wish to probe on X/Y min and maximum coordinates.<br>
   Alternatively, you can click on the button ***Margins*** which will get the margins of the loaded g-code file
+
 3. Set the number of steps in X and Y you wish to scan.
+
 4. Enter the Zmin for probing and Zmax (equivalent to Zsafe) and the desired feed rate for probing.
   Too high feed rates might results in inaccurate probing. Too slow will take quite some time.
-  Height of probe tip must be less than Zmax above the work surfacw
+  Height of probe tip must be less than Zmax above the work surface.
+
 5. When everything is ready and the probe tool is connected click on ***Scan***. bCNC will run a probing cycle testing every individual point and its z coordinate will be displayed on the canvas. (If you have the Menu->View->Probe selected)
-6. Once the probe cycle is finished move the gantry to any location you wish to set the z coordinate as known/set and click the ***Zero*** (on the autoLevel scree). This action will make the z-height map relative to this X/Y location. Then set z-axis to zero.<br>
+
+6. Once the probe cycle is finished move the gantry to any location you wish to set the z coordinate as known/set and click the ***Zero*** (on the autoLevel screen). This action will make the z-height map relative to this X/Y location. Then set z-axis to zero.<br>
 Notes:<br>
  - Failure to click ***Zero*** under Probe -> Autolevel will prompt you with a dialog box. This is a safety feature to prevent machine crashes when loading a probe file.
  
@@ -33,23 +40,19 @@ Notes:<br>
  - Use the Probe command on the Probe Group Box to probe only in negative Z direction 
  - When the tool touches the surface click on the ***Set Zero***
  - Set the Z coordinate as zero using the **Z=0** button
+
 7. Now if you run a g-code with the probe information loaded the g-code will be altered during run-time to take care of the z-deformation.<br>
 
 ***Notes***
-1. G1 commands will be split in multiple segments if needed
+1. G1 commands will be split in multiple segments if needed.<br>
 2. G2/G3 commands will be converted to multi-line segments (unfortunately). The precision
     of the conversion is controlled in the [Configuration](Configuration) with the variable
-    accuracy.
+    accuracy.<br>
 3. Probing information can be saved/recall from a file. Menu->File->probe.<br>
-4. The probe information file must be given a .probe extension.
+4. The probe information file must be given a .probe extension.<br>
    ***WARNING***
    If a file exists with the same filename as the g-code and with an extension .probe it will
    automatically be loaded. ***This can be dangerous if it is done by mistake!***
-
-![](https://groups.google.com/group/cyclone-pcb-factory/attach/93255ac3d3141/bCNC_autolevel_info.png?part=0.1)  
-
-
-***
 
 ***External Reference***
 - A good post on [PCB-Milling](http://frankpiesik.org/2014/11/24/my-pcb-milling-toolchain/) experience using bCNC as autoleveler (courtesy of Frank Piesik)
