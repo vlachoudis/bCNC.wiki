@@ -10,6 +10,7 @@ Here a list of actual plugins:
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/driller.gif) [Driller](Driller)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/flatten.gif) [Flatten](Flatten)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.gif) [Gear](Gear)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/halftone.gif) [Halftone](Halftone)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/heightmap.gif) [Heightmap](Heightmap)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/midi2cnc.gif) [Midi2CNC](Midi2CNC)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/pyrograph.gif) [Pyrograph](Pyrograph)
