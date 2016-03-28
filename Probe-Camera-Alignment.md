@@ -43,7 +43,7 @@ with this height.
 
 ![Mark Camera](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Camera/Camera_06.png)
 - With the hole fitting exactly on the cross hair, click on 'Register' **2.Camera**
-- The offset of the camera with respect to the spindle should be disabled in the input fields.
+- The offset of the camera with respect to the spindle should be displayed in the input fields.
 - Calibration is complete.
 
 ## Orientation of gcode
