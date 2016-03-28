@@ -16,3 +16,5 @@ In my machine
 - On the side I've added 2 high power leds connected to the USB 5V via a 100Ohm resistor. The resistors are used to reduce a bit the light from the high power leds otherwise the camera is blinded.
 - The plastic base is mounted on an aluminium angle with 3 screws and a spring in between to align the camera perpendicular to the X-Y plate.
 ![My web camera](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Camera/Camera_01.jpg)
+- I've mounted the camera with an aluminium bar that I've drilled a few holes to adjust the height
+![Mounting bracket](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Camera/Camera_02.jpg)
