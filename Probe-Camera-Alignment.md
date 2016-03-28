@@ -12,7 +12,7 @@ Any USB camera that can be recognized by **opencv** will work with bCNC.
 In my machine
 - I've bought a cheap web camera, with a clip that mounts on top of the laptop screen. The resolution is a bit crapy 352x288, despite that it gives very nice results.
 - I removed the plastic cover and milled a plexiglass base.
-- I've inserted the camera using a double sided adhesive tape.
+- I've inserted the camera PCB using a double sided adhesive tape.
 - On the side I've added 2 high power leds connected to the USB 5V via a 100Ohm resistor. The resistors are used to reduce a bit the light from the high power leds otherwise the camera is blinded.
 - I've adjust the lens of the camera to focus to the appropriate distance.
 - **Note:** Focusing at small distances the camera distorts a lot the image like a fish eye lens
