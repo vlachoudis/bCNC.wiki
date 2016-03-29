@@ -13,7 +13,7 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/hand.gif) [Jogging](Jogging)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/axes.gif) [WCS/Workspaces](WorkSpaces)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/measure.gif) [Probe/Auto Level](AutoLevel)
-- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/camera.gif) [Probe/Camera Alignment](CameraAlignment)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/camera.gif) [Probe/Camera Alignment](ProbeCameraAlignment)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/edit.gif) [Editor](Editor)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/tools.gif) [Tools](Tools)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/start.gif) [Pendant Web remote control](Pendant)
