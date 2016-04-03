@@ -7,6 +7,8 @@ The Camera alignment system permits the user to align in X/Y with accuracies of 
 - Select the appropriate rotation.
 - **Note**: for the moment v0.9.2 the configuration is disabled, you have to manually edit the .bCNC file
 
+note: Be sure you have also installed PIL, OpenCv, ImageTk for your Python.
+
 ## Hardware
 Any USB camera that can be recognized by **opencv** will work with bCNC. 
 In my machine
