@@ -13,11 +13,11 @@ note: This material provided by Erik Shorb via email.
 5. Start bCNC
 
 6. Connect to CNC via bCNC
-    a. Select File Menu
-    b. Select Serial Port
-    c. Click on Open
-    d. Select Control Menu
-    e. Click on Unlock
+    * Select File Menu
+    * Select Serial Port
+    * Click on Open
+    * Select Control Menu
+    * Click on Unlock
 
 7. Prepare for Autoleveling
     a. Select File Menu
