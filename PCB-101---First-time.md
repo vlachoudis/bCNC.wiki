@@ -1,12 +1,14 @@
 note: This material provided by Erik Shorb via email.
 
-1. Clean Copperclad PCB with steel wool or equivalent until shiny. If you skip this step, you may damage a tool bit when probing.
+1. Clean Copperclad PCB with steel wool or equivalent until shiny. 
+         If you skip this step, you may damage a tool bit when probing.
 
-2. Clamp Copperclad PCB to waste board - want PCB to be held down "flat" and secure. Double-backed tape works well for some.
+2. Clamp Copperclad PCB to waste board - want PCB to be held down "flat" and secure. Double-backed tape works 
+   well for some.
 
-3. Mount First Drill bit in Router
+3. Mount First Drill bit in Router.
 
-4. Roughly locate the Router/bit to starting location
+4. Roughly locate the Router/bit to starting location and turn on CNC machine power.
 
 5. Start bCNC
 
