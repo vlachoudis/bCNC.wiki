@@ -70,7 +70,7 @@ In the .bCNC configuration file add this line :
     probe.ribbon = Connection Probe Run
 
 **x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x**
-**the following was provided by Filipo to the wmail list on 15 May 2016**
+**the following was provided by Filipo to the email list on 15 May 2016**
 
 The default configuration doesn't give you the "Run" ribbon in the probe tab. But you can modify some settings to customize the tab and give you a configuration like this:
 
