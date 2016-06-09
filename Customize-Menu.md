@@ -15,8 +15,4 @@ In the file you have to add this line in [bCNC] section:
 
 The **Run** option will add the buttons you want.
 
-Another customization I like in my setup is to bind some shortcut to the run-stop buttons. In this way I have some physical button to use. Go to Tools-->Shortcut and customize some buttons:
-
-![Custom Shortcut](https://cloud.githubusercontent.com/assets/1007007/15274807/fc019f0e-1abb-11e6-9054-353a65462c69.png)
-
-Response to stop command is fast, but if you need a more reliable and secure way to stop your machine consider to add some real physical buttons, GRBL is ready to accept them.
+Restart to take effect.
