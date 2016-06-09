@@ -10,8 +10,9 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 # Contents
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/serial.gif) [Connecting](Connecting)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/config.gif) [Configuration](Configuration)
-  - [Customize DRO](Customize DRO)
-  - [Customize Menu](Customize Menu)
+  - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/font.gif) [Customize DRO](Customize DRO)
+  - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/control.gif) [Customize Menu](Customize Menu)
+  - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/shortcut.gif) [Shortcut](Shortcut)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/hand.gif) [Jogging](Jogging)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/axes.gif) [WCS/Workspaces](WorkSpaces)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/measure.gif) [Probe/Auto Level](AutoLevel)
