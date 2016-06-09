@@ -18,6 +18,7 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/measure.gif) [Probe/Auto Level](AutoLevel)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/camera.gif) [Probe/Camera Alignment](Probe-Camera-Alignment)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/edit.gif) [Editor](Editor)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/load.gif) [FileFormat](FileFormat)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/tools.gif) [Tools](Tools)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/startPendant.gif) [Pendant Web remote control](Pendant)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/terminal.gif) [Command Line](CommandLine)
