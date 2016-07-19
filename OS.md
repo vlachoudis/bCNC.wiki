@@ -52,7 +52,29 @@ However it is strongly recommended to install the latest python release of V2.
 | Windows 7 | 2.7.* | Any 2.7 version should work |
 | Windows 8.1 | 2.7.10 is known to work |
 | Windows 10 | 2.7.* | Any 2.7 version should work |
-  
+
+***
+
+# Mac OSX
+It is recommended to use [Homebrew](http://brew.sh) for installing dependencies.
+
+1) Install Python
+```
+    brew install python
+````
+2) Install zlib which is required by python-imaging. See notes on [Stackoverflow](http://stackoverflow.com/questions/34631806/fail-during-installation-of-pillow-python-module-in-linux/34631976)
+````
+    brew install homebrew/dupes/zlib
+    brew link zlip --force 
+````
+3) Install pyserial and pillow (python-imaging)
+````
+    pip install pyserial --upgrade
+    pip install pillow
+````
+
+***
+
 # Raspberry Pi
 1. Setup a fresh Raspberry Pi image on an SD card and get it connected to the internet
  - Download the most recent Raspbian image from raspberrypi.org. Make sure to use their recommended methods to upload Raspbian to an SD card.
