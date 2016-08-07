@@ -24,6 +24,7 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/startPendant.gif) [Pendant Web remote control](Pendant)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/terminal.gif) [Command Line](CommandLine)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.gif) [Plugins](Plugins)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/comment.gif) [Scripting](Scripting)
 
 =========================
 ### Installation
