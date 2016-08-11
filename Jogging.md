@@ -23,3 +23,21 @@ Use the  ![Gantry](https://github.com/vlachoudis/bCNC/blob/master/icons/gantry.g
 ### Command line
 Enter directly a ***G0 X## Y## Z##*** in the command line to move to the desired location
 See even more at [Command Line](CommandLine)
+
+### External Keypad
+You can use an external keypad (USB or wireless) for jogging. This is a cheap and easy method for moving the gantry.<br>
+<br> 
+**&lt;4&gt;** pan +X<br>
+**&lt;6&gt;** pan -X<br>
+**&lt;2&gt;** pan +Y<br>
+**&lt;8&gt;** pan -Y<br>
+**&lt;9;** pan +Z<br>
+**&lt;3;** pan -Z<br>
+**&lt;+&gt;** Increase step by one unit (=current decade)<br>
+**&lt;-&gt;** Decrease step by one unit (=current decade)<br>
+**&lt;*&gt;** Multiply step by x10<br>
+**&lt;/&gt;** Divide step by /10<br>
+**&lt;1&gt;** Homing<br>
+
+If the orientation of the pan keys doesn't fit your setup you can enter a 'swap' parameter in the [Control] section of your .${HOME}/.bCNC file.<br>
+The default is '0'. '1' will rotate the axis clockwise, '-1' counter clockwise.
