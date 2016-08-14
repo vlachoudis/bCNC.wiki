@@ -104,6 +104,8 @@ It work on this platform:
 
 You can order the SD card with the **Olimex official  Debian Wheezy image (rel 10)**
 
+**EDIT: Tested and is working also on the Armbian Platform, that works on many SBC boards**
+
 Or you can download and write the same image on a  SD card as described in the above link, around the mid of the page (it is a long page and there you will find all the information you need)  
 
 ## VGA Output
@@ -125,5 +127,14 @@ After you install the drivers the default terminal settings for the port associa
 
 ## Software
 
-When you are connected with the board you are in a serial console and you can launch the command to set the display type and resolution and then install the required additional software (notably Pyserial ). It is Debian Linux and you have preinstalled the appropriate tools (apt-get).
+When you are connected with the board you are in a serial console and you can launch the command to set the display type and resolution and then install the required additional software:
+
+With both of the tested software you use Debian Linux or a derivative (Ubuntu) and you have preinstalled most of the software, or using the appropriate tools (apt-get) you can install the remaining packages.
+
+Notably you have to install in Debian:
+
+python-tk (tkinter)
+pyserial (py serial)
+
+
 ***
