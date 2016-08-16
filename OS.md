@@ -129,6 +129,11 @@ After you install the drivers the default terminal settings for the port associa
 
 When you are connected with the board you are in a serial console and you can launch the command to set the display type and resolution and then install the required additional software:
 
-With both of the tested software you use Debian Linux or a derivative (Ubuntu) and you have preinstalled most of the software, or using the appropriate tools (apt-get) you can install the remaining packages as described in the Linux section, some packages may change their name from Ubuntu to Debian, but with a little search will help you) .
+With both of the tested software you use Debian Linux so the packages to install are:
+`sudo apt-get install python-pil python-pmw python-tk python-serial`
+
+The remaining as far as i know are installed by deafult.
+
+
 
 ***
