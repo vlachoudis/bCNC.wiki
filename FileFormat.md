@@ -1,5 +1,6 @@
 ### File formats
 - **G-Code** Native import/export of g-code, with automatic expansion of canned cycles.
+- **G-Code Clean** Export enabled blocks, without bCNC metadata, in uppercase (for better compatibility with other software)
 - **DXF** importing and exporting with some limitations (e.g. text is ignored, unless exploded)(But with colors!)
   Setting the
 
