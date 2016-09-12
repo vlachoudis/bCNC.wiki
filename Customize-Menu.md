@@ -8,8 +8,10 @@ The default configuration doesn't give you the "Run" ribbon in the probe tab. In
 To do this you have to manually change the **.bCNC** configuration file. At the moment this have to be done with an external editor. 
 
 _The file is created in your user directory. **It's NOT** the "bCNC.ini" file in the bCNC folder. The exact location of this file depends on you operating system. 
+
 For a fast find click in the Tool ribbon and then the configure tab. A user file button will be displayed. Click an then the ./bcn file will be shown.  
 ![User File](http://i.imgur.com/mAWj12G.png)
+
 Here for windows: Hit [Windows key + R] paste %UserProfile% in the Run prompt, then click OK. The user folder will open and there you'll find the .bCNC file. Right click and choose "open with" then select notepad._
 
 
