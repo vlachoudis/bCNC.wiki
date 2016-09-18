@@ -12,6 +12,7 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/config.gif) [Configuration](Configuration)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/font.gif) [Customize DRO](Customize DRO)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/control.gif) [Customize Menu](Customize Menu)
+  - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/control.gif) [Customize GUI](Customize GUI)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/shortcut.gif) [Shortcut](Shortcut)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/event.gif) [Events](Events)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/hand.gif) [Jogging](Jogging)
