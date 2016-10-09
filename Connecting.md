@@ -7,7 +7,7 @@
 - Press the ![Open](https://github.com/vlachoudis/bCNC/blob/master/icons/serial.gif)
   ***Open*** button (this operation can be automated by setting openserial=1 in [Configuration](Configuration) file)
 
-- Once connected the status will display ***Locked*** use the ![Unlock] (https://github.com/vlachoudis/bCNC/blob/master/icons/unlock.gif) ***unlock*** button to move grbl to an idle [state](States).
+- For versions prior to 0.6: Once connected the status will display ***Locked*** use the ![Unlock] (https://github.com/vlachoudis/bCNC/blob/master/icons/unlock.gif) ***unlock*** button to move grbl to an idle [state](States).  For versions after 0.9.6, bCNC will display idle state after grbl executes valid g-code so there is no requirement to ***unlock***. Jogging, play, pause, resume, stop will clear the connection status and will show grbl state.
 
 - Click on the ![Terminal](https://github.com/vlachoudis/bCNC/blob/master/icons/terminal.gif)
   ***Terminal*** tab to see the welcome message of Grbl or any possible error messages
