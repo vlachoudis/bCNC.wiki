@@ -65,7 +65,7 @@ It is recommended to use [Homebrew](http://brew.sh) for installing dependencies.
 2) Install zlib which is required by python-imaging. See notes on [Stackoverflow](http://stackoverflow.com/questions/34631806/fail-during-installation-of-pillow-python-module-in-linux/34631976)
 ````
     brew install homebrew/dupes/zlib
-    brew link zlip --force 
+    brew link zlib --force 
 ````
 3) Install pyserial and pillow (python-imaging)
 ````
