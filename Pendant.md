@@ -1,5 +1,5 @@
 ## What is it?
-Pendant is a nice feature available in bCNC that consists of simple web pages running silently in background  that allow easy remote control of your machine.
+Pendant is a nice feature available in bCNC that consists of simple web pages running silently in background that allow easy remote control of your machine.
 
 ### How to access
 Open your web browser to the link <http://IP:8080> where IP is the ip addres where bCNC is running. If you want to have a test in the same machine bCNC is running you can use <http://localhost:8080>.  
@@ -11,8 +11,8 @@ Accessing pendant from an external network involves configuring your router by p
 
 ### Using pendant
 After the page is loaded you'll see some familiar buttons with the same functionality of the usual interface. Enjoy the progress of your work comfortably away from the computer bCNC is running on.  
-It's also possible to use pendat to ***upload*** a file to the host pc running bCNC. There is a "select file" button that will open a file chooser Dialog. This will allow you to browse the local file system and, once confirmed, will upload the file to a user folder in the remote pc. If bCNC is not already running, the new file will be ***automatically loaded***, ready to be launched.  
-It's an easy way to move file from a cam station to bCNC without configuring shared folder or useing a usb key.
+It's also possible to use pendant to ***upload*** a file to the host pc running bCNC. There is a "select file" button that will open a file chooser Dialog. This will allow you to browse the local file system and, once confirmed, will upload the file to a user folder in the remote pc. If bCNC is not already running, the new file will be ***automatically loaded***, ready to be launched.  
+It's an easy way to move file from a cam station to bCNC without configuring shared folder or using a usb key.
 
 ###Camera live stream
 Accessing to <http://IP:8080/camera.html> you can enjoy also a remote video of your camera if you installed opencv dependency.
