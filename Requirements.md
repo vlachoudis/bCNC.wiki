@@ -10,6 +10,7 @@
 - [PIL](https://python-pillow.github.io/) pillow library is needed for displaying the elevation as a colour map.
   * For most Linux OS, it can be found under the name `python-imaging-tk`.
   * For OpenBSD, it's in the `graphics/py-Pillow` port.
+  * As well the numeric python `python-numpy`
 
 ## Camera
 - [OpenCV](http://opencv.org) is needed for capturing and streaming camera images.
