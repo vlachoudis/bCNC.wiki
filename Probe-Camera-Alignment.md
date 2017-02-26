@@ -5,14 +5,14 @@ The Camera alignment system permits the user to align in X/Y with accuracies of 
 - The camera alignment system requires the presence of **python-opencv** module
 - Select the camera from "Tools -> Config -> Camera".
 - Select the appropriate rotation.
-- **Note**: for the moment v0.9.2 the configuration is disabled, you have to manually edit the .bCNC file
 
 note: Be sure you have also installed PIL, OpenCv, ImageTk for your Python.
 
 ## Hardware
 Any USB camera that can be recognized by **opencv** will work with bCNC. 
-In my machine
-- I've bought a cheap web camera, with a clip that mounts on top of the laptop screen. The resolution is a bit crapy 352x288, despite that it gives very nice results.
+One option is to buy an USB endoscopic camera. They are cheap and come with a long cable and LEDs. Resolution should be 640x480.
+Another option is this:
+- I've bought a cheap web camera, with a clip that mounts on top of the laptop screen. The resolution is a bit crappy 352x288, despite that it gives very nice results.
 - I removed the plastic cover and milled a plexiglass base.
 - I've inserted the camera PCB using a double sided adhesive tape.
 - On the side I've added 2 high power leds connected to the USB 5V via a 100Ohm resistor. The resistors are used to reduce a bit the light from the high power leds otherwise the camera is blinded.
@@ -38,8 +38,8 @@ with this height.
 - Go to 'Probe->Camera' and click on 'Register' **1.Spindle**
 
 ![Aligning Camera to hole](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Camera/Camera_05.jpg)
-- Jog the camera to center the hole.
-- At this point you can set the **Diameter** of the tool used in the Camera dialog
+- Jog the camera to centre the hole.
+- At this point you can set the **Diameter** of the tool used in the Camera dialogue
 - Experiment with the **Scale** so that the cross hair circle fits exactly the hole.
   Note: this step is not important but gives nicer visual results. 
 
@@ -54,16 +54,16 @@ with this height.
  
 ![Switch to Camera system](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Camera/Camera_07.png)
 - Switch to the camera system, by clicking the "Switch" button on the ribbon.
-  The button is creating a virtual offset with **G92** on the present workspace so as the center is moved
+  The button is creating a virtual offset with **G92** on the present workspace so as the centre is moved
   to the camera location.
-- By switching back to the spindle, the offset is canceled with a **G92.1** command
+- By switching back to the spindle, the offset is cancelled with a **G92.1** command
 
 ![Add 1st Orientation marker](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Camera/Camera_08.png)
 - Change to the "Probe -> Probe" tab
 - In the PCB the holes are 0.6mm, so I set the Diameter to 0.6mm
 - Jog the camera to a known location. In this example I've used a couple of drilled holes.
 - Click on the **Orient -> Add** button
-- Click with the mouse to the line on the center of the hole.
+- Click with the mouse to the line on the centre of the hole.
   **Note:** there is a snapping mechanism in bCNC, that will snap to the closest gcode control point
 
 ![Jog to 2nd marker](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Camera/Camera_09.png)
