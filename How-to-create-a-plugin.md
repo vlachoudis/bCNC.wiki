@@ -33,7 +33,7 @@ class Tool(Plugin):
 		Plugin.__init__(self, master)
 		self.name = "MyPlugin"		#<<< This will be the name of the plugin show in the tool ribbon button
 		self.icon = "lamp"			#<<< This is the name of gif file used as icon for the ribbon button. It will be search in the "icons" subfolder
-		
+		self.group = "Generator"	#<<< This is the name of group that plugin belongs
 		#Here we are creating the widgets presented to the user inside the plugin
 		#Name, Type , Default value, Description
 		self.variables = [			#<<< Define a list of components for the GUI
