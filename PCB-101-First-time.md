@@ -44,7 +44,9 @@ note: This material provided by Erik Shorb via email.
       a higher value ( and perhaps consider leveling waste board and/or machine)
     * CONFIRM PROBE CLIPS TO PCB AND TOOL BIT - FAILURE TO DO SO BEFORE PROCEEDING MAY RESULT IN A DAMAGED BIT.
     * Click on Scan
-    * Optional - Return to X/Y zero - in Command: (at bottom) enter G0 X0 Y0
+    * Return to X/Y zero - in Command: (at bottom) enter G0 X0 Y0
+    * Return to Z zero - in Command: (at bottom) enter G0 Z0
+    * At top click at "Zero" in menu for Autolevel to adjust measured values (@vlachoudis: why this is required?)
     * REMOVE PROBE CONNECTION TO TOOL BIT.
 
 9. Load first Drill gcode file
@@ -105,4 +107,3 @@ note: This material provided by Erik Shorb via email.
     * Select Control menu
     * Click on Start.
     * When routing is complete, if manually controlling power to your router, turn it off.
-
