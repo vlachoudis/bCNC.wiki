@@ -1,4 +1,4 @@
-For the moment there is no graphical interface to modify the configuration, one will be created one in the future.
+For the moment there is no graphical interface to modify the configuration, one will be created in the future.
 
 The easiest way is first to launch bCNC and close it. The first time it will create a clone
 of the bCNC.ini in your $HOME directory as $HOME/.bCNC 
