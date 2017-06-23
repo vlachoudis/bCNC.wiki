@@ -1,9 +1,9 @@
 Welcome to the bCNC wiki!
-=========================
+***
 
 ![bCNC screenshot](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/bCNC.png)
 
-###Advise:
+### Advise:
 Most of the documentation here is shown using screen captures from bCNC version 0.5.  
 From version 0.6 a **new interface** has been introduced, with a lot of new features and a complete restyle, but which still needs to be documented. Nevertheless all commands and concepts presented here are available in the new version, maybe in a different place or form.
 
@@ -27,12 +27,12 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.gif) [Plugins](Plugins)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/comment.gif) [Scripting](Scripting)
 
-=========================
+***
 ### Installation
 - [Requirements](Requirements)
 - List of successful [OS](OS) installations
 
-=========================
+***
 ### Tutorials
 - [Simple Clamps](Simple Clamps)
 - [Hello World! Mill a bowl](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
