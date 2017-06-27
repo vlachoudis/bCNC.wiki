@@ -36,7 +36,7 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 ### Tutorials
 - [Simple Clamps](Simple Clamps)
 - [Hello World! Mill a bowl](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
-- [How to create a plugin](How to create a plugin)
+- [How to create a plugin](How-to-create-a-plugin)
 - [How to contribute a translation to your own language](How to contribute a translation)
 - [PCB 101 First time](PCB-101-First-time)
 
