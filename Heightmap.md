@@ -20,6 +20,3 @@ To:<br>
 <p><a href="https://cloud.githubusercontent.com/assets/1007007/11279773/c34f7924-8ef2-11e5-9eee-479b257281e0.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/1007007/11279773/c34f7924-8ef2-11e5-9eee-479b257281e0.PNG" alt="wp_20151119_19_18_18_pro" style="max-width:100%;"></a></p>
 
 <p>It needs PIL and try to use numpy if installed.</p>
-
-
-      </div>
