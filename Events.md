@@ -1,8 +1,8 @@
 # Events
 
-bCNC allow to execute some user software when certian events are raised.  
-Here the description of menaged events:
-- onstart : executed at the beginig of gcode execution.
+bCNC allow to execute some user software when certain events are raised.  
+Here the description of managed events:
+- onstart : executed at the beginning of gcode execution.
 - onstop: executed when the stream of gcode is stopped.
 
 To define the command executed you can fill the text field in:
