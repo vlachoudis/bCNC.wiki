@@ -48,6 +48,27 @@ with this height.
 - The offset of the camera with respect to the spindle should be displayed in the input fields.
 - Calibration is complete.
 
+## Advanced camera calibration (experimental and subject to change)
+
+If you can't set your camera straight, you can follow the step-by-step procedure below.
+The theory behind this method is that if the camera is not too tilted, there is always a line orthogonal to the bed and passing through the camera lens.
+
+1. Jog the gantry to align the camera on top of a "vertical" or "horizontal" line (along the X or Y axis).
+   You can mill (or engrave with a laser) such a line beforehand.
+2. Set the rotation in the Probe/Camera form, so that the line looks straight on the picture.
+
+3. Now jog the camera on top of a point. You can mill or engrave it beforehand.
+4. Jog(Z) the gantry as low as possible, and jog(X+Y) so that the point is in the center of the haircross.
+5. Jog(Z) the gantry as high as possible.
+6. Adjust the Haircross Offset values (X and Y) so that the haircross match the point.
+7. Go back to 4., repeat until the haircross match the point at any Z height.
+
+Alternate method to find Haircross Offset:
+3. Place a mirror flat under the camera
+4. Jog(Z) the camera as high as possible
+5. Adjust Haircross Offset to match the haircross and the camera lens
+
+
 ## Orientation of gcode
 - This is an example on how to orientate the g-code to fit the object present in the machine.
 - For testing I've placed at a random position and orientation a PCB that I've made some time ago.
