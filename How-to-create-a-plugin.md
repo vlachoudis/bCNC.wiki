@@ -30,8 +30,8 @@ class Tool(Plugin):
 	# WARNING the __doc__ is needed to allow the string to be internationalized
 	__doc__ = _("""This is my plugin""")			#<<< This comment will be show as tooltip for the ribbon button
 	def __init__(self, master):
-		Plugin.__init__(self, master)
-		self.name = "MyPlugin"		#<<< This will be the name of the plugin show in the tool ribbon button
+		Plugin.__init__(self, master,"MyPlugin")
+		#MYPlugin: is the name of the plugin show in the tool ribbon button
 		self.icon = "lamp"			#<<< This is the name of gif file used as icon for the ribbon button. It will be search in the "icons" subfolder
 		self.group = "Generator"	#<<< This is the name of group that plugin belongs
 		#Here we are creating the widgets presented to the user inside the plugin
