@@ -1,5 +1,3 @@
-#Scripting
-
 bCNC allow to use python inside gCode.
 Proceed a line with the **%** symbol and the line will be evaluated by the sender.
 
