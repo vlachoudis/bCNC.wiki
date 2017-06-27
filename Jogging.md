@@ -39,5 +39,5 @@ You can use an external keypad (USB or wireless) for jogging. This is a cheap an
 **&lt;/&gt;** Divide step by /10<br>
 **&lt;1&gt;** Homing<br>
 
-If the orientation of the pan keys doesn't fit your setup you can enter a 'swap' parameter in the [Control] section of your .${HOME}/.bCNC file.<br>
+If the orientation of the pan keys doesn't fit your setup you can enter a 'swap' parameter in the [Control](Control) section of your .${HOME}/.bCNC file.<br>
 The default is '0'. '1' will rotate the axis clockwise, '-1' counter clockwise.
