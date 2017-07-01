@@ -1,9 +1,9 @@
 - This is an example on how to orientate the g-code to fit the object present in the machine.
-- For testing I've placed at a random position and orientation a PCB that I've made some time ago.
+- For testing I've placed at a random position and orientation, a PCB that I made some time ago.
  
 ![Switch to Camera system](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Camera/Camera_07.png)
 - Switch to the camera system, by clicking the "Switch" button on the ribbon.
-  The button is creating a virtual offset with **G92** on the present workspace so as the centre is moved
+  The button creats a virtual offset with **G92** on the present workspace as the centre is moved
   to the camera location.
 - By switching back to the spindle, the offset is cancelled with a **G92.1** command
 
@@ -32,7 +32,7 @@
 ![Add 3rd Marker](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Camera/Camera_13.png)
 - Add the 3rd marker
 - **Note:** 2 markers are sufficient, but the more you provide the more accurate the system is going to be determined. bCNC is solving an overdetermined system to find the best match.
-- **Note:** observe always the error for each marker. If too high you can move the marker with the mouse or delete and add again.
+- **Note:** always observe the error for each marker. If too high, you can move the marker with the mouse or delete and add again.
 
 
 ![Orientation gcode](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/Camera/Camera_14.png)
