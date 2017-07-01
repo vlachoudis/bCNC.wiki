@@ -1,6 +1,6 @@
 ## DRO (Digital Read Out)
 
-Is very easy change the Font used by DRO. The font type and size are defined in the Tools->Font section of bCNC.  
+It is very easy to change the Font used by DRO. The font type and size are defined in the Tools->Font section of bCNC.  
 The format used is **Font name,Size,Options** where:
 - Font name = is a font name present in your system
 - Size = is the size in DPI, negative size uses true pixels
