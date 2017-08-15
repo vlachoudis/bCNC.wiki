@@ -72,8 +72,9 @@ However it is strongly recommended to install the latest python release of V2.
 It is recommended to use [Homebrew](http://brew.sh) for installing dependencies.
 
 1) Install Python
+You can install python with two different options. The first option links against Apple's tcl-tk library which has been found to cause some issues locking up python when using bCNC. The recommended option is to add the **--with-tcl-tk** parameter which will download the latest version of tcl and link python against it. This fixed a problem with editing the User buttons in one instance.
 ```
-    brew install python
+    brew install python --with-tcl-tk
 ````
 2) Install zlib which is required by python-imaging. See notes on [Stackoverflow](http://stackoverflow.com/questions/34631806/fail-during-installation-of-pillow-python-module-in-linux/34631976)
 ````
