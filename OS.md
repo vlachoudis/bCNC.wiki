@@ -73,15 +73,24 @@ It is recommended to use [Homebrew](http://brew.sh) for installing dependencies.
 
 1) Install Python
 You can install python with two different options. The first option links against Apple's tcl-tk library which has been found to cause some issues locking up python when using bCNC. The recommended option is to add the **--with-tcl-tk** parameter which will download the latest version of tcl and link python against it. This fixed a problem with editing the User buttons in one instance. If you have already installed python and have issues with tcl-tk then try the reinstall command instead of install (with the options below).
-```
+````
     brew install python --with-tcl-tk
 ````
-2) Install zlib which is required by python-imaging. See notes on [Stackoverflow](http://stackoverflow.com/questions/34631806/fail-during-installation-of-pillow-python-module-in-linux/34631976)
+2) Activate the brew python version. At the time of writing, the standard "brew link python" method no longer works. Put the brew path before the OS provided PATH in your profile files. See notes on [homebrew github](https://github.com/Homebrew/homebrew-core/issues/15746)
+For example, in your .bash_profile and/or .profile, add the following line (or adapt the PATH line that is in there already), and restart the terminal session.
+````
+export PATH=$(brew --prefix)/opt/python/libexec/bin:${PATH}
+````
+3) Install a recent version of tcl-tk. At the time of writing, you may need the dev version, in order to avoid a SIGABRT. See notes on [homebrew github](https://github.com/Homebrew/homebrew-core/issues/12808)
+````
+brew install --devel tcl-tk
+````
+4) Install zlib which is required by python-imaging. See notes on [Stackoverflow](http://stackoverflow.com/questions/34631806/fail-during-installation-of-pillow-python-module-in-linux/34631976)
 ````
     brew install homebrew/dupes/zlib
     brew link zlib --force 
 ````
-3) Install pyserial and pillow (python-imaging)
+5) Install pyserial and pillow (python-imaging)
 ````
     pip install pyserial --upgrade
     pip install pillow
