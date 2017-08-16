@@ -25,19 +25,6 @@ If downloaded as zip file, extract it to a preferred location, open the folder a
 Happy milling!
 
 ***
-# Linux
-Ubuntu 16.10  x32
-
-Used the above instructions for 14.04 -- EXCEPT:
-to actually open it, I had to:
-
-```
-	./bCNC.py
-```
-
-happy milling!
-
-***
 
 # OpenBSD
 
