@@ -45,3 +45,12 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 - [Milling with Cyclone PCB Factory and bCNC](https://youtu.be/tWrt1B1CeP0)
 - [RaspberryPI CNC](https://youtu.be/0t_-ktP29gY)
 - [Step-by-step milling of a PCB (Cyclone & bCNC)](https://www.youtube.com/watch?v=QUczwHr8ieY)
+
+### Supporting the program
+There are several ways to support the program.
+- [Donations]
+- Bug reporting: The code is quite stable, however there should be plenty of bugs. Please try to be concise and provide all necessary material/files/information to reproduce the bug. 
+- Documentation: This is of primary importance to keep the wiki up to date and synchronized with the code. Any help is appreciated, simple typo corrections, better or up to date screen shots, better explanations, tutorials, like to video-tutorials on youtube etc.
+- Translations: Translating the program to other languages look the tutorial on [How to contribute a translation to your own language](How-to-contribute-a-translation)
+- Plugins: there is a powerful mechanism to create custom plugins for generating or manipulating the gcode. If you develop something that can be of general interest please send it to the author to include in the program
+- Code development: Any help from code writing, ideas, constructive criticism,... in the code development is more than welcome.
