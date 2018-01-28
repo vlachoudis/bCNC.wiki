@@ -12,7 +12,7 @@ The sections that may be necessary to modify are:
 ***
 *[Connection]*
 - baud = 115200
-- port = /dev/ttyACM0
+- port = /dev/ttyACM0    ; Over Ethernet: socket://192.168.1.120:23
 - pendant = 0/1
    ***; 1 to start automatically the pendant web server***
 - pendantport = 8080
