@@ -51,6 +51,6 @@ There are several ways to support the program.
 - [Donations](Donations)
 - **Bug reporting**: The code is quite stable, however there should be plenty of bugs. Please try to be concise and provide all necessary material/files/information to reproduce the bug. 
 - **Documentation**: This is of primary importance to keep the wiki up to date and synchronized with the code. Any help is appreciated, simple typo corrections, better or up to date screen shots, better explanations, tutorials, like to video-tutorials on youtube etc.
-- **Translations**: Translating the program to other languages look the tutorial on [How to contribute a translation to your own language](How-to-contribute-a-translation)
+- **Translations**: Translating the program to other languages. Look at the tutorial on [How to contribute a translation to your own language](How-to-contribute-a-translation)
 - **Plugins**: there is a powerful mechanism to create custom plugins for generating or manipulating the gcode. If you develop something that can be of general interest please send it to the author to include in the program
 - **Code development**: Any help from code writing, ideas, constructive criticism,... in the code development is more than welcome.
