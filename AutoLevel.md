@@ -5,7 +5,7 @@ The ***WCS*** tab provides:
 
 ###WCS (Work Coordinate System)
 - **G54** to **G59** buttons switch between different coordinate system  
-- **set** button force coordinate for not null values of X,Y and Z input box  
+- **set** button force coordinate for non null values of X,Y and Z input box  
 - **Zero** button force all coordinate to zero  
 - **X=0**, **Y=0** and **Z=0** force specific axis reference to zero  
 - **TLO set** button save Tool Offset as specify into input box  
