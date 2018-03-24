@@ -1,6 +1,6 @@
 ***bCNC*** automatically gets the coordinates of the set workspaces from Grbl when the 
 ![WCS](https://github.com/vlachoudis/bCNC/blob/master/icons/axes.gif) ***WCS***
-tab is selected. You can select the desired workspace or modify a workspac.
+tab is selected. You can select the desired workspace or modify a workspace.
 <p>
 For all actions: _Grbl should be connected and unlocked_
 
