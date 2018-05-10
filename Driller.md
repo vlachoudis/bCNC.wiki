@@ -8,6 +8,7 @@ It works also with G2/G3 arcs
 Parameters:
 
 *  Distance between holes : is the distance from the center of one hole to the next one.
-*  Target depth : is the Z depth to reach
+*  Target depth : is the Z depth to reach.
 *  Peck : is the distance drilled before exiting to clean the hole of chips. If 0 the hole is drilled in one pass.
 *  Dwell time : is a waiting time at the bottom of the hole. This increase the accuracy of the hole depth.
+*  Use anchor : use only the anchor points for the holes
