@@ -38,6 +38,8 @@ OpenBSD 5.8 is known to work.  You'll need to install the dependencies, which ar
 From a terminal (**cmd**) you can execute the command (where PythonXX is your python installation directory)
 ```
 C:\PythonXX\Scripts\easy_install pyserial
+depending on the Windows installtion, the commandline might start with "C:\Users\USERNAME>" copy-pasting the command will still work.
+
 ```
 - [Download](https://github.com/vlachoudis/bCNC/archive/master.zip) or clone the repository to your system.  
 If downloaded as zip file, extract it to a preferred location, open the folder and run **bCNC.bat**  
