@@ -1,4 +1,4 @@
-Welcome to the bCNC wiki!
+## Welcome to the bCNC wiki!
 ***
 
 ![bCNC screenshot](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/bCNC.png)
