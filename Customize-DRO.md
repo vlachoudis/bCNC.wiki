@@ -1,4 +1,4 @@
-## DRO (Digital Read Out)
+# DRO (Digital Read Out)
 
 It is very easy to change the Font used by DRO. The font type and size are defined in the Tools->Font section of bCNC.  
 The format used is **Font name,Size,Options** where:
