@@ -32,6 +32,11 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 - [Requirements](Requirements)
 - List of successful [OS](OS) installations
   - [Linux](OS#linux)
+  - [OpenBSD](OS#openbsd)
+  - [Windows](OS#windows)
+  - [Mac OSX](OS#mac-osx)
+  - [Raspberry Pi](OS#raspberry-pi)
+  - [BananaPi](OS#olimex-olinuxino)
 
 ***
 ### Tutorials
