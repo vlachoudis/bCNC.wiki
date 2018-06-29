@@ -1,4 +1,4 @@
-Here is a short example with exhaustive comments on how to create a simple and useless plugin:
+### Here is a short example with exhaustive comments on how to create a simple and useless plugin:
 
 You can copy everything and put it into a text file with .py extension in the "plugins" directory. It's nice to give the file the same name as your plugin. In this case myplugin.py   
 Start bCNC and test.
