@@ -3,7 +3,7 @@ The ***WCS*** tab provides:
 - An easy way to use the probe function of Grbl  
 - Z mapping of a desired area for possible deformation in the z, and to compensate during the milling process, very useful for PCB milling when errors of a few microns can destroy the board  
 
-###WCS (Work Coordinate System)
+### WCS (Work Coordinate System)
 - **G54** to **G59** buttons switch between different coordinate system  
 - **set** button force coordinate for non null values of X,Y and Z input box  
 - **Zero** button force all coordinate to zero  
