@@ -30,6 +30,8 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 ***
 ### Installation
 - [Requirements](Requirements)
+  - [General requirements](Requirements#general-requirements-to-run-bcnc-are)
+  - [Special requirements (Optional)](Requirements#special-requirements-optional)
 - List of successful [OS](OS) installations
   - [Linux](OS#linux)
   - [OpenBSD](OS#openbsd)
