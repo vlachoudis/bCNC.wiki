@@ -1,6 +1,5 @@
-# Events
+## bCNC can execute some user software when certain events are raised.  
 
-bCNC can execute some user software when certain events are raised.  
 Here is the description of managed events:
 - onstart: executed at the beginning of gcode execution.
 - onstop: executed when the stream of gcode is stopped.
