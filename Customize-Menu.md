@@ -1,5 +1,4 @@
-# Customize Menu
-## How to add the run/pause/stop buttons on others tab
+# How to add the run/pause/stop buttons on others tab
 
 The default configuration doesn't give you the "Run" ribbon in the probe tab. In this example we'll add it there, but the process is similar for other menu/tab. Here the result.
 
