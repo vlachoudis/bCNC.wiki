@@ -1,7 +1,6 @@
 ## Welcome to the bCNC wiki!
 ***
-
-![bCNC screenshot](https://github.com/SteveMoto/bCNC-dev/blob/master/screenshots-wiki-gh/home-1806-1of1_700.png)
+<a href="https://github.com/SteveMoto/bCNC-dev/blob/master/screenshots-wiki-gh/home-1806-1of1.png"><img src="https://github.com/SteveMoto/bCNC-dev/blob/master/screenshots-wiki-gh/home-1806-1of1_700.png" align="center" width="700" height="546" alt="bCNC screenshot"></a>
 
 ### Advise:
 Most of the documentation here is shown using screen captures from bCNC version 0.5.  
