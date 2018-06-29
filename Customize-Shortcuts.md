@@ -1,4 +1,5 @@
-From Tools-> Shortcuts you have access to a list of Keyboard Keys allowed to be binded to **ANY** of:
+## From Tools-> Shortcuts you have access to a list of Keyboard Keys allowed to be binded to **ANY** of:
+
 * bCNC command listed in [Command Line](CommandLine) 
 * Gcode (like MDI commands)
 * SENDHEX command to send character encoded in hex to grbl
