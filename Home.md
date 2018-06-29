@@ -31,7 +31,7 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 ### Installation
 - [Requirements](Requirements)
 - List of successful [OS](OS) installations
-  - [Linux](OS#Linux)
+  - [Linux](OS#linux)
 
 ***
 ### Tutorials
