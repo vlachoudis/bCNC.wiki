@@ -8,7 +8,7 @@ Here a list of actual plugins:
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/bowl.gif) [Bowl](Bowl)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/box.gif) [Box](Box)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/driller.gif) [Driller](https://github.com/vlachoudis/bCNC/wiki/Plugin:-Driller)
-- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/flatten.gif) [Flatten](Flatten)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/flatten.gif) [Flatten](https://github.com/vlachoudis/bCNC/wiki/Plugin:-Flatten)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.gif) [Gear](Gear)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/halftone.gif) [Halftone](Halftone)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/heightmap.gif) [Heightmap](Heightmap)
