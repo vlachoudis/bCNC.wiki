@@ -9,7 +9,7 @@ Here you have:
  * Profile
  * Pocket
  * Drill
- * Tabs
+ * [Tabs](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Tabs-tool)
 
 * Lot of powerful [Plugins](Plugins) ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.gif)
 
