@@ -1,7 +1,7 @@
 ## Welcome to the bCNC wiki!
 ***
 
-![bCNC screenshot](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/bCNC.png)
+![bCNC screenshot](https://github.com/SteveMoto/bCNC-dev/blob/master/screenshots-wiki-gh/home-1806-1.png)
 
 ### Advise:
 Most of the documentation here is shown using screen captures from bCNC version 0.5.  
