@@ -1,5 +1,5 @@
-## GUI (Graphical User Interface)
-### Fit the Graphical User Interface to your needs/hardware
+# GUI (Graphical User Interface)
+## Fit the Graphical User Interface to your needs/hardware
 
 Here a couple of tricks to modify some aspects of the layout:
 
