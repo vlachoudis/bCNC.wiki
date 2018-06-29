@@ -12,12 +12,16 @@ Here a list of actual plugins:
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.gif) [Gear](Gear)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/halftone.gif) [Halftone](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Halftone)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/heightmap.gif) [Heightmap](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Heightmap)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/helical.gif) [Helical](Helical)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/hilbert.gif) [Hilbert](Hilbert)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/jigsaw.gif) [Jigsaw](Jigsaw)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/midi2cnc.gif) [Midi2CNC](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Midi2CNC)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/pyrograph.gif) [Pyrograph](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Pyrograph)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/sketch.gif) [Sketch](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Sketch)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/spirograph.gif) [Spirograph](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Spirograph)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/text.gif) [Text](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Text)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/tile.gif) [Tile](Tile)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/icons/zigzag.gif) [Zig-Zag](Zig-Zag)
 
 
 Help bCNC grow making a new plugin:
