@@ -19,4 +19,4 @@ Various Configuration options like:
 
 * [Machine](Machine) ![](https://github.com/vlachoudis/bCNC/blob/master/icons/tools.gif) parameters
 
-* [Shortcut](Shortcut) ![](https://github.com/vlachoudis/bCNC/blob/master/icons/shortcut.gif) assignation
+* [Shortcut](https://github.com/vlachoudis/bCNC/wiki/Customize-Shortcuts) ![](https://github.com/vlachoudis/bCNC/blob/master/icons/shortcut.gif) assignation
