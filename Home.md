@@ -1,6 +1,6 @@
 ## Welcome to the bCNC wiki!
 ***
-<a href="https://raw.githubusercontent.com/SteveMoto/bCNC-dev/master/screenshots-wiki-gh/bCNC_home-1807-1of1.png"><img src="https://raw.githubusercontent.com/SteveMoto/bCNC-dev/master/screenshots-wiki-gh/bCNC_home-1807-1of1_700.png" align="center" width="700" height="546" alt="bCNC screenshot"></a>
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_home-1807-1of1.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_home-1807-1of1_700.png" align="center" width="700" height="546" alt="bCNC screenshot"></a>
 
 ### Advise:
 Most of the documentation here is shown using screen captures from bCNC version 0.5.  
