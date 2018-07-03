@@ -14,13 +14,13 @@ After the page is loaded you'll see some familiar buttons with the same function
 It's also possible to use pendant to ***upload*** a file to the host pc running bCNC. There is a "select file" button that will open a file chooser Dialog. This will allow you to browse the local file system and, once confirmed, will upload the file to a user folder in the remote pc. If bCNC is not already running, the new file will be ***automatically loaded***, ready to be launched.  
 It's an easy way to move file from a cam station to bCNC without configuring shared folder or using a usb key.
 
-###Camera live stream
+### Camera live stream
 Accessing to <http://IP:8080/camera.html> you can enjoy also a remote video of your camera if you installed opencv dependency.
 
 ### Configuring
 You can stop running the pendant function or specify a different listening port using the [Configuration](Configuration) file.
 
-###Under the hood
+### Under the hood
 Pendant works thanks to a local web server created by bCNC. It also accepts a couple of special requests:  
 **/send?cmd=xxx** as something being typed from the command line  
 **/send?gcode=xxx** send gcode directly to the machine, multiple lines with %0D  
