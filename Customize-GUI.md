@@ -5,12 +5,12 @@ Here a couple of tricks to modify some aspects of the layout:
 
 - *Resize panel*: hang the mouse over the border (red in picture), cursor should change to a double arrow shape (not show in picture). Now Click and drag the border to resize the panel.
 
-![image](https://cloud.githubusercontent.com/assets/1007007/18438098/3b66c1e0-7900-11e6-960b-f439df79a36b.png)
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_customize_gui-1807-1of2.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_customize_gui-1807-1of2_700.png" align="center" width="700" height="546" alt="bCNC Customize GUI 1"></a>
 
 ***
 
 - *Collapse*: most of the panels can be collapsed if you click over their name, click again to restore them:
 
-![image](https://cloud.githubusercontent.com/assets/1007007/18438171/7fbe907a-7900-11e6-8617-3cf27f7c62d0.png)
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_customize_gui-1807-2of2.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_customize_gui-1807-2of2_700.png" align="center" width="700" height="546" alt="bCNC Customize GUI 2"></a>
 
 ***
