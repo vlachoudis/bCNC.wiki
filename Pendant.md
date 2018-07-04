@@ -1,10 +1,10 @@
 ## What is it?
-Pendant is a nice feature available in bCNC that consists of simple web pages running silently in background that allow easy remote control of your machine.
-
-### How to access
 
 <a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_pendant-1807-1of2.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_pendant-1807-1of2_700.png" align="center" width="700" height="546" alt="bCNC Pendant 1"></a>
 
+Pendant is a nice feature available in bCNC that consists of simple web pages running silently in background that allow easy remote control of your machine.
+
+### How to access
 Open your web browser to the link <http://IP:8080> where IP is the ip addres where bCNC is running. If you want to have a test in the same machine bCNC is running you can use <http://localhost:8080>.  
   
 If you use this feature from your cabled/wireless network pc/table you need to know the ip address where bCNC is running. It's usually four numbers, e.g., 192.168.0.100 but the actual numbers change based on many factors. To find them in windows os you can use ipconfig command; in unix you can use ifconfig (but you should already know that ;)  
