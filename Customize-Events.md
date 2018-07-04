@@ -7,7 +7,7 @@ Here is the description of managed events:
 To define the command executed you can fill the text field in:
 Tools->Config->Events
 
-![Events](https://cloud.githubusercontent.com/assets/1007007/17651040/e3330e88-625d-11e6-9fa2-9f18e7ebae20.png)
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_customize_events-1807-1of1.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_customize_events-1807-1of1_700.png" align="center" width="700" height="546" alt="bCNC Customize Events"></a>
 
 or you can customize your configuration file **.bCNC** present in your user folder.  
 You'll find a section called [Events], name the event you need to handle = the command you need to execute by your os.   Here an example:
