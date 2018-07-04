@@ -54,6 +54,7 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 - [RaspberryPI CNC](https://youtu.be/0t_-ktP29gY)
 - [Step-by-step milling of a PCB (Cyclone & bCNC)](https://www.youtube.com/watch?v=QUczwHr8ieY)
 
+***
 ### Supporting the program
 There are several ways to support the program.
 - [Donations](Donations)
