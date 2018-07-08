@@ -9,8 +9,10 @@ Options:
 * **Image to Ascii:** if an image is provided here the plugin try to crate an Ascii Art representation of the image instead of the text
 * **Image chart width:** used only for Ascii Art generator as target number of horizontal characters for the output
 
-![Text plugin](https://cloud.githubusercontent.com/assets/1007007/11790467/4d06906e-a29c-11e5-8cb8-5442c1454782.PNG)
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_text-1807-1of3.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_text-1807-1of3_700.png" align="center" width="700" height="546" alt="bCNC Plugins Text 1"></a>
 
 here an example of the ascii generator:
 
-![Ascii art generator](https://cloud.githubusercontent.com/assets/1007007/11790590/e09bf620-a29c-11e5-9fc3-2226ecd57673.png)
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_text-1807-2of3.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_text-1807-2of3_700.png" align="center" width="700" height="546" alt="bCNC Plugins Text Ascii art generator 1"></a>
+
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_text-1807-3of3.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_text-1807-3of3_700.png" align="center" width="700" height="546" alt="bCNC Plugins Text Ascii art generator 2"></a>
