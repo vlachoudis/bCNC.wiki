@@ -1,5 +1,7 @@
 Here a list of working configurations and special requirements for operating.
 
+***
+
 # Linux
 Ubuntu 14.04.2 LTS  x64
 
@@ -105,8 +107,10 @@ There is also a a **RPI image** with bCNC, XRDP, CuteCom at [http://wiki.protone
 
 ***
 
-#BananaPi
+# BananaPi
 Reported as working
+
+***
   
 # Olimex Olinuxino
 It work on this platform:
@@ -145,7 +149,5 @@ With both of the tested software you use Debian Linux so the packages to install
 `sudo apt-get install python-pil python-pmw python-tk python-serial`
 
 The remaining as far as i know are installed by deafult.
-
-
 
 ***
