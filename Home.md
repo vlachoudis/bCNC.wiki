@@ -37,7 +37,8 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
   - [Windows](OS#windows)
   - [Mac OSX](OS#mac-osx)
   - [Raspberry Pi](OS#raspberry-pi)
-  - [BananaPi](OS#olimex-olinuxino)
+  - [BananaPi](OS#bananapi)
+  - [Olimex](OS#olimex-olinuxino)
 
 ***
 ### Tutorials
