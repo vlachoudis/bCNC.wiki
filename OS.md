@@ -46,8 +46,7 @@ depending on the Windows installtion, the commandline might start with "C:\Users
 - [Download](https://github.com/vlachoudis/bCNC/archive/master.zip) or clone the repository to your system.  
 If downloaded as zip file, extract it to a preferred location, open the folder and run **bCNC.bat**  
 
-- Windows XP
-Latest working version of PySerial on Windows XP is 3.0.1
+- Latest working version of PySerial on Windows XP is 3.0.1
 ```
 C:\PythonXX\Scripts\pip install pyserial==3.0.1
 ```
