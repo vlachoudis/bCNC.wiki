@@ -1,26 +1,25 @@
-For the moment there is no graphical interface to modify the configuration, one will be created in the future.
+The configuration parameters are stored in a file read when bCNC first starts. If the configuration file does not exist, a default one is created in the $HOME directory as $HOME/.bCNC. Most of the parameters can be modified in various locations within bCNC, though not all.
 
-The easiest way is first to launch bCNC and close it. The first time it will create a clone
-of the bCNC.ini in your $HOME directory as $HOME/.bCNC 
+> Even in windows the **.bCNC** file is created in the user folder. You can reach it easily using the Environment variable %UserProfile% . Hit [Windows key + R], paste %UserProfile% in the Run prompt, then click OK. The user folder will open and there you'll find the **.bCNC** file. Right click and choose "open with" then select notepad.
 
-> Even in windows the **.bCNC** file is created in the user folder. You can reach it easily using the Environment variable %UserProfile% . Hit [Windows key + R] paste %UserProfile% in the Run prompt, then click OK. The user folder will open and there you'll find the **.bCNC** file. Right click and choose "open with" then select notepad.
+The configuration file can also be viewed using the button in Tool --> Config --> User file.
 
-You can even view the file using the button in Tool --> Config --> User file.
+The configuration file can be changed using any available text editor such as notepad on Windows or xed on Linux. Be careful changing the configuration file in a text editor while bCNC is open. When bCNC exits, it writes out any changes done in bCNC to the configuration file.
 
-Open the file with a text editor. Change will be overwritten by bCNC on exist, so close bCNC before save the file.  
-The sections that may be necessary to modify are:
+The configuration file uses a format similar to the MS Windows INI format (the Python ConfigParser class is used to read the configuration file). The configuration file consists of sections, led by a [section] header and followed by "name: value" entries. Configuration files may include comments, prefixed by # or ;. Comments may appear on their own in an otherwise empty line, or may be entered in lines holding values or section names. In the latter case, they need to be preceded by a whitespace character to be recognized as a comment. (For backwards compatibility, only ; starts an inline comment, while # does not.)
+ 
+The sections that may need to be modified include:
 ***
-*[Connection]*
-- baud = 115200
-- port = /dev/ttyACM0    ; Over Ethernet: socket://192.168.1.120:23
-- pendant = 0/1
-   ***; 1 to start automatically the pendant web server***
-- pendantport = 8080
-   ;specify the port where bCNC will listen for browser
-- openserial = 0/1 ; allow to automatically open serial connection to grbl upon startup
+*[Connection]*  
+_(Connection section is also modifiable from File Tab in bCNC except for the pendant parameters)_
+- port = /dev/ttyACM0 **; serial port used to communicate with the CNC controller**
+- baud = 115200 **; speed to set the CNC controller serial port to (in baud)**
+- openserial = 0/1 **; if set to 1 automatically open serial connection to grbl on startup**
+- pendant = 0/1 **; if set to 1 automatically start the pendant web server.  Pendant can also be started from the File -> Start button**
+- pendantport = 8080 **; port where bCNC will listen for web browser connections**
 
 *[CNC]*  
-_(CNC section is also modifiable from Tools Tab in bCNC software)_
+_(CNC section is also modifiable from Tools Tab in bCNC under the Config button)_
 - units = 0
    ***; 0=mm, 1=inches***
 
@@ -35,8 +34,8 @@ _(CNC section is also modifiable from Tools Tab in bCNC software)_
   ***; maximum feed rates in units/min for time calculation***
 
 - travel_x = 200<br>
-- travel_y = 200<br>
-- travel_z = 100<br>
+  travel_y = 200<br>
+  travel_z = 100<br>
   ***; maximum travel of your machine in the three axes***  
 _These values will define the WorkArea in the main canvas (enabled/disable from View-->WorkArea)_  
 ***Be aware: for historical reasons  values are always referenced from top/right corner even if your home switch position is in the bottom/left corner.***
@@ -55,14 +54,12 @@ _These values will define the WorkArea in the main canvas (enabled/disable from 
 
 - spindlemin = 0<br>
   spindlemax = 12000<br>
-
   ***; spindle maximum/minimum in rpm/min***
 
-## Using different Z-scale for jogging
-You have to insert one line in the [Control] section
+## Using a different Z-scale for jogging
+One line must be inserted in the [Control] section:
 
 zstep = 1.0.
-
 
 ***
 
