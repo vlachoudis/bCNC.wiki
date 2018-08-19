@@ -1,4 +1,4 @@
-The configuration parameters are stored in a file read when bCNC first starts. If the configuration file does not exist, a default one is created in the $HOME directory as $HOME/.bCNC. Most of the parameters can be modified in various locations within bCNC, though not all.
+The configuration parameters are stored in a file read when bCNC first starts. If the configuration file does not exist, a default one is created in the $HOME directory as $HOME/.bCNC. Most of the parameters can be modified either in the File->Serial section or under the Tools->Config button, though not all.
 
 > Even in windows the **.bCNC** file is created in the user folder. You can reach it easily using the Environment variable %UserProfile% . Hit [Windows key + R], paste %UserProfile% in the Run prompt, then click OK. The user folder will open and there you'll find the **.bCNC** file. Right click and choose "open with" then select notepad.
 
