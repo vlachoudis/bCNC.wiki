@@ -55,4 +55,4 @@ Notes:<br>
    automatically be loaded. ***This can be dangerous if it is done by mistake!***
 
 ***External Reference***
-- A good post on [PCB-Milling](http://frankpiesik.org/2014/11/24/my-pcb-milling-toolchain/) experience using bCNC as autoleveler (courtesy of Frank Piesik)
+- A good post on [PCB-Milling](https://frankpiesik.wordpress.com/2014/11/24/my-pcb-milling-toolchain/) experience using bCNC as autoleveler (courtesy of Frank Piesik)
