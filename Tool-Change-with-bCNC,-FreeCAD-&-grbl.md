@@ -8,10 +8,10 @@ Tests here are based upon -
 Information here is heavily plagiarised from the bCNC GitHub wiki page on Tool Change
 # Other Hardware
 To use Tool Change it is necessary to have a touch plate connected to the probe input on the controller and some means to clip an earth connection to the tool.   Here is my setup 
-![](https://i.imgur.com/H3o86kv.jpg|width=800)
+<img src="https://i.imgur.com/H3o86kv.jpg" alt="alt text" width="900">
 
 The copper disc is a 2p piece (UK currency, pre 1998, they were solid bronze then) faced to make it flat and inset flush to the base board.  There is a wire soldered to the underside and connected to the probe connection on the controller.  I have also fitted a couple of banana plug sockets for probe and earth so that I can easily clip an earth to the tool.
-![](https://i.imgur.com/GSuRdx9.jpg|width=800)
+<img src="https://i.imgur.com/GSuRdx9.jpg" alt="alt text" width="900">
 
 # Settings
 ## bCNC
@@ -65,7 +65,7 @@ The general operation is to define 2 positions, one where you will change the to
 ## Sequence of Events
 ### First time around
 Run a home cycle.
-![](https://i.imgur.com/uggR1Nh.jpg|width=800)
+<img src="https://i.imgur.com/uggR1Nh.jpg" alt="alt text" width="900">
 Jog gantry to desired tool change position (X, Y and Z) and click Change ‘get’.  This sets the change co-ordinates.  Makes sense to set Z high to give max clearance for the tool change.
 
 Jog gantry to desired probe position, the touch plate line up X and Y then move Z to the appropriate height and click Probe ‘get’.  This sets the probe co-ordinates.  Important note – Z must be set high enough to clear the touch plate with the longest tool to be used, otherwise it will crash into the touch plate and create an error when it probes and then the job must then be re-started, but the higher it is set the longer it will take to probe.
