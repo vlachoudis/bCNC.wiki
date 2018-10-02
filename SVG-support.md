@@ -2,7 +2,7 @@
 
 bCNC currently only supports subset of SVG. While this might change in future, it only support paths without transforms. This document will tell you how to prepare SVGs for bCNC.
 
-## SVG Shape does not show in bCNC
+## SVG Shape does not show in bCNC at all
 
   * Inkscape -> Path -> Object to path (Shift+Ctrl+C)
   * Inkscape -> Path -> Stroke to path (Ctrl+Alt+C)
