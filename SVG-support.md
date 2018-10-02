@@ -1,6 +1,6 @@
 # SVG support in bCNC
 
-bCNC currently only supports subset of SVG. While this might change in future, it only support paths without transforms. This document will tell you how to prepare SVGs for bCNC.
+bCNC currently only supports subset of SVG. While this might change in future, it only support paths without transforms. This document will tell you how to prepare SVGs for bCNC. This is also good reading if you try to preprocess SVG file for any other CAD/CAM software, which often use the same subset of SVG format.
 
 ## SVG Shape does not show in bCNC at all
 
