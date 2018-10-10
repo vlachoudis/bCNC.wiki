@@ -14,6 +14,8 @@
 
 - **PROBE** import/exporting probe data as plain text format
 
+- **XYZ** exporting probe data as plain text point cloud format (you can use this in meshlab to compute normals and do screened poisson surface reconstruction to get 3D model)
+
 - **ORIENT** import/exporting rotate and translate data as plain text format
 
 - **EPS** You need to convert EPS to DXF with `pstoedit`
@@ -25,6 +27,8 @@
    - `-mm` inside the `-f 'dxf: ...'` to convert to mm from inches
    - `-psarg "-r90x90"` to change the dpi resolution from 72(default) to 90 
 
-- **SVG** Convert SVG or EPS with `inkscape`
+- **SVG** You can import and export SVGs (see wiki for details)
+
+- **EPS** Convert SVG or EPS with `inkscape`
 
   `inkscape -E file.eps file.svg`
