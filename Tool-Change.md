@@ -1,5 +1,18 @@
 # WARNING: This is only a preliminary wiki, copied from an Issues post, but better than nothing for now.
 
+## Tool change g-code
+
+This is how you enter toolchange in g-code file:
+
+```
+M6 T42 (flat endmill 3.175mm)
+```
+
+ * `M6` is toolchange operation
+ * `T42` means we are changing to tool #42
+ * `(comment)` in braces is optional text that will be shown to operator during toolchange
+
+## Tool change UI
 
 The long awaited Tool change function is now inside bCNC.
 
