@@ -27,4 +27,4 @@ We know. Increase timeout in top right corner and wait.
 
 ### Unicode not working. I can't open g-code with Klingon filename.
 
-We know.
+We know. Wait until Python 3 version comes out.
