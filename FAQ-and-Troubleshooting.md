@@ -9,7 +9,7 @@ Do you have unshielded cables too close to each other? Too long USB cable?
 
 ### bCNC refuses to run my perfectly good g-code
 
-Try different g-code sender and let us know
+Try different g-code sender and let us know if it fails only in bCNC
 
 Connect to motion controller using plain old terminal emulator, eg. Putty on windows, or screen for Linux users: `screen /dev/ttyUSB3 115200` (to exit: ctrl+a k y)
 Paste the commands directly to this window
