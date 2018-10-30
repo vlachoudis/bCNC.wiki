@@ -2,6 +2,7 @@
 
 Do you have latest git master or latest stable version?
 Do you have all dependencies installed?
+Do you use right python version (2 vs 3)?
 
 ### My machine sometimes suddenly stops in mysterious ways
 
