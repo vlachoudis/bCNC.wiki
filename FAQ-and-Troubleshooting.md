@@ -20,3 +20,7 @@ Paste the commands directly to this window
 You can use following command to connect to debug serial traffic. ttyUSB0 is real HW, ttyUSB23 is gonna be new fake device to which you'll connect the bCNC in order to intercept trafic:
 
 `interceptty -l /dev/ttyUSB0 /dev/ttyUSB23 | interceptty-nicedump`
+
+### Rendering is slow and some lines are missing
+
+We know. Increase timeout in top right corner and wait.
