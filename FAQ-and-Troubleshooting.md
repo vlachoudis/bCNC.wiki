@@ -8,6 +8,11 @@ Do you use right python version (2 vs 3)?
 
 Do you have unshielded cables too close to each other? Too long USB cable?
 
+### bCNC shows error:X
+
+Click on it to get details or read latest GRBL error code table:
+https://github.com/gnea/grbl/wiki/Grbl-v1.1-Interface#grbl-response-messages
+
 ### bCNC refuses to run my perfectly good g-code
 
 Try different g-code sender and let us know if it fails only in bCNC
