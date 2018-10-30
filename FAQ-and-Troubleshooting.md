@@ -21,6 +21,6 @@ You can use following command to connect to debug serial traffic. ttyUSB0 is rea
 
 `interceptty -l /dev/ttyUSB0 /dev/ttyUSB23 | interceptty-nicedump`
 
-### Rendering is slow and some lines are missing
+### Rendering is slow and some lines are missing. Rendering burned my house down, ate my wife and druged my dog.
 
 We know. Increase timeout in top right corner and wait.
