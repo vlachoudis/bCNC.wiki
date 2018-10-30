@@ -3,7 +3,7 @@
 Do you have latest git master or latest stable version?
 Do you have all dependencies installed?
 
-### My machine sometimes suddenly stops in mysterious way
+### My machine sometimes suddenly stops in mysterious ways
 
 Do you have unshielded cables too close to each other? Too long USB cable?
 
