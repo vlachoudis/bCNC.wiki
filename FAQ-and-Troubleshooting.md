@@ -24,3 +24,7 @@ You can use following command to connect to debug serial traffic. ttyUSB0 is rea
 ### Rendering is slow and some lines are missing. Rendering burned my house down, ate my wife and druged my dog.
 
 We know. Increase timeout in top right corner and wait.
+
+### Unicode not working. I can't open g-code with Klingon filename.
+
+We know.
