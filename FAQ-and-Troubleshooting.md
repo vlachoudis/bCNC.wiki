@@ -6,7 +6,7 @@ Do you use right python version (2 vs 3)?
 
 ### My machine sometimes suddenly stops in mysterious ways
 
-Do you have unshielded cables too close to each other? Too long USB cable?
+Do you have unshielded cables too close to each other? Too long USB cable? Does this happen with other g-code senders?
 
 ### bCNC shows error:X
 
