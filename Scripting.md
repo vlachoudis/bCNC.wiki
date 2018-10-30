@@ -6,6 +6,8 @@ There are some special directives:
 - %if running : executed only when code is streamed to grbl. Not during editing.
 - %msg : 
 - %update :
+- %import os; os.system("xterm")
+- %print("hello world")
 - #nnn : access to internal variables
 
 
