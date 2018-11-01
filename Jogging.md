@@ -31,8 +31,8 @@ You can use an external keypad (USB or wireless) for jogging. This is a cheap an
 **&lt;6&gt;** pan -X<br>
 **&lt;2&gt;** pan +Y<br>
 **&lt;8&gt;** pan -Y<br>
-**&lt;9;** pan +Z<br>
-**&lt;3;** pan -Z<br>
+**&lt;9&gt;** pan +Z<br>
+**&lt;3&gt;** pan -Z<br>
 **&lt;+&gt;** Increase step by one unit (=current decade)<br>
 **&lt;-&gt;** Decrease step by one unit (=current decade)<br>
 **&lt;*&gt;** Multiply step by x10<br>
