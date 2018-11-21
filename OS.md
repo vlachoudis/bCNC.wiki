@@ -1,7 +1,7 @@
 # General approach to install bCNC on any system
 
 ## From PyPI
-You need python2.7 with tkinter support and working pip. Then you can use `pip install` to install bCNC and all it's dependencies (except for tkinter, which has to be installed/compiled as integral part of python).
+You need python2.7 with tkinter support and working pip. Then you can use `pip install` to install bCNC and all it's dependencies (except for tkinter, which has to be installed/compiled as integral part of python). After that it can be launched using `python -m bCNC` command.
 
 Note that if you have both python2 and python3 installed, you might need to use `python2` and `pip2` binaries rather than just `python` and `pip`, to make sure that correct version of python is used.
 
@@ -45,9 +45,9 @@ Do not forget to install Tcl/Tk and PIP modules while doing so. Also check that 
 
 2.) Open commandline and install bCNC using pip:
 
-![](https://user-images.githubusercontent.com/276504/48786083-5b1c1380-ece6-11e8-8c82-e622d4318ac9.png)
+![](https://user-images.githubusercontent.com/276504/48851023-515be400-edaa-11e8-83c1-eb7305b4a51d.png)
 
-This installs bCNC to `C:\Pyhton27\Lib\site-packages\bCNC\` and launches it
+This installs bCNC to `C:\Pyhton27\Lib\site-packages\bCNC\` and launches it using `python -m bCNC`
 
 ## .exe build
 
