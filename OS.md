@@ -41,9 +41,9 @@ Happy milling!
 
 Do not forget to install Tcl/Tk and PIP modules while doing so. Also check that python will be added to path:
 
-![](https://user-images.githubusercontent.com/276504/48786044-40e23580-ece6-11e8-8a2c-a4c8873a39bf.png)
+![](https://user-images.githubusercontent.com/276504/48850922-09d55800-edaa-11e8-8311-93834719729b.png)
 
-Open commandline and install bCNC using pip:
+2.) Open commandline and install bCNC using pip:
 
 ![](https://user-images.githubusercontent.com/276504/48786083-5b1c1380-ece6-11e8-8c82-e622d4318ac9.png)
 
