@@ -3,26 +3,18 @@ Here a list of working configurations and special requirements for operating.
 ***
 
 # Linux
-Ubuntu 14.04.2 LTS  x64
 
-1) Update your system:
+1) Update your system (Optional) and install python with tkinter and pip:
 ```
- 	sudo apt-get update
- 	sudo apt-get upgrade
+	#This is specific for Debian/Ubuntu, other distros have other package managers than apt-get
+	sudo apt-get update
+	sudo apt-get upgrade
+	sudo apt-get install python python-tk python-pip
 ```
-2) To update pyserial, install pip and upgrade pyserial:
+2) Install bCNC using pip and launch it:
 ```
- 	sudo apt-get install python-pip
-	sudo pip install pyserial --upgrade
-```
-3) Install tkinter:
-```
-	sudo apt-get install python python-tk python-imaging
-```
-4) [Download](https://github.com/vlachoudis/bCNC/archive/master.zip) or clone the repository to your system.  
-If downloaded as zip file, extract it to a preferred location, open the folder and run:
-```
-	./bCNC
+	sudo pip2 install --upgrade bCNC
+	python2 -m bCNC
 ```
 Happy milling!
 
@@ -34,24 +26,20 @@ OpenBSD 5.8 is known to work.  You'll need to install the dependencies, which ar
 
 ***
 
-# Windows 
-- Usually python is missing from Windows, so you need to [install it](https://www.python.org/downloads/). Python 2 is more tested at present time and should work nicely with the latest release of v2. Efforts are made to allow bCNC run also on Python 3.
-- Install also [pyserial](https://pypi.python.org/pypi/pyserial), use the correct installer for the same version of your python installation.
-From a terminal (**cmd**) you can execute the command (where PythonXX is your python installation directory)
-```
-C:\PythonXX\Scripts\easy_install pyserial
-depending on the Windows installtion, the commandline might start with "C:\Users\USERNAME>" copy-pasting the command will still work.
+# Windows
 
-```
-- [Download](https://github.com/vlachoudis/bCNC/archive/master.zip) or clone the repository to your system.  
-If downloaded as zip file, extract it to a preferred location, open the folder and run **bCNC.bat**  
+1.) Install python 2.7: https://www.python.org/downloads/
 
-- Latest working version of PySerial on Windows XP is 3.0.1
-```
-C:\PythonXX\Scripts\pip install pyserial==3.0.1
-```
-For reference, below you can find a table of successful installation of bCNC as reported from various users.
-However it is strongly recommended to install the latest python release of V2.
+Do not forget to install Tcl/Tk and PIP modules while doing so. Also check that python will be added to path:
+
+![](https://user-images.githubusercontent.com/276504/48786044-40e23580-ece6-11e8-8a2c-a4c8873a39bf.png)
+
+Open commandline and install bCNC using pip:
+
+![](https://user-images.githubusercontent.com/276504/48786083-5b1c1380-ece6-11e8-8c82-e622d4318ac9.png)
+
+
+Following table is probably outdated:
  
 | OS| Python | Notes |
 |:-------------:|----|----|
@@ -85,10 +73,10 @@ For example, in your .bash_profile and/or .profile, add the following line (or a
     brew install homebrew/dupes/zlib
     brew link zlib --force 
 ````
-5) Install pyserial and pillow (python-imaging)
+5) Install and launch bCNC
 ````
-    pip install pyserial --upgrade
-    pip install pillow
+    pip install --upgrade bCNC
+    python -m bCNC
 ````
 
 ***
