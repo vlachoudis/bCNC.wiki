@@ -1,4 +1,10 @@
-Here a list of working configurations and special requirements for operating.
+# General approach to install bCNC on any system
+
+You need python2.7 with tkinter support and working pip. Then you can use `pip install` to install bCNC and all it's dependencies (except for tkinter, which has to be installed/compiled as integral part of python).
+
+If you want to use pip to install latest development version from github, you will also need git binary installed and available in your PATH, so pip can use it to fetch the source code from github.
+
+**That's all you need to know. Rest of this document are just examples of how to do that on specific OS:**
 
 ***
 
