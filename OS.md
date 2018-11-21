@@ -58,7 +58,7 @@ Such build does not need anything, since it comes bundled with python and all ne
  
 | OS| Python | Notes |
 |:-------------:|----|----|
-| Windows XP SP3 | 2.7.5 |  |
+| Windows XP SP3 | 2.7.5 | pyserial newer than 3.0.1 will not work |
 | Windows Vista SP2 | 2.7.9 | |
 | Windows 7 | 2.7.* | Any 2.7 version should work |
 | Windows 8.1 | 2.7.10 is known to work |
