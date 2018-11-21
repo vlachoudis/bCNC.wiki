@@ -40,7 +40,7 @@ This installs bCNC to `C:\Pyhton27\Lib\site-packages\bCNC\` and launches it
 ## .exe build
 
 There might be experimental .exe build available at https://github.com/vlachoudis/bCNC/releases
-Such build does not need anything. Only download, unpack zip and launch bCNC.exe
+Such build does not need anything, since it comes bundled with python and all needed libraries. Only download, unpack zip and launch bCNC.exe
 
 ## Following table is probably outdated
  
@@ -83,5 +83,6 @@ For example, in your .bash_profile and/or .profile, add the following line (or a
 5) Install and launch bCNC
 ````
     pip install --upgrade bCNC
+    #pip install --upgrade git+https://github.com/vlachoudis/bCNC #if you want git version
     python -m bCNC
 ````
