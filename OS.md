@@ -1,7 +1,7 @@
 # General approach to install bCNC on any system
 
 ## From PyPI
-You need python2.7 with tkinter support and working pip. Then you can use `pip install` to install bCNC and all it's dependencies (except for tkinter, which has to be installed/compiled as integral part of python). After that it can be launched using `python -m bCNC` command.
+You need python2.7 with tkinter support and working pip. Then you can use `pip install bCNC` to install bCNC and all it's dependencies (except for tkinter, which has to be installed/compiled as integral part of python). After that it can be launched using `python -m bCNC` command.
 
 Note that if you have both python2 and python3 installed, you might need to use `python2` and `pip2` binaries rather than just `python` and `pip`, to make sure that correct version of python is used.
 
