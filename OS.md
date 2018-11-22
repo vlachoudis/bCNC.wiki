@@ -10,7 +10,13 @@ https://pypi.org/project/bCNC/
 **That's all you need to know. Rest of this document are just examples of how to do that in special cases on specific OS:**
 
 ## From git
-If you want to use `pip install --upgrade git+https://github.com/vlachoudis/bCNC` to install latest development version from github (because you are a developer, or you want to try new cool features), you will also need git binary installed and available in your PATH, so pip can use it to fetch the source code from github. Alternatively you can just download sources from github, unpack it and launch it. It will work given that you've previously done `pip install bCNC`, which downloaded and installed all the required dependencies. Alternatively you can use `pip2 install .` directly in git folder.
+If you want to use `pip install --upgrade git+https://github.com/vlachoudis/bCNC` to install latest development version from github (because you are a developer, or you want to try new cool features), you will also need git binary installed and available in your PATH, so pip can use it to fetch the source code from github.
+
+If you don't have git installed, you can use `pip install https://github.com/vlachoudis/bCNC/archive/master.zip`
+
+Alternatively you can use `pip2 install .` directly in git folder.
+
+Or just download sources from github, unpack it and launch it by `python -m bCNC` in that folder or double clicking the main .py file. It will work given that you've previously done `pip install bCNC`, which downloaded and installed all the required dependencies. 
 
 ***
 
