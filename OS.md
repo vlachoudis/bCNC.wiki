@@ -12,7 +12,7 @@ https://pypi.org/project/bCNC/
 ## From git
 If you want to use `pip install --upgrade git+https://github.com/vlachoudis/bCNC` to install latest development version from github (because you are a developer, or you want to try new cool features), you will also need git binary installed and available in your PATH, so pip can use it to fetch the source code from github.
 
-If you don't have git installed, you can use `pip install https://github.com/vlachoudis/bCNC/archive/master.zip`
+If you don't have git installed, you can use `pip install --upgrade https://github.com/vlachoudis/bCNC/archive/master.zip`
 
 Alternatively you can use `pip2 install .` directly in git folder.
 
