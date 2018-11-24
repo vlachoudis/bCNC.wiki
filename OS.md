@@ -104,3 +104,8 @@ For example, in your .bash_profile and/or .profile, add the following line (or a
     #pip install --upgrade git+https://github.com/vlachoudis/bCNC #if you want git version
     python -m bCNC
 ````
+
+# Notes
+## ARM systems, Raspberry PI, Orange PI, Whatever PI
+
+Installs the same way as any other Linux. But bear in mind that opencv-python can't be currently installed using PIP on ARM, this might give you some problems.
