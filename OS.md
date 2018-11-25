@@ -1,1 +1,1 @@
-Moved to [Installation](https://github.com/vlachoudis/bCNC/wiki/Installation)
+Moved to [Installation](Installation)
