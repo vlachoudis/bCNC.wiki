@@ -2,6 +2,8 @@
 ***
 <a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_home-1807-1of1.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_home-1807-1of1_700.png" align="center" width="700" height="546" alt="bCNC screenshot"></a>
 
+# [How to install](Installation)
+
 ### Advise:
 Most of the documentation here is shown using screen captures from bCNC version 0.5.  
 From version 0.6 a **new interface** has been introduced, with a lot of new features and a complete restyle, but which still needs to be documented. Nevertheless all commands and concepts presented here are available in the new version, maybe in a different place or form.
@@ -25,20 +27,6 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/terminal.png) [Command Line](CommandLine)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/gear.png) [Plugins](Plugins)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/icons/comment.png) [Scripting](Scripting)
-
-***
-### Installation
-- [Requirements](Requirements)
-  - [General requirements](Requirements#general-requirements-to-run-bcnc-are)
-  - [Special requirements (Optional)](Requirements#special-requirements-optional)
-- List of successful [OS](OS) installations
-  - [Linux](OS#linux)
-  - [OpenBSD](OS#openbsd)
-  - [Windows](OS#windows)
-  - [Mac OSX](OS#mac-osx)
-  - [Raspberry Pi](OS#raspberry-pi)
-  - [BananaPi](OS#bananapi)
-  - [Olimex](OS#olimex-olinuxino)
 
 ***
 ### Tutorials
