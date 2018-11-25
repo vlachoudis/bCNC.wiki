@@ -15,7 +15,7 @@ You can run ser2net daemon to make your serial port (ant therefore existing GRBL
 http://ser2net.sourceforge.net/
 
 ### ESP32 GRBL
-You can run GRBL on ESP32 board and therefore get bluetooth and support
+You can run GRBL on ESP32 board and therefore get bluetooth and wifi support
 https://github.com/bdring/Grbl_Esp32/wiki/ESP3D-Web-UI-for-Grbl_ESP32
 
 ## Client side
