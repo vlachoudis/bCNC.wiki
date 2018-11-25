@@ -27,5 +27,7 @@ On the client side (where you run bCNC) you have to first attach the remote seri
     socat pty,link=/dev/ttyS23 tcp:towel.blinkenlights.nl:23
 
 ### Windows
+
+  * TCPCOM32 https://sourceforge.net/projects/tcpcom32/
   * HW VSP3 https://www.hw-group.com/software/hw-vsp3-virtual-serial-port
   * VPSE http://www.eterlogic.com/Products.VSPE.html
