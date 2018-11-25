@@ -1,4 +1,7 @@
 # Remote Machine ove LAN / IP
+
+This page describes how you can use bCNC to connect to the remote CNC machine through internet.
+
 ## Server side
 
 On the server (where GRBL is) you don't run bCNC. Instead you run software that will make the GRBL available over network.
