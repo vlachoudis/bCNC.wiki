@@ -1,4 +1,4 @@
-# This page might be outdated. See [Instalation](Instalation)
+# This page might be outdated. See [Installation](Installation)
 
 ***
 
