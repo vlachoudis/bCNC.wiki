@@ -37,6 +37,11 @@ Or just download sources from github, unpack it and launch it by `python -m bCNC
 ```
 Happy milling!
 
+## Building packages for your distribution
+If you are package maintainer of distribution, there's likely some unified way to make Python packages for your distro. Eg.:
+  - Py2deb is tool to build Debian packages from Python packages: https://pypi.org/project/py2deb/
+  - ArchLinux has guidelines: https://wiki.archlinux.org/index.php/Python_package_guidelines
+
 ***
 
 # Windows
