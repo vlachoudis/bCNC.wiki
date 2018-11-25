@@ -1,1 +1,3 @@
-Moved to [Installation](Installation)
+# This page was moved. See [Instalation](Instalation)
+
+***
