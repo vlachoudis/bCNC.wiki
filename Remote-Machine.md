@@ -1,4 +1,4 @@
-# Remote Machine ove LAN / IP
+# Remote Machine over LAN / IP
 
 This page describes how you can use bCNC to connect to the remote CNC machine through internet.
 
