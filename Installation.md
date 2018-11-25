@@ -65,6 +65,8 @@ This installs bCNC to `C:\Pyhton27\Lib\site-packages\bCNC\` and launches it usin
 There might be experimental .exe build available at https://github.com/vlachoudis/bCNC/releases
 Such build does not need anything, since it comes bundled with python and all needed libraries. Only download, unpack zip and launch bCNC.exe
 
+If you want to build .exe yourself, it's possible. But first you need to install python+pip and non-exe version of bCNC with all it's requirements on Windows. Then there is `make-exe.bat` in the bCNC install directory to build the exe.
+
 ## Following table is probably outdated
  
 | OS| Python | Notes |
@@ -114,3 +116,6 @@ For example, in your .bash_profile and/or .profile, add the following line (or a
 ## ARM systems, Raspberry PI, Orange PI, Whatever PI
 
 Installs the same way as any other Linux. But bear in mind that opencv-python can't be currently installed using PIP on ARM, this might give you some problems.
+
+## Automatic builds
+On this page there is mention of way to build .deb and .exe packages. I wish to do this automaticaly, but don't have the needed infrastructure. If you manage to setup automatic builds of bCNC, please let us know.
