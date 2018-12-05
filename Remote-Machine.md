@@ -20,7 +20,22 @@ https://github.com/bdring/Grbl_Esp32/wiki/ESP3D-Web-UI-for-Grbl_ESP32
 
 ## Client side
 
-On the client side (where you run bCNC) you have to first attach the remote serial port. It will then be available localy and therefore usable with any application (including bCNC) as if it was directly attached to local system.
+### Directly in bCNC
+
+i found, that pyserial library already knows how to connect to remote serial using this URL syntax (#592):
+
+  * `socket://localhost:2217` (= plain TCP connection)
+  * `rfc2217://localhost:2217` (= rfc2217 connection)
+  * `spy:///dev/ttyUSB3?raw` (= debug serial traffic to STDERR)
+  * `hwgrep://0451:f432` (USB VID:PID)
+
+More documentation here: https://pyserial.readthedocs.io/en/latest/url_handlers.html
+
+![](https://user-images.githubusercontent.com/276504/49323274-3c552280-f519-11e8-8098-c679d69bb084.png)
+
+### Alternative procedure
+
+On the client side (where you run bCNC) you can first attach the remote serial port. It will then be available localy and therefore usable with any application (including bCNC) as if it was directly attached to local system.
 
 ### Linux
 
