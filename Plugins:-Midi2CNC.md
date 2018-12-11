@@ -7,7 +7,7 @@ This's the missing plugin!
 Use your cnc machine as a Music Box. It will generate a gCode path with variable feed "tuned" with notes taken from an input **midi file**. 
 This is simply a port of that great work by [midi2cnc](https://github.com/michthom/MIDI-to-CNC)
 
-<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_midi2cnc-1807-1of1.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_midi2cnc-1807-1of1_700.png" align="center" width="700" height="546" alt="bCNC Plugins Midi2CNC 1"></a>
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_midi2cnc-1807-1of1.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_midi2cnc-1807-1of1_700.png" align="center" alt="bCNC Plugins Midi2CNC 1"></a>
 
 For the math behind have a look at this [link](http://tim.cexx.org/?tag=midi2cnc)
 
