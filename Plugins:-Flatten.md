@@ -1,6 +1,6 @@
 The **Flatten** tool generates a pocketing region using a different approach:
 
-<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_flatten-1807-1of1.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_flatten-1807-1of1_700.png" align="center" width="700" height="546" alt="bCNC Plugins Flatten 1"></a>
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_flatten-1807-1of1.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_flatten-1807-1of1_700.png" align="center" alt="bCNC Plugins Flatten 1"></a>
 
 Most of the parameters are quite self explanatory.  
 Mainly there are two **approaches** to flatten a surface:
