@@ -29,11 +29,6 @@
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/comment.gif) [Scripting](Scripting)
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/info.gif) Tutorials
-- [How to contribute a translation](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-How-to-contribute-a-translation)
-- [How to create a plugin](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-How-to-create-a-plugin)
-- [PCB 101 First time](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-PCB-101-First-time)
-- [Simple Clamps](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Simple-Clamps)
-- [Tabs tool](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Tabs-tool)
 
 [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 
