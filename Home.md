@@ -32,6 +32,7 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 * ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/edit.gif) [Editor](Editor)
 
 * ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/load.gif) [FileFormat](FileFormat)
+  - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [SVG-support](SVG-support)
 
 * ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/tools.gif) [Tools](Tools)
 
