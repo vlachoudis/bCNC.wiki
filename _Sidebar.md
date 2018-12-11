@@ -3,8 +3,8 @@
   - [Linux / BSD](https://github.com/vlachoudis/bCNC/wiki/Installation#linux--bsd)
   - [Windows](https://github.com/vlachoudis/bCNC/wiki/Installation#windows)
   - [Mac OSX](https://github.com/vlachoudis/bCNC/wiki/Installation#mac-osx)
+* [Connecting](https://github.com/vlachoudis/bCNC/wiki/Connecting)
 * [Configuration](https://github.com/vlachoudis/bCNC/wiki/Configuration)
-* Customize
   - [DRO](https://github.com/vlachoudis/bCNC/wiki/Customize-DRO)
   - [Events](https://github.com/vlachoudis/bCNC/wiki/Customize-Events)
   - [GUI](https://github.com/vlachoudis/bCNC/wiki/Customize-GUI)
