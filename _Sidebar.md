@@ -1,10 +1,8 @@
 * [Welcome to the bCNC wiki](https://github.com/vlachoudis/bCNC/wiki)
-
 * [Installation](https://github.com/vlachoudis/bCNC/wiki/Installation)
   - [Linux / BSD](https://github.com/vlachoudis/bCNC/wiki/Installation#linux--bsd)
   - [Windows](https://github.com/vlachoudis/bCNC/wiki/Installation#windows)
   - [Mac OSX](https://github.com/vlachoudis/bCNC/wiki/Installation#mac-osx)
-
 * [Plugins](https://github.com/vlachoudis/bCNC/wiki/Plugins)
   - [Box](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Box)
   - [Drag Knife](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Drag-Knife)
@@ -21,10 +19,10 @@
   - [Spirograph](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Spirograph)
   - [Text](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Text)
   - [Zig Zag](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Zig-Zag)
-
 * Tutorials
   - [How to contribute a translation](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-How-to-contribute-a-translation)
   - [How to create a plugin](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-How-to-create-a-plugin)
   - [PCB 101 First time](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-PCB-101-First-time)
   - [Simple Clamps](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Simple-Clamps)
   - [Tabs tool](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Tabs-tool)
+* [Donations](https://github.com/vlachoudis/bCNC/wiki/Donations)
