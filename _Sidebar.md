@@ -28,7 +28,7 @@
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/comment.gif) [Scripting](Scripting)
 
-![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/info.gif) Tutorials
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/info.gif) [Tutorials](Tutorials)
 
 [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 
