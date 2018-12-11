@@ -1,18 +1,10 @@
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/home.gif) [bCNC Wiki](Home)
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/terminal.gif) [Installation](Installation)
-- [Linux / BSD](Installation#linux--bsd)
-- [Windows](Installation#windows)
-- [Mac OSX](Installation#mac-osx)
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/serial.gif) [Connecting](Connecting)
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/config.gif) [Configuration](Configuration)
-- [DRO](Customize-DRO)
-- [Events](Customize-Events)
-- [GUI](Customize-GUI)
-- [Menu](Customize-Menu)
-- [Shortcuts](Customize-Shortcuts)
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/hand.gif) [Jogging](Jogging)
 
@@ -33,21 +25,6 @@
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/terminal.gif) [Command Line](CommandLine)
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/gear.gif) [Plugins](Plugins)
-- [Box](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Box)
-- [Drag Knife](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Drag-Knife)
-- [Driller](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Driller)
-- [Flatten](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Flatten)
-- [Gear](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Gear)
-- [Halftone](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Halftone)
-- [Heightmap](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Heightmap)
-- [Hilbert](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Hilbert)
-- [Jigsaw](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Jigsaw)
-- [Midi2CNC](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Midi2CNC)
-- [Pyrograph](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Pyrograph)
-- [Sketch](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Sketch)
-- [Spirograph](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Spirograph)
-- [Text](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Text)
-- [Zig Zag](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Zig-Zag)
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/comment.gif) [Scripting](Scripting)
 
