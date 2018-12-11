@@ -27,7 +27,7 @@
    - `-mm` inside the `-f 'dxf: ...'` to convert to mm from inches
    - `-psarg "-r90x90"` to change the dpi resolution from 72(default) to 90 
 
-- **SVG** You can import and export SVGs (see wiki for details)
+- **SVG** You can import and export SVGs ([see wiki for details](SVG-support))
 
 - **EPS** Convert SVG or EPS with `inkscape`
 
