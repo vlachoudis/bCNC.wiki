@@ -28,8 +28,10 @@
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/comment.gif) [Scripting](Scripting)
 
-![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/info.gif) [Tutorials](Tutorials)
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [Tutorials](Tutorials)
 
-[FAQ and Troubleshooting](FAQ-and-Troubleshooting)
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/start.gif) [Video Tutorials](Video-Tutorials)
 
-[Donations](Donations)
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/info.gif) [FAQ and Troubleshooting](FAQ-and-Troubleshooting)
+
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/about.gif) [Donations](Donations)
