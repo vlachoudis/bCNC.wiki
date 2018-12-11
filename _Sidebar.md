@@ -1,5 +1,5 @@
-* ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/home.gif) [bCNC Wiki](https://github.com/vlachoudis/bCNC/wiki)
-* ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/terminal.gif) [Installation](https://github.com/vlachoudis/bCNC/wiki/Installation)
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/home.gif) [bCNC Wiki](https://github.com/vlachoudis/bCNC/wiki)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/terminal.gif) [Installation](https://github.com/vlachoudis/bCNC/wiki/Installation)
   - [Linux / BSD](https://github.com/vlachoudis/bCNC/wiki/Installation#linux--bsd)
   - [Windows](https://github.com/vlachoudis/bCNC/wiki/Installation#windows)
   - [Mac OSX](https://github.com/vlachoudis/bCNC/wiki/Installation#mac-osx)
