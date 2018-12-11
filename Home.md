@@ -66,6 +66,7 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
   - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [Orientation of gcode](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Orientation-of-gcode)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [PCB 101 First time](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-PCB-101-First-time)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [Tabs tool](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Tabs-tool)
+  - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [Tool Change with bCNC, FreeCAD & grbl](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Tool-Change-with-bCNC,-FreeCAD-&-grbl)
 
 * ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/start.gif) [Video Tutorials](https://github.com/vlachoudis/bCNC/wiki/Tutorials#video-tutorials)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/start.gif) [Shapeoko 3 bCNC Beginner Tutorial](https://youtu.be/c-2k48TwU-8)
