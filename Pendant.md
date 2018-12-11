@@ -1,6 +1,6 @@
 ## What is it?
 
-<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_pendant-1807-1of2.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_pendant-1807-1of2_700.png" align="center" width="700" height="546" alt="bCNC Pendant 1"></a>
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_pendant-1807-1of2.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_pendant-1807-1of2_700.png" align="center" alt="bCNC Pendant 1"></a>
 
 Pendant is a nice feature available in bCNC that consists of simple web pages running silently in background that allow easy remote control of your machine.
 
@@ -14,7 +14,7 @@ Accessing pendant from an external network involves configuring your router by p
 ### Using pendant
 After the page is loaded you'll see some familiar buttons with the same functionality of the usual interface. Enjoy the progress of your work comfortably away from the computer bCNC is running on.  
 
-<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_pendant-1807-2of2.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_pendant-1807-2of2_700.png" align="center" width="700" height="546" alt="bCNC Pendant 2"></a>
+<a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_pendant-1807-2of2.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_pendant-1807-2of2_700.png" align="center" alt="bCNC Pendant 2"></a>
 
 It's also possible to use pendant to ***upload*** a file to the host pc running bCNC. There is a "select file" button that will open a file chooser Dialog. This will allow you to browse the local file system and, once confirmed, will upload the file to a user folder in the remote pc. If bCNC is not already running, the new file will be ***automatically loaded***, ready to be launched.  
 It's an easy way to move file from a cam station to bCNC without configuring shared folder or using a usb key.
