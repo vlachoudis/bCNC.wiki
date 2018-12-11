@@ -32,7 +32,7 @@
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/terminal.gif) [Command Line](CommandLine)
 
-![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/gear.gif) [Plugins](https://github.com/vlachoudis/bCNC/wiki/Plugins)
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/gear.gif) [Plugins](Plugins)
 - [Box](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Box)
 - [Drag Knife](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Drag-Knife)
 - [Driller](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Driller)
@@ -49,6 +49,8 @@
 - [Text](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Text)
 - [Zig Zag](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Zig-Zag)
 
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/comment.gif) [Scripting](Scripting)
+
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/info.gif) Tutorials
 - [How to contribute a translation](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-How-to-contribute-a-translation)
 - [How to create a plugin](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-How-to-create-a-plugin)
@@ -56,4 +58,4 @@
 - [Simple Clamps](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Simple-Clamps)
 - [Tabs tool](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Tabs-tool)
 
-[Donations](https://github.com/vlachoudis/bCNC/wiki/Donations)
+[Donations](Donations)
