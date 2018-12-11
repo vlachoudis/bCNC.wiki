@@ -1,28 +1,36 @@
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/home.gif) [bCNC Wiki](Home)
 
-![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/terminal.gif) [Installation](https://github.com/vlachoudis/bCNC/wiki/Installation)
-- [Linux / BSD](https://github.com/vlachoudis/bCNC/wiki/Installation#linux--bsd)
-- [Windows](https://github.com/vlachoudis/bCNC/wiki/Installation#windows)
-- [Mac OSX](https://github.com/vlachoudis/bCNC/wiki/Installation#mac-osx)
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/terminal.gif) [Installation](Installation)
+- [Linux / BSD](Installation#linux--bsd)
+- [Windows](Installation#windows)
+- [Mac OSX](Installation#mac-osx)
 
-![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/serial.gif) [Connecting](https://github.com/vlachoudis/bCNC/wiki/Connecting)
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/serial.gif) [Connecting](Connecting)
 
-![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/config.gif) [Configuration](https://github.com/vlachoudis/bCNC/wiki/Configuration)
-- [DRO](https://github.com/vlachoudis/bCNC/wiki/Customize-DRO)
-- [Events](https://github.com/vlachoudis/bCNC/wiki/Customize-Events)
-- [GUI](https://github.com/vlachoudis/bCNC/wiki/Customize-GUI)
-- [Menu](https://github.com/vlachoudis/bCNC/wiki/Customize-Menu)
-- [Shortcuts](https://github.com/vlachoudis/bCNC/wiki/Customize-Shortcuts)
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/config.gif) [Configuration](Configuration)
+- [DRO](Customize-DRO)
+- [Events](Customize-Events)
+- [GUI](Customize-GUI)
+- [Menu](Customize-Menu)
+- [Shortcuts](Customize-Shortcuts)
 
-- ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/hand.gif) [Jogging](Jogging)
-- ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/axes.gif) [WCS/Workspaces](WorkSpaces)
-- ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/measure.gif) [Probe/Auto Level](AutoLevel)
-- ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/camera.gif) [Probe/Camera Alignment](Probe-Camera-Alignment)
-- ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/edit.gif) [Editor](Editor)
-- ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/load.gif) [FileFormat](FileFormat)
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/hand.gif) [Jogging](Jogging)
 
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/axes.gif) [WCS/Workspaces](WorkSpaces)
+
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/measure.gif) [Probe/Auto Level](AutoLevel)
+
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/camera.gif) [Probe/Camera Alignment](Probe-Camera-Alignment)
+
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/edit.gif) [Editor](Editor)
+
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/load.gif) [FileFormat](FileFormat)
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/tools.gif) [Tools](https://github.com/vlachoudis/bCNC/wiki/Tools)
+
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/start_pendant.gif) [Pendant Web remote control](Pendant)
+
+![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/terminal.gif) [Command Line](CommandLine)
 
 ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/gear.gif) [Plugins](https://github.com/vlachoudis/bCNC/wiki/Plugins)
 - [Box](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Box)
