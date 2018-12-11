@@ -58,4 +58,6 @@
 - [Simple Clamps](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Simple-Clamps)
 - [Tabs tool](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Tabs-tool)
 
+[FAQ and Troubleshooting](FAQ-and-Troubleshooting)
+
 [Donations](Donations)
