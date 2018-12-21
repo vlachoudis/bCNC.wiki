@@ -4,6 +4,8 @@ tab is selected. You can select the desired workspace or modify a workspace.
 <p>
 For all actions: _Grbl should be connected and unlocked_
 
+For this feature to work correctly, your machine should have limit switches properly configured and a homing sequence performed prior to setting WCS.
+
 ### Selecting a workspace
 Click on the workspace button with the appropriate G-code.<br>
 
