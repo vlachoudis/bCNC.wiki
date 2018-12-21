@@ -11,6 +11,8 @@ note: Be sure you have also installed PIL, OpenCv, ImageTk for your Python.
 ## Hardware
 Any USB camera that can be recognized by **opencv** will work with bCNC. 
 One option is to buy an USB endoscopic camera. They are cheap and come with a long cable and LEDs. Resolution should be 640x480.
+Note that the wiring for these cameras is very susceptible to electromagnetic interference, which could cause your camera to malfunction, especially when the gantry is moved and/or the spindle is on. It is critical that the machine be properly grounded to prevent damage to the system.
+
 Another option is this:
 - I've bought a cheap web camera, with a clip that mounts on top of the laptop screen. The resolution is a bit crappy 352x288, despite that it gives very nice results.
 - I removed the plastic cover and milled a plexiglass base.
