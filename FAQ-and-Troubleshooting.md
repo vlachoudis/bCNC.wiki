@@ -33,3 +33,9 @@ We know. Increase timeout in top right corner and wait.
 ### Unicode not working. I can't open g-code with Klingon filename.
 
 We know. Wait until Python 3 version comes out.
+
+### In machines with High DPI (i.e. 4K and higher monitors) the interface font is extremely small
+
+If you are using Windows 10, you can customize how each application behaves in regard to the HiDPI settings for windows. Just right click on the shortcut for bCNC, click on Properties, Compatibility, Change High DPI settings, and you can try some of the settings there.
+
+![Windows 10 HiDPI settings](https://user-images.githubusercontent.com/1944817/50300507-7c813400-0439-11e9-8746-e9ba2b8310ae.png)
