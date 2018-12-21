@@ -63,7 +63,10 @@ The tool change macro will perform these operations:
 * lower to Probe Z 
 * perform a probe scanning from ProbeZ to ProbeZ - Distance
 * reset the 0 of the workspace to match the new tool (maybe I should set it to the offset)
-* and go back inverting the order -> Raise to Change-Z -> ChangeX,Y and continue the gcode
+* and go back inverting the order -> Raise to Change-Z -> ChangeX,Y
+* Click on resume (hardware or pause software button) then restart spindle
+* Wait 5 seconds for spindle to reach target speed
+* Continue the gcode
 
 You can also activate manually the tool change by clicking on the "Change" button.
 
