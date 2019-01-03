@@ -9,5 +9,6 @@ There are some special directives:
 - %import os; os.system("xterm")
 - %print("hello world")
 - #nnn : access to internal variables
+- SENDHEX 42 : send 0x42 char
 
 
