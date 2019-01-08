@@ -10,7 +10,9 @@
   in the `.bCNC` ini file will try to merge closed path loops with others.
   It can be time consuming, but will result in more optimized g-code. Default is off.
 
-- **STL** exporting probe data in STL format
+- **STL** exporting probe data in STL format, slicing 3D mesh (both binary and ASCII STL)
+
+- **PLY** slicing 3D mesh (Currently only ASCII PLY)
 
 - **PROBE** import/exporting probe data as plain text format
 
