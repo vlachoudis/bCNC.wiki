@@ -16,7 +16,7 @@
 
 - **PROBE** import/exporting probe data as plain text format
 
-- **XYZ** exporting probe data as plain text point cloud format (you can use this in meshlab to compute normals and do screened poisson surface reconstruction to get 3D model)
+- **XYZ** exporting probe data as plain text point cloud format (you can use this in meshlab to compute normals and do screened poisson surface reconstruction to get 3D model much better than plain STL export from bCNC)
 
 - **ORIENT** import/exporting rotate and translate data as plain text format
 
