@@ -2,9 +2,13 @@ The **Flatten** tool generates a pocketing region using a different approach:
 
 <a href="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_flatten-1807-1of1.png"><img src="https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/wiki-gh/bCNC_plugins_flatten-1807-1of1_700.png" align="center" alt="bCNC Plugins Flatten 1"></a>
 
-Most of the parameters are quite self explanatory.  
-Mainly there are two **approaches** to flatten a surface:
+* ****X-start**** & ****Y-start**** are relative to your WCS
+* ****Width**** is the X dimension of the area to be flattened
+* ****Height**** is the Y dimension of the area to be flattened
+* ****Depth**** is the Z dimension to be flattened (must be negative)
+* ****Raster Border**** will cause a new cut around the perimeter of the area to be flattened the is aproximately half the width of the cutting tool
 
+There are two **approaches** to flatten a surface:
 * Raster : create a Zig-Zag path from a corner to the opposite
 * Offset : create a series of bigger rectangles starting from the center 
 
