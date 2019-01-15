@@ -15,4 +15,4 @@ The **Flatten** tool generates a pocketing region using a different approach:
 
 ****Note****: The path tries to maintain the desired **Stepover %** as defined in the EndMill ![](https://github.com/vlachoudis/bCNC/blob/master/icons/endmill.gif)
 
-### When all parameters are set, click the FLATTEN button, then press START on the Control screen. ### 
+### When all parameters are set, click the FLATTEN button to create appropriate gcode in the editor. ### 
