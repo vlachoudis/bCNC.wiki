@@ -7,10 +7,9 @@ The **Flatten** tool generates a pocketing region using a different approach:
 * ****Height**** is the Y dimension of the area to be flattened
 * ****Depth**** is the Z dimension to be flattened (must be negative)
 * ****Raster Border**** will cause a new cut around the perimeter of the area to be flattened the is aproximately half the width of the cutting tool
-
-There are two **approaches** to flatten a surface:
-* Raster : create a Zig-Zag path from a corner to the opposite
-* Offset : create a series of bigger rectangles starting from the center 
+* ****Pocket Type**** may be either:
+    * Raster : create a Zig-Zag path from a corner to the opposite
+    * Offset : create a series of bigger rectangles starting from the center 
 
 **Target depth** is reached with maximum step as defined in the Stock material ![](https://github.com/vlachoudis/bCNC/blob/master/icons/stock32.gif) from material database ![](https://github.com/vlachoudis/bCNC/blob/master/icons/material.gif).
 
