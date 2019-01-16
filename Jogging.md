@@ -43,3 +43,9 @@ If the orientation of the pan keys doesn't fit your setup you can enter a 'swap'
 The default is '0'. '1' will rotate the axis clockwise, '-1' counter clockwise.
 
 Note: the current implementation of a jogging feature in bCNC has not incorporated the new jogging capability from Grbl 1.1, which allows the user to cancel the movement in real time. For this reason, **be careful when sending multiple jogging commands** as you will not be able to cancel commands that are already in the buffer and therefore may crash the machine or hit the limit switches.
+
+### DRO
+
+Also you might want to modify coordinates directly without jogging. You can type them into DRO and hit enter. Also you can use math formulas in there:
+
+![](https://user-images.githubusercontent.com/276504/51218163-75135480-192b-11e9-8956-3f0af45bf33f.png)
