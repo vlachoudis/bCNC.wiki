@@ -53,6 +53,11 @@ Notes:<br>
    ***WARNING***
    If a file exists with the same filename as the g-code and with an extension .probe it will
    automatically be loaded. ***This can be dangerous if it is done by mistake!***
+   ***WARNING***
+   After the scan is complete, any gcode sent to the controller is autoleveled on the fly using the measured data, no need 
+   to click "Autolevel". If you click the "Autolevel" button, the gcode is modified with the leveling data before sending 
+   to the controller, so if you have the measured data saved, the correction is then applied twice and you will ruin your 
+   board!
 
 ***External Reference***
 - A good post on [PCB-Milling](https://frankpiesik.wordpress.com/2014/11/24/my-pcb-milling-toolchain/) experience using bCNC as autoleveler (courtesy of Frank Piesik)
