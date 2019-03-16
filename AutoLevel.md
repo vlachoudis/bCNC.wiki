@@ -59,5 +59,21 @@ Notes:<br>
    to the controller, so if you have the measured data saved, the correction is then applied twice and you will ruin your 
    board!
 
+### Alternate AutoLevel Procedure 
+    ( from an email posted by Marcustuck 16 March 2019)
+
+    here are my instructions for Autolevel:-
+    1. Load file for area to be scanned
+    2. Move probe to origin you want to use and set XYZ to zero
+    3. Go to Probe tab
+    4. Carry out a probe in that location and accurately set Z to zero
+    5. Go to Autolevel tab
+    6. Clear probe data
+    7. Set margin and adjust Autolevel XYZ and steps values as required
+    8. Zero – so that the probe in the origin location is the bases for Autolevel calculations
+    9. Scan
+    10. Once scan complete just run the G-code (don’t use the Autolevel button to modify the G-code)
+
 ***External Reference***
+
 - A good post on [PCB-Milling](https://frankpiesik.wordpress.com/2014/11/24/my-pcb-milling-toolchain/) experience using bCNC as autoleveler (courtesy of Frank Piesik)
