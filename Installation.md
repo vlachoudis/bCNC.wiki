@@ -117,5 +117,11 @@ For example, in your .bash_profile and/or .profile, add the following line (or a
 
 Installs the same way as any other Linux. But bear in mind that opencv-python can't be currently installed using PIP on ARM, this might give you some problems.
 
+Some packages might be needed in order to install source distribution of python modules:
+
+```
+apt-get install python-pip python-setuptools python-dev python-tk libjpeg-dev zlib1g-dev
+```
+
 ## Automatic builds
 On this page there is mention of way to build .deb and .exe packages. I wish to do this automaticaly, but don't have the needed infrastructure. If you manage to setup automatic builds of bCNC, please let us know.
