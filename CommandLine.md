@@ -11,6 +11,8 @@ Surprise! It shows the about box.
 
 + ABS*OLUTE: set the absolute coordinates (G90)
 
++ CAM*ERA <SW*ITCH|C*AMERA|SP*INDLE>: switch between camera and spindle
+
 + CLE*AR: clear terminal
 
 + BOX [dx] [dy] [dz] [nx] [ny] [nz] [tool]: create a finger box (ok this is not so easy, try it before in the [Tools](Tools) tabs).
