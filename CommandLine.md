@@ -11,7 +11,7 @@ Surprise! It shows the about box.
 
 + ABS*OLUTE: set the absolute coordinates (G90)
 
-+ CAM*ERA <SW*ITCH|C*AMERA|SP*INDLE>: switch between camera and spindle
++ CAM*ERA <**SW**ITCH|**C**AMERA|**SP**INDLE>: switch between camera and spindle
 
 + CLE*AR: clear terminal
 
