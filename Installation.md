@@ -120,7 +120,7 @@ Installs the same way as any other Linux. But bear in mind that opencv-python ca
 Some packages might be needed in order to install source distribution of python modules:
 
 ```
-apt-get install python-pip python-setuptools python-dev python-tk libjpeg libjpeg-dev zlib1g zlib1g-dev
+apt-get install python-pip python-setuptools python-dev python-tk libjpeg-dev zlib1g zlib1g-dev
 ```
 
 ## Automatic builds
