@@ -9,11 +9,20 @@ There are some special directives:
 - %import os; os.system("xterm")
 - %import sys; print("enter value: "); _myval=sys.stdin.readline(); print("value: "+_myval);
 - %_myval=raw_input("enter value: "); print("entered value: "+_myval);
+- %_myval=app.entry("enter diameter")
 - G0 X10 Y[_myval] : access to internal variables
 - %print("hello world")
 - %app.setStatus("hello world") : update bCNC status bar
 - #nnn : access to internal variables
 - SENDHEX 42 : send 0x42 char
 
+
+## Interactive g-code!
+
+Now you can ask user to enter values during g-code execution via popup:
+
+![](https://user-images.githubusercontent.com/276504/61971663-ea00ce80-afdf-11e9-875b-7225902b81da.png)
+
+Or via commandline:
 
 ![](https://user-images.githubusercontent.com/276504/61949059-e6525500-afa9-11e9-90c1-61414ab27b08.png)
