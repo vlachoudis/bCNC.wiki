@@ -8,6 +8,7 @@ There are some special directives:
 - %update :
 - %import os; os.system("xterm")
 - %import sys; print("enter value: "); _myval=sys.stdin.readline(); print("value: "+_myval);
+- %_myval=raw_input("enter value: "); print("entered value: "+_myval);
 - G0 X10 Y[_myval] : access to internal variables
 - %print("hello world")
 - #nnn : access to internal variables
