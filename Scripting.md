@@ -7,6 +7,7 @@ There are some special directives:
 - %msg : 
 - %update :
 - %import os; os.system("xterm")
+- %import sys; print("enter value: "); myval=sys.stdin.readline(); print("value: "+myval);
 - %print("hello world")
 - #nnn : access to internal variables
 - SENDHEX 42 : send 0x42 char
