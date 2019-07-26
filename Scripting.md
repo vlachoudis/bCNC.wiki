@@ -11,6 +11,7 @@ There are some special directives:
 - %_myval=raw_input("enter value: "); print("entered value: "+_myval);
 - G0 X10 Y[_myval] : access to internal variables
 - %print("hello world")
+- %app.setStatus("hello world") : update bCNC status bar
 - #nnn : access to internal variables
 - SENDHEX 42 : send 0x42 char
 
