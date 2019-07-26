@@ -8,9 +8,9 @@ There are some special directives:
 - %update :
 - %import os; os.system("xterm")
 - %import sys; print("enter value: "); _myval=sys.stdin.readline(); print("value: "+_myval);
+- G0 X10 Y[_myval] : access to internal variables
 - %print("hello world")
 - #nnn : access to internal variables
-- G0 X10 Y[_nnn] : access to internal variables
 - SENDHEX 42 : send 0x42 char
 
 
