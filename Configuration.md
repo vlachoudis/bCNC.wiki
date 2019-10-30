@@ -6,7 +6,7 @@ The configuration file can also be viewed using the button in Tool --> Config --
 
 The configuration file can be changed using any available text editor such as notepad on Windows or xed on Linux. Be careful changing the configuration file in a text editor while bCNC is open. When bCNC exits, it writes out any changes done in bCNC to the configuration file.
 
-The configuration file uses a format similar to the MS Windows INI format (the Python ConfigParser class is used to read the configuration file). The configuration file consists of sections, led by a [section] header and followed by "name: value" entries. Configuration files may include comments, prefixed by # or ;. Comments may appear on their own in an otherwise empty line, or may be entered in lines holding values or section names. In the latter case, they need to be preceded by a whitespace character to be recognized as a comment. (For backwards compatibility, only ; starts an inline comment, while # does not.)
+The configuration file uses a format similar to the MS Windows INI format (the Python ConfigParser class is used to read the configuration file). The configuration file consists of sections, led by a [section] header and followed by "name = value" entries. Configuration files may include comments, prefixed by # or ;. Comments may appear on their own in an otherwise empty line, or may be entered in lines holding values or section names. In the latter case, they need to be preceded by a whitespace character to be recognized as a comment. (For backwards compatibility, only ; starts an inline comment, while # does not.)
  
 The sections that may need to be modified include:
 ***
