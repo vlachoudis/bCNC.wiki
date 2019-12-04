@@ -3,7 +3,7 @@
 ## From PyPI
 You need python2.7 with tkinter support and working pip. Then you can use `pip install bCNC` to install bCNC and all it's dependencies (except for tkinter, which has to be installed/compiled as integral part of python). After that it can be launched using `python -m bCNC` command.
 
-Note that if you have both python2 and python3 installed, you might need to use `python2` and/or `pip2` binaries rather than just `python` and `pip`, to make sure that correct version of python is used. If you don't have pip binary for correct python in your PATH, you can launch it by calling `python -m pip` rather than just `pip`.
+Note that if you have both python2 and python3 installed, you might need to use `python2` and/or `pip2` binaries rather than just `python` and `pip`, to make sure that correct version of python is used. (update: recently we added support for python3, some things are still broken, but most of it seems to work). If you don't have pip binary for correct python in your PATH, you can launch it by calling `python -m pip` rather than just `pip`.
 
 https://pypi.org/project/bCNC/
 
