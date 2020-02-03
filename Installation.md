@@ -87,11 +87,13 @@ The instructions from below link worked :
 Here is the recap :
 
 1) Install pyenv and tcl-tk
-  =brew install pyenv=
-  =brew install tcl-tk=
+````
+  brew install pyenv
+  brew install tcl-tk
+````
 
 2. Add environment variables into ~/.zshrc or other shell rc and restart the shell/terminal
-
+````
 # python pyenv
 export PATH="$HOME/.pyenv/bin:$PATH"
 if which pyenv > /dev/null; then
@@ -107,24 +109,25 @@ export LDFLAGS="-L/usr/local/opt/tcl-tk/lib"
 export CPPFLAGS="-I/usr/local/opt/tcl-tk/include"
 export PKG_CONFIG_PATH="/usr/local/opt/tcl-tk/lib/pkgconfig"
 export PYTHON_CONFIGURE_OPTS="--with-tcltk-includes='-I/usr/local/opt/tcl-tk/include' --with-tcltk-libs='-L/usr/local/opt/tcl-tk/lib -ltcl8.6 -ltk8.6'"
+````
 
 
 4) install pyenv virtual env
-=brew install pyenv-virtualenv=
+````
+brew install pyenv-virtualenv
 
-=pyenv install 3.8.0=
+pyenv install 3.8.0
 
-=exec $SHELL=
+exec $SHELL
+````
 
 5) Test tcl tk setup
-<pre>
+````
   mkdir ~/foo; cd ~/foo
   pyenv local 3.8.0
   pyenv version
   python -m tkinter -c 'tkinter._test()'
-</pre>
-  pip install --upgrade bCNC
-  python -m bCNC
+````
 
 5) Install and launch bCNC
 ````
