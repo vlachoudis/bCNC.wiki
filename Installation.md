@@ -81,30 +81,51 @@ If you want to build .exe yourself, it's possible. But first you need to install
 
 # Mac OSX
 
-**FIXME: This can be probably simplified. Any mac user here to update this?**
+The instructions from below link worked :
+[guide on Medium](https://medium.com/@azuryn/install-python-by-pyenv-w-tcl-tk-on-macos-10-14-6-mojave-14fde5351f53)
 
-It is recommended to use [Homebrew](http://brew.sh) for installing dependencies.
+Here is the recap :
 
-1) Install git and Python
+1) Install pyenv and tcl-tk
+  =brew install pyenv=
+  =brew install tcl-tk=
 
-````
-    brew install git
-    brew install python --with-tcl-tk
-````
-2) Activate the brew python version. At the time of writing, the standard "brew link python" method no longer works. Put the brew path before the OS provided PATH in your profile files. See notes on [homebrew github](https://github.com/Homebrew/homebrew-core/issues/15746).
-For example, in your .bash_profile and/or .profile, add the following line (or adapt the PATH line that is in there already), and restart the terminal session.
-````
-    export PATH=$(brew --prefix)/opt/python/libexec/bin:${PATH}
-````
-3) Install a recent version of tcl-tk. At the time of writing, you may need the dev version, in order to avoid a SIGABRT. See notes on [homebrew github](https://github.com/Homebrew/homebrew-core/issues/12808).
-````
-    brew install --devel tcl-tk
-````
-4) Install zlib which is required by python-imaging. See notes on [Stackoverflow](http://stackoverflow.com/questions/34631806/fail-during-installation-of-pillow-python-module-in-linux/34631976).
-````
-    brew install homebrew/dupes/zlib
-    brew link zlib --force 
-````
+2. Add environment variables into ~/.zshrc or other shell rc and restart the shell/terminal
+
+# python pyenv
+export PATH="$HOME/.pyenv/bin:$PATH"
+if which pyenv > /dev/null; then
+  eval "$(pyenv init -)";
+fi
+# pyenv-virtualenv
+if which pyenv-virtualenv-init > /dev/null; then 
+  eval "$(pyenv virtualenv-init -)"; 
+fi
+# tcl-tk
+export PATH="/usr/local/opt/tcl-tk/bin:$PATH"
+export LDFLAGS="-L/usr/local/opt/tcl-tk/lib"
+export CPPFLAGS="-I/usr/local/opt/tcl-tk/include"
+export PKG_CONFIG_PATH="/usr/local/opt/tcl-tk/lib/pkgconfig"
+export PYTHON_CONFIGURE_OPTS="--with-tcltk-includes='-I/usr/local/opt/tcl-tk/include' --with-tcltk-libs='-L/usr/local/opt/tcl-tk/lib -ltcl8.6 -ltk8.6'"
+
+
+4) install pyenv virtual env
+=brew install pyenv-virtualenv=
+
+=pyenv install 3.8.0=
+
+=exec $SHELL=
+
+5) Test tcl tk setup
+<pre>
+  mkdir ~/foo; cd ~/foo
+  pyenv local 3.8.0
+  pyenv version
+  python -m tkinter -c 'tkinter._test()'
+</pre>
+  pip install --upgrade bCNC
+  python -m bCNC
+
 5) Install and launch bCNC
 ````
     pip install --upgrade bCNC
