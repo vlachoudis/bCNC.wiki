@@ -53,3 +53,6 @@ toolprobe Z + tooldistance should not exceed GRBLs max travel distance for Z.  I
 * Don't forget to clip your ground clip (if needed) - you will punch holes in the touchplate.
 * If your motor is properly grounded - you can change the pause setting to 'Only before probing'<br>This starts running gcode as soon as the probing is done.
 * It's possible to change a tool after gcode completes and the start of the next one.  You do not have to zero Z again on the same material. 
+
+
+Dean Moe - 3/20/2020
