@@ -26,7 +26,7 @@ The clip may not be necessary.  Spindles are grounded through their wiring, but 
 
 ### bCNC Configuration Settings
 
-The setting to change is in the .bCNC configuration file.  Your config file is located at $HOME/.bCNC.  This overrides the bCNC.ini file.  This file can be changed using any text editor or and be accessed in bCNC - CAM tab - config - User File.<br>
+The setting to change is in the .bCNC configuration file.  Your config file is located at $HOME/.bCNC.  This overrides the bCNC.ini file.  This file can be changed using any text editor or can be accessed in bCNC - CAM tab - config - User File.<br>
 ![UserFile](https://user-images.githubusercontent.com/13237319/77213907-f4c62180-6ae2-11ea-9de2-501615988860.png)
 
 The settings we are changing are in the [Probe] section
