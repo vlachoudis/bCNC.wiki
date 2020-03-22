@@ -8,7 +8,7 @@ The tool change option bCNC is a great option to use on any CNC setup.  GRBL doe
 ### Requirements
 
 * A Touchplate - either purchased on eBay or make your own.
-* Limit Switches - Your CNC must be able to Home.  The Tool Change Macro uses Machine Coordinates.  For information on setting up GRBL Homing refer to https://github.com/gnea/grbl/wiki/Set-up-the-Homing-Cycle
+* Limit Switches - Your CNC must be able to Home.  The Tool Change Macro uses Machine Coordinates (MPos).  For information on setting up GRBL Homing refer to https://github.com/gnea/grbl/wiki/Set-up-the-Homing-Cycle
 
 ### Touchplate Install
 
@@ -22,7 +22,7 @@ Once the Touchplate is installed, connect the wires to the probe port on your GR
 
 ### FYI Disclaimer
 
-The clip may not be necessary.  Spindles are grounded through their wiring, but a ground wire may be needed between the spindle controller ground and the negative DC output of power supply.  You can also ground a router by running a ground wire from the router case to the negative DC output of the power supply you are using.  Check with a meter before powering up.  If you are unsure, please have a qualified electrician install it for you.
+The clip may not be necessary.  Spindles are grounded through their wiring, but a ground wire may be needed between the spindle controller ground and the negative DC output of the power supply.  You can also ground a router by running a ground wire from the router case to the negative DC output of the power supply you are using. If you are unsure, please have a qualified electrician install it for you.<br><br>Some routers/spindles isolate the rotor from the casing which would make the bit not grounded.  <b>PLEASE</b> test your motor and setup (bit to ground) with a meter, if your bit is not grounded, a ground clip is <b>required</b> for safe operation.  
 
 ### bCNC Configuration Settings
 
@@ -52,7 +52,7 @@ toolprobe Z + tooldistance should not exceed GRBLs max travel distance for Z.  I
 * Always run calibrate after every zeroing of Z.  <b>This is a necessary step!</b><br>This captures the difference in height between the new Z0 and the touchplate.
 * Don't forget to clip your ground clip (if needed) - you will punch holes in the touchplate.
 * If your motor is properly grounded - you can change the pause setting to 'Only before probing'<br>This starts running gcode as soon as the probing is done.
-* It's possible to change a tool after gcode completes and the start of the next one.  You do not have to zero Z again on the same material. 
+* It's possible to change a tool after gcode completes and the start of the next one using WCS (not TLO).  You do not have to zero Z again on the same material. 
 
 
 Dean Moe - 3/20/2020
