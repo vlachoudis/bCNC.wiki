@@ -2,7 +2,7 @@
 
 ### Introduction
 
-The tool change option bCNC is a great option to use on any CNC setup.  GRBL does not support a tool change and any M06 code will generate an error.  The reason for this is the variety of equipment than GRBL can run on and no minimum requirements.  They are focused on the controller and code, not the equipment attached to it.  bCNC will intercept M06 and run a Tool Change Macro to adjust your Z zero or use the tool offset to maintain an accurate depth of cut.
+The tool change option bCNC is a great option to use on any CNC setup.  GRBL does not support a tool change and any M06 code will generate an error.  The reason is the variety of equipment that GRBL can run on and no minimum requirements.  They are focused on the controller and code, not the equipment attached to it.  bCNC will intercept M06 and run a Tool Change Macro to adjust your Z zero or use the tool offset to maintain an accurate depth of cut.
      
 
 ### Requirements
