@@ -36,7 +36,7 @@ The settings we are changing are in the [Probe] section
 All settings are based on machine coordinates (After homing) and mm.<br>
 * toolchange X, Y, Z are the coordinates of where you want to change the tool. <br>(Usually front and center)<br>
 * toolprobe X, Y are the centered coordinates of the fixed/installed touch plate.<br>
-* toolprobe Z is the starting position of probing.<br>( Formula: [Negative #] Travel distance of Z0 (Home)[no bit installed] to the touchplate - minus the length of your longest bit)<br>
+* toolprobe Z is the starting position of probing.<br>( Formula: [Negative #] Travel distance of Z0 (Home)[no bit installed] to the touchplate minus the length of your longest bit)<br>
 * tooldistance is the length of travel before you get a soft limit error.<br>(Formula: The length of your longest bit plus a couple of mm)<br>
 
 After you make a change - You <b>must</b> restart bCNC.  The .bCNC file is only read during startup.
