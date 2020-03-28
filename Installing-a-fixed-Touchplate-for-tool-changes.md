@@ -45,7 +45,7 @@ Be careful testing - you don't want to drive a bit through your touchplate.  Sta
 
 <b>TIP:</b> - If your tool is to close to the touchplate when starting the probing - subtract from toolprobe Z and add the same to tooldistance.
 
-toolprobe Z + tooldistance should not exceed GRBLs max travel distance for Z.  It also should be a little longer than the travel distance of Z0 (Home) to the touchplate. 
+toolprobe Z + tooldistance should not exceed GRBLs max travel distance for Z and should be a little longer than the travel distance of Z0 (Home) to the touchplate. 
 
 ### TIPS + TRICKS
 
