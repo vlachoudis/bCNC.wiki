@@ -6,3 +6,5 @@
 - [PCB 101 First time](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-PCB-101-First-time)
 - [Tabs tool](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Tabs-tool)
 - [Tool Change with bCNC, FreeCAD & grbl](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Tool-Change-with-bCNC,-FreeCAD-&-grbl)
+- [Installing a fixed Touchplate for tool changes](https://github.com/vlachoudis/bCNC/wiki/Installing-a-fixed-Touchplate-for-tool-changes)
+
