@@ -62,6 +62,7 @@ From version 0.6 a **new interface** has been introduced, with a lot of new feat
 * ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [Tutorials](Tutorials)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [Simple Clamps](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Simple-Clamps)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [Hello World! Mill a bowl](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
+  - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [Hello Makey! Beginners tutorial](http://www.weigu.lu/other_projects/cnc/bCNC/index.html)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [How to create a plugin](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-How-to-create-a-plugin)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [How to contribute a translation to your own language](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-How-to-contribute-a-translation)
   - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/new.gif) [Orientation of gcode](https://github.com/vlachoudis/bCNC/wiki/Tutorials:-Orientation-of-gcode)
