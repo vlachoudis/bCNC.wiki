@@ -1,4 +1,3 @@
-## Workspaces
 bCNC automatically gets the coordinates of the set workspaces from Grbl.
 <!--when the 
 ![WCS](https://github.com/vlachoudis/bCNC/bCNC/icons/axes.gif) ***WCS***
