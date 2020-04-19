@@ -23,6 +23,9 @@ _(CNC section is also modifiable from Tools Tab in bCNC under the Config button)
 - units = 0
    ***; 0=mm, 1=inches***
 
+- Enable 6 Axis Displays
+   ***; False=No Changes, True=Enable 6 Axis DRO and Control Displays on the Control Page***
+
 - acceleration_x = 25<br>
   acceleration_y = 25<br>
   acceleration_z = 50<br>
