@@ -8,6 +8,8 @@ Note: Keyboard jogging works only when the Canvas is selected or any non-editabl
 **&lt;Down&gt;** pan -Y<br>
 **&lt;PgUp&gt;** pan +Z<br>
 **&lt;PgDn&gt;** pan -Z<br>
+**&lt;Comma&gt;** rotate -A<br>
+**&lt;Period&gt;** rotate +A<br>
 **&lt;+&gt;** or **&lt;=&gt;** Increase step by one unit (=current decade)<br>
 **&lt;-&gt;** or **&lt;_&gt;** Decrease step by one unit (=current decade)<br>
 **&lt;1&gt;** Set as step the step1 (default 0.1) value from the configuration<br>
