@@ -20,7 +20,7 @@ Here a list of actual plugins:
 - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/midi2cnc.gif) [Midi2CNC](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Midi2CNC)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/pyrograph.gif) [Pyrograph](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Pyrograph)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/sketch.gif) [Sketch](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Sketch)
-- ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/helical.gif)[Spiral](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Midi2CNC)
+- ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/helical.gif)[Spiral](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Spiral)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/spirograph.gif) [Spirograph](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Spirograph)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/text.gif) [Text](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Text)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/tile.gif) [Tile](Tile)
