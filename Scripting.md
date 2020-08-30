@@ -1,5 +1,5 @@
 bCNC allow to use python inside gCode.
-Proceed a line with the **%** symbol and the line will be evaluated by the sender.
+Prefix a line with the **%** symbol and the line will be evaluated by the sender.
 
 There are some special directives:
 - %wait : empty and wait the grbl buffer. It will pauses the internal sender until all commands up to this point are completed, grbl return "ok" and the Rx grbl buffer is empty. 
