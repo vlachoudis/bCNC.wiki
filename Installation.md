@@ -1,9 +1,9 @@
 # General approach to install bCNC on any system
 
 ## From PyPI
-You need python2.7 with tkinter support and working pip. Then you can use `pip install bCNC` to install bCNC and all it's dependencies (except for tkinter, which has to be installed/compiled as integral part of python). After that it can be launched using `python -m bCNC` command.
+You need python3.6 with tkinter support and working pip. Then you can use `pip install bCNC` to install bCNC and all it's dependencies (except for tkinter, which has to be installed/compiled as integral part of python). After that it can be launched using `python -m bCNC` command.
 
-Note that if you have both python2 and python3 installed, you might need to use `python2` and/or `pip2` binaries rather than just `python` and `pip`, to make sure that correct version of python is used. (update: recently we added support for python3, some things are still broken, but most of it seems to work). If you don't have pip binary for correct python in your PATH, you can launch it by calling `python -m pip` rather than just `pip`.
+Note that if you have both python2.7 and python3 installed, you might need to use `python2` and/or `pip2` binaries rather than just `python` and `pip`, to make sure that correct version of python is used. (update: bCNC supports python3, however python2.7 is depreciated but still supported, as more modules start dropping 2.7 support it is likely to be phased out). If you don't have pip binary for correct python in your PATH, you can launch it by calling `python -m pip` rather than just `pip`.
 
 https://pypi.org/project/bCNC/
 
@@ -14,7 +14,7 @@ If you want to use `pip install --upgrade git+https://github.com/vlachoudis/bCNC
 
 If you don't have git installed, you can use `pip install --upgrade https://github.com/vlachoudis/bCNC/archive/master.zip`
 
-Alternatively you can use `pip2 install .` directly in git folder.
+Alternatively you can use `pip install .` directly in git folder.
 
 Or just download sources from github, unpack it and launch it by `python -m bCNC` in that folder or double clicking the main .py file. It will work given that you've previously done `pip install bCNC`, which downloaded and installed all the required dependencies. 
 
@@ -27,13 +27,13 @@ Or just download sources from github, unpack it and launch it by `python -m bCNC
 	#This is specific for Debian/Ubuntu, other distros have other package managers than apt-get
 	sudo apt-get update
 	sudo apt-get upgrade
-	sudo apt-get install git python python-tk python-pip
+	sudo apt-get install git python python3-tk python-pip
 ```
 2) Install bCNC using pip and launch it:
 ```
-	sudo pip2 install --upgrade bCNC
-	#sudo pip2 install --upgrade git+https://github.com/vlachoudis/bCNC #if you want git version
-	python2 -m bCNC
+	sudo pip install --upgrade bCNC
+	#sudo pip install --upgrade git+https://github.com/vlachoudis/bCNC #if you want git version
+	python -m bCNC
 ```
 Happy milling!
 
@@ -48,7 +48,7 @@ If you are package maintainer of distribution, there's likely some unified way t
 
 ## Using PIP
 
-1.) Install python 2.7: https://www.python.org/downloads/
+1.) Install python 3.x: https://www.python.org/downloads/
 
 Do not forget to install Tcl/Tk and PIP modules while doing so. Also check that python will be added to path:
 
@@ -58,7 +58,7 @@ Do not forget to install Tcl/Tk and PIP modules while doing so. Also check that 
 
 ![](https://user-images.githubusercontent.com/276504/48851023-515be400-edaa-11e8-83c1-eb7305b4a51d.png)
 
-This installs bCNC to `C:\Pyhton27\Lib\site-packages\bCNC\` and launches it using `python -m bCNC`
+This installs bCNC to `C:\Pyhton3x\Lib\site-packages\bCNC\` and launches it using `python -m bCNC`
 
 ## .exe build
 
