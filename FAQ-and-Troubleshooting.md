@@ -2,7 +2,7 @@
 
 Do you have latest git master or latest stable version?
 Do you have all dependencies installed?
-Do you use right python version (2 vs 3)?
+Do you use right python version (2.7 vs 3)?
 
 ### My machine sometimes suddenly stops in mysterious ways
 
@@ -30,9 +30,6 @@ You can use following command to connect to debug serial traffic. ttyUSB0 is rea
 
 We know. Increase timeout in top right corner and wait.
 
-### Unicode not working. I can't open g-code with Klingon filename.
-
-We know. Wait until Python 3 version comes out.
 
 ### In machines with High DPI (i.e. 4K and higher monitors) the interface font is extremely small
 
