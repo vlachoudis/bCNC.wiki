@@ -46,9 +46,35 @@ If you are package maintainer of distribution, there's likely some unified way t
 
 # Windows
 
-## Using PIP
+## Using PIP Python 3.x
 
-1.) Install python 3.x: https://www.python.org/downloads/
+1.) Install python 3: https://www.python.org/downloads/
+![Install Python 3.9.0 on Windows 10](https://user-images.githubusercontent.com/11499387/99516413-6d40f300-298e-11eb-81ea-e69cbf65f419.PNG)
+ 
+Do not forget to install Tcl/Tk and PIP modules while doing so. Also check that python will be added to path:
+![Install pip Tcl/Tk and py launcher](https://user-images.githubusercontent.com/11499387/99516602-aaa58080-298e-11eb-962b-122c2b4635ba.PNG)
+
+![Install Python 3 9_3](https://user-images.githubusercontent.com/11499387/99516723-cf99f380-298e-11eb-9c18-c5232975c8e1.PNG)
+
+2.) Open commandline and install bCNC using pip:
+
+Press Windows+R to open “Run” box. Type “cmd” and then click “OK” to open a regular Command Prompt.
+![opencommandprompt](https://user-images.githubusercontent.com/11499387/99518375-c3169a80-2990-11eb-92f1-713c1699c914.jpg)
+
+`py -m pip install bCNC`
+![py -m pip install bCNC](https://user-images.githubusercontent.com/11499387/99517201-61a1fc00-298f-11eb-97f1-13f6fdedd9d7.PNG)
+
+3.) Launch bCNC
+`py -m bCNC`
+![py -m bCNC](https://user-images.githubusercontent.com/11499387/99517763-08869800-2990-11eb-8f5e-7616b6edff70.PNG)
+
+bCNC is loaded and Windows Defender may popup, Happy CNC milling!
+![Windows Defender](https://user-images.githubusercontent.com/11499387/99518672-31f3f380-2991-11eb-80ec-2d3e3bb6e97b.PNG)
+
+
+## Using PIP Python 2.7
+
+1.) Install python 2: https://www.python.org/downloads/
 
 Do not forget to install Tcl/Tk and PIP modules while doing so. Also check that python will be added to path:
 
@@ -58,7 +84,7 @@ Do not forget to install Tcl/Tk and PIP modules while doing so. Also check that 
 
 ![](https://user-images.githubusercontent.com/276504/48851023-515be400-edaa-11e8-83c1-eb7305b4a51d.png)
 
-This installs bCNC to `C:\Pyhton3x\Lib\site-packages\bCNC\` and launches it using `python -m bCNC`
+This installs bCNC to `C:\Pyhton27\Lib\site-packages\bCNC\` and launches it using `python -m bCNC`
 
 ## .exe build
 
@@ -66,8 +92,23 @@ There might be experimental .exe build available at https://github.com/vlachoudi
 Such build does not need anything, since it comes bundled with python and all needed libraries. Only download, unpack zip and launch bCNC.exe
 
 If you want to build .exe yourself, it's possible. But first you need to install python+pip and non-exe version of bCNC with all it's requirements on Windows. Then there is `make-exe.bat` in the bCNC install directory to build the exe.
+This will also create rather large "build" subdirectory.
+That is solely for caching purposes and you should delete it before redistributing!
+The build procedure and script might need updating to support python 3.
 
-## Following table is probably outdated
+This is basic example of how to compile bCNC to .exe file.
+(given that you have working bCNC in the first place, eg. using `pip install bCNC`).
+Go to the directory where is your bCNC installed and do the following:
+
+    pip install pyinstaller
+    pyinstaller --onefile --distpath . --hidden-import tkinter --paths lib;plugins;controllers --icon bCNC.ico --name bCNC __main__.py
+
+This will take a minute or two. But in the end it should create `bCNC.exe`.
+If you are going to report bugs in .exe version of bCNC,
+please check first if that bug occurs even when running directly in python (without .exe build).
+
+## Windows Support table
+Since python 2 support is slowly being dropped by bCNC or it's submodules following table may need updating.
  
 | OS| Python | Notes |
 |:-------------:|----|----|
@@ -76,7 +117,8 @@ If you want to build .exe yourself, it's possible. But first you need to install
 | Windows 7 | 2.7.* | Any 2.7 version should work |
 | Windows 8.1 | 2.7.10 is known to work |
 | Windows 10 | 2.7.* | Any 2.7 version should work |
-
+| Windows 10 | 3.8.* | Tested 18-11-2020 |
+| Windows 10 | 3.9.* |  Tested 18-11-2020 |
 ***
 
 # Mac OSX
