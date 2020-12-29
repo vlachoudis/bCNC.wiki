@@ -188,6 +188,19 @@ Some packages might be needed in order to install source distribution of python 
 ```
 apt-get install python-pip python-setuptools python-dev python-tk libjpeg-dev zlib1g zlib1g-dev
 ```
+### Autostart bCNC on boot
+To start bCNC in full screen when the raspberry pi boots a `.desktop` must be created in autostart. Create a file `/etc/xdg/autostart/bCnc.desktop` with the following content:
+
+```
+[Desktop Entry]
+Type=Application
+Name=bCNC
+Comment=The CNC interface
+NoDisplay=false
+Exec=python2 -m bCNC --fullscreen
+NotShowIn=GNOME;KDE;XFCE;
+```
+Note that the pi must have autologin enabled for this to automatically show on the screen on boot.
 
 ## Automatic builds
 On this page there is mention of way to build .deb and .exe packages. I wish to do this automaticaly, but don't have the needed infrastructure. If you manage to setup automatic builds of bCNC, please let us know.
