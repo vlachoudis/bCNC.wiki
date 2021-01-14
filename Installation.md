@@ -1,13 +1,24 @@
+# Before you begin, read this!
+https://packaging.python.org/tutorials/installing-packages/
+
+We are not responsible if you mess up your system!
+
+You have been WARNED!
+
 # General approach to install bCNC on any system
 
 ## From PyPI
 You need python3.6 with tkinter support and working pip. Then you can use `pip install bCNC` to install bCNC and all it's dependencies (except for tkinter, which has to be installed/compiled as integral part of python). After that it can be launched using `python -m bCNC` command.
 
-Note that if you have both python2.7 and python3 installed, you might need to use `python2` and/or `pip2` binaries rather than just `python` and `pip`, to make sure that correct version of python is used. (update: bCNC supports python3, however python2.7 is depreciated but still supported, as more modules start dropping 2.7 support it is likely to be phased out). If you don't have pip binary for correct python in your PATH, you can launch it by calling `python -m pip` rather than just `pip`.
+Note that if you have both python2.7 and python3 installed, you might need to use `python2` and/or `pip2` binaries rather than just `python` and/or `pip`, to make sure that the correct version of python is used.
+
+Update: bCNC supports python3, however python2.7 is deprecated (still supported) and more modules are dropping 2.7 support (will likely to be phased out soon).
+
+If you don't have pip binary for the correct python version in your PATH, you can launch it by calling `python -m pip` rather than just `pip`.
 
 https://pypi.org/project/bCNC/
 
-**That's all you need to know. Rest of this document are just examples of how to do that in special cases on specific OS:**
+**Special cases on specific OS and other ways to run:**
 
 ## From git
 If you want to use `pip install --upgrade git+https://github.com/vlachoudis/bCNC` to install latest development version from github (because you are a developer, or you want to try new cool features), you will also need git binary installed and available in your PATH, so pip can use it to fetch the source code from github.
@@ -16,7 +27,7 @@ If you don't have git installed, you can use `pip install --upgrade https://gith
 
 Alternatively you can use `pip install .` directly in git folder.
 
-Or just download sources from github, unpack it and launch it by `python -m bCNC` in that folder or double clicking the main .py file. It will work given that you've previously done `pip install bCNC`, which downloaded and installed all the required dependencies. 
+Or just download sources from github (zip/tar file), unpack it and launch `python -m bCNC` in the bCNC directory (not from bCNC-master) or double clicking the main .py file. This should work if you've previously done `pip install bCNC` (in which case, pip downloaded and installed all the required dependencies) or you already have all the required dependencies.
 
 ***
 
@@ -84,7 +95,7 @@ Do not forget to install Tcl/Tk and PIP modules while doing so. Also check that 
 
 ![](https://user-images.githubusercontent.com/276504/48851023-515be400-edaa-11e8-83c1-eb7305b4a51d.png)
 
-This installs bCNC to `C:\Pyhton27\Lib\site-packages\bCNC\` and launches it using `python -m bCNC`
+This installs bCNC to `C:\Python27\Lib\site-packages\bCNC\` and launches it using `python -m bCNC`
 
 ## .exe build
 
@@ -189,7 +200,7 @@ Some packages might be needed in order to install source distribution of python 
 apt-get install python-pip python-setuptools python-dev python-tk libjpeg-dev zlib1g zlib1g-dev
 ```
 ### Autostart bCNC on boot
-To start bCNC in full screen when the raspberry pi boots a `.desktop` must be created in autostart. Create a file `/etc/xdg/autostart/bCnc.desktop` with the following content:
+To start bCNC in full screen when the raspberry pi boots a `.desktop` must be created in autostart. Create a file `/etc/xdg/autostart/bCNC.desktop` with the following content:
 
 ```
 [Desktop Entry]
