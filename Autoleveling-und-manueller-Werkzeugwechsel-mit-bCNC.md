@@ -240,8 +240,7 @@ nicht crasht. Die Maschine kennt ja zu diesem Zeitpunkt (vor dem ersten Werkzeug
 * 	Wenn der fertig ist, **Krokodilklemme** an der Spindel **entfernen!**
 * 	**|| Pause** drücken.
 * 	Jetzt wird gearbeitet bis zum nächsten Werkzeugwechsel.
-* 	Hier dann neues Werkzeug einspannen und **Krokodilklemme** wieder an
-* 	Spindel **anschliessen (nicht vergessen) !!**
+* 	Hier dann neues Werkzeug einspannen und **Krokodilklemme** wieder an Spindel **anschliessen (nicht vergessen) !!**
 * 	**|| Pause** drücken.
 * 	Jetzt startet der Antastvorgang von neuem.
 * 	Wenn der fertig ist, **Krokodilklemme** an der Spindel **entfernen!**
@@ -256,6 +255,9 @@ Viel Spass beim PCB Fräsen
 
 Hier das pdf von dieser Anleitung: [bcnc_autoleveling_anleitung.pdf](https://github.com/treki1/bCNC/blob/doc/Screenshots/bcnc_autoleveling_anleitung.pdf)
 
+
 V2.0
+
 7. September 2021
+
 Daniel Luginbühl
