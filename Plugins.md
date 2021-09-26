@@ -23,7 +23,6 @@ Here a list of actual plugins:
 - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/helical.gif)[Spiral](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Spiral)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/spirograph.gif) [Spirograph](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Spirograph)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/text.gif) [Text](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Text)
-- ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/tile.gif) [Tile](Tile)
 - ![](https://github.com/vlachoudis/bCNC/blob/master/bCNC/icons/zigzag.gif) [Zig-Zag](https://github.com/vlachoudis/bCNC/wiki/Plugins:-Zig-Zag)
 
 ****NOTE! Most of these plugins do not cause any immediate action or tool movement! They instead create a list of g-code statements similar to opening a file (you can see the gcode created using the editor function) To have the code sent to the CNC machine you MUST press the START button in the Control menu.
