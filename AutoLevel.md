@@ -73,7 +73,3 @@ Notes:<br>
     8. Zero – so that the probe in the origin location is the bases for Autolevel calculations
     9. Scan
     10. Once scan complete just run the G-code (don’t use the Autolevel button to modify the G-code)
-
-***External Reference***
-
-- A good post on [PCB-Milling](https://frankpiesik.wordpress.com/2014/11/24/my-pcb-milling-toolchain/) experience using bCNC as autoleveler (courtesy of Frank Piesik)
