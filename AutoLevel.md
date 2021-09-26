@@ -70,6 +70,6 @@ Notes:<br>
     5. Go to Autolevel tab
     6. Clear probe data
     7. Set margin and adjust Autolevel XYZ and steps values as required
-    8. Zero – so that the probe in the origin location is the bases for Autolevel calculations
+    8. Zero – so that the probe in the origin location is the basis for Autolevel calculations
     9. Scan
     10. Once scan complete just run the G-code (don’t use the Autolevel button to modify the G-code)
