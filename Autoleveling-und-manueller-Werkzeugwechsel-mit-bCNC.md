@@ -259,4 +259,4 @@ V2.0
 
 7. September 2021
 
-Daniel Luginbühl
+Daniel Luginbühl (spicer www.ltspiceusers.ch)
