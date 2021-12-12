@@ -202,6 +202,12 @@ Some packages may be needed in order to install source distribution of python mo
 ```
 apt-get install python-pip python-setuptools python-dev python-tk libjpeg-dev zlib1g zlib1g-dev
 ```
+Opencv workaround :
+```
+sudo apt-get install build-essential cmake pkg-config libjpeg-dev libtiff5-dev libjasper-dev libpng-dev libavcodec-dev libavformat-dev libswscale-dev libv4l-dev libxvidcore-dev libx264-dev libfontconfig1-dev libcairo2-dev libgdk-pixbuf2.0-dev libpango1.0-dev libgtk2.0-dev libgtk-3-dev libatlas-base-dev gfortran libhdf5-dev libhdf5-serial-dev libhdf5-103 libqtgui4 libqtwebkit4 libqt4-test python3-pyqt5 python3-dev -y 
+
+pip install opencv-contrib-python==4.1.0.25
+```
 ### Autostart bCNC on boot
 To start bCNC in full screen when the raspberry pi boots, a `.desktop` must be created in autostart. Create a file `/etc/xdg/autostart/bCNC.desktop` with the following content:
 
