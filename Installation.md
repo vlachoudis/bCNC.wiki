@@ -203,6 +203,7 @@ Some packages may be needed in order to install source distribution of python mo
 apt-get install python-pip python-setuptools python-dev python-tk libjpeg-dev zlib1g zlib1g-dev
 ```
 Opencv workaround (Don't even try to install Opencv on a Raspberry (3b)):
+
 source : [[https://raspberrypi-guide.github.io/programming/install-opencv.html]]
 
 ```
