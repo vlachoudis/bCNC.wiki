@@ -36,12 +36,12 @@ Or just download sources from github (zip/tar file), unpack it, then launch `pyt
 
 # Linux / BSD
 
-1) Update your system (optional) and install **git**, **python** (with **tkinter** support) and **pip**:
+1) Update your system (optional) and install **git**, **python** (with **tkinter** support), **pil** and **pip**:
 ```
 	# This is specific for Debian/Ubuntu, other distros have other package managers than apt-get
 	sudo apt-get update
 	sudo apt-get upgrade
-	sudo apt-get install git python python3-tk python-pip
+	sudo apt-get install git python python3-tk python-pip python3-pil python3-pil.imagetk
 ```
 2) Install bCNC using pip and launch it:
 ```
