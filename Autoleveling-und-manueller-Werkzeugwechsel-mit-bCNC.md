@@ -48,6 +48,9 @@ Nun sollte es so aussehn:
 ![](https://github.com/treki1/bCNC/blob/doc/Screenshots/4.werkzeugwechsel.png)
 
 Unten bei «**Ändern**» & «**Antasten**» die Maschinenkoordinaten (**M-Pos**) eintragen, wohin die Maschine fahren soll, um das Werkzeug zu wechseln. Da sollte (zumindest bei «Ändern» ) Z weit oben sein.
+Es empfiehlt sich, die **Antast-Position** leicht **ausserhalb** (1mm) des **PCBs** zu setzen.
+Weil sonst beim Wiederaufsetzen des G-Code Programms (zBsp wenn Fräser kaputt gegangen ist) das Antasten in einem isolierten Bereich des PCBs stattfinden könnte, was einen Crash zur Folge hätte.
+Das sollte man auch im G-Code so vorsehn.
 
 
 
