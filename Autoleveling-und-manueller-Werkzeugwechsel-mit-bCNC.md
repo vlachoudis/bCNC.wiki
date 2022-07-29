@@ -9,7 +9,7 @@ Kontakt zwischen Leiterplatte und Fräser verwendet.
 5.	Mit Z bis auf 2-13mm über dem PCB runterfahren.
 	Nun sieht es so ähnlich aus:
 
-![](https://www1.xup.in/exec/ximg.php?fid=79489936)
+![](https://github.com/ltspicer/bcnc_wiki_images/blob/main/bcnc1.png)
 
 6.	«**antasten**» Knopf drücken. Dieser ist frei definierbar.
 		Habe diesem Knopf folgenden Code zugewiesen:
