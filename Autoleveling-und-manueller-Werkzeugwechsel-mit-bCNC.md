@@ -9,7 +9,7 @@ Kontakt zwischen Leiterplatte und Fräser verwendet.
 5.	Mit Z bis auf 2-13mm über dem PCB runterfahren.
 	Nun sieht es so ähnlich aus:
 
-![](https://github.com/treki1/bCNC/blob/doc/Screenshots/0.vor_antasten.png)
+![](https://www.xup.in/dl,79489936/bcnc1.png/)
 
 6.	«**antasten**» Knopf drücken. Dieser ist frei definierbar.
 		Habe diesem Knopf folgenden Code zugewiesen:
@@ -22,21 +22,20 @@ Kontakt zwischen Leiterplatte und Fräser verwendet.
 
 Nun sollte es so aussehn:
 
-![](https://github.com/treki1/bCNC/blob/doc/Screenshots/1.nach_antasten.png)
+![](https://www.xup.in/dl,75503279/bcnc2.png/)
 
 7.	Zum «**Antasten/Autolevel**» Tab wechseln.
 8.	Unten unter «Autolevel» die PCB Dimension eingeben inkl. Anzahl Messpunkte.
 9. 	«**Bereinigen**» drücken
 10.	«**Null (Z)**» drücken.
 
-![](https://github.com/treki1/bCNC/blob/doc/Screenshots/2.vor_scan.png)
+![](https://www.xup.in/dl,10951796/bcnc3.png/)
 
 11.	«**Scannen**» drücken.
 
 	Wenn der Scan fertig ist, sollte es so aussehn:
 
-![](https://github.com/treki1/bCNC/blob/doc/Screenshots/3.nach_scan.png)
-
+![](https://www.xup.in/dl,13666575/bcnc4.png/)
 
 
 **Kontrollieren, ob der gescannte Wert unten links zirka bei 0 ist. Wenn der grösser als +/-0.1mm ist, wird´s einen Crash geben! In diesem Fall nochmal bei Punkt 5. anfangen.**
@@ -45,7 +44,7 @@ Nun sollte es so aussehn:
 
 12.	Unter Tab «Antasten/Werkzeug» habe ich folgende Einstellungen:
 
-![](https://github.com/treki1/bCNC/blob/doc/Screenshots/4.werkzeugwechsel.png)
+![](https://www.xup.in/dl,44519961/bcnc5.png/)
 
 Unten bei «**Ändern**» & «**Antasten**» die Maschinenkoordinaten (**M-Pos**) eintragen, wohin die Maschine fahren soll, um das Werkzeug zu wechseln. Da sollte (zumindest bei «Ändern» ) Z weit oben sein.
 Es empfiehlt sich, die **Antast-Position** leicht **ausserhalb** (1mm) des **PCBs** zu setzen.
