@@ -22,20 +22,20 @@ Kontakt zwischen Leiterplatte und Fräser verwendet.
 
 Nun sollte es so aussehn:
 
-![](https://www.xup.in/dl,75503279/bcnc2.png/)
+![](https://github.com/ltspicer/bcnc_wiki_images/blob/main/bcnc2.png)
 
 7.	Zum «**Antasten/Autolevel**» Tab wechseln.
 8.	Unten unter «Autolevel» die PCB Dimension eingeben inkl. Anzahl Messpunkte.
 9. 	«**Bereinigen**» drücken
 10.	«**Null (Z)**» drücken.
 
-![](https://www.xup.in/dl,10951796/bcnc3.png/)
+![](https://github.com/ltspicer/bcnc_wiki_images/blob/main/bcnc3.png)
 
 11.	«**Scannen**» drücken.
 
 	Wenn der Scan fertig ist, sollte es so aussehn:
 
-![](https://www.xup.in/dl,13666575/bcnc4.png/)
+![](https://github.com/ltspicer/bcnc_wiki_images/blob/main/bcnc4.png)
 
 
 **Kontrollieren, ob der gescannte Wert unten links zirka bei 0 ist. Wenn der grösser als +/-0.1mm ist, wird´s einen Crash geben! In diesem Fall nochmal bei Punkt 5. anfangen.**
@@ -44,7 +44,7 @@ Nun sollte es so aussehn:
 
 12.	Unter Tab «Antasten/Werkzeug» habe ich folgende Einstellungen:
 
-![](https://www.xup.in/dl,44519961/bcnc5.png/)
+![](https://github.com/ltspicer/bcnc_wiki_images/blob/main/bcnc5.png)
 
 Unten bei «**Ändern**» & «**Antasten**» die Maschinenkoordinaten (**M-Pos**) eintragen, wohin die Maschine fahren soll, um das Werkzeug zu wechseln. Da sollte (zumindest bei «Ändern» ) Z weit oben sein.
 Es empfiehlt sich, die **Antast-Position** leicht **ausserhalb** (1mm) des **PCBs** zu setzen.
