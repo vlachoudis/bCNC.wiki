@@ -256,10 +256,10 @@ nicht crasht. Die Maschine kennt ja zu diesem Zeitpunkt (vor dem ersten Werkzeug
 
 Viel Spass beim PCB Fräsen
 
-Hier das pdf von dieser Anleitung: [bcnc_autoleveling_anleitung.pdf](https://www.xup.in/dl,44727916/bcnc_autoleveling_anleitung.pdf)
+Hier das pdf von dieser Anleitung: [bcnc_autoleveling_anleitung.pdf](https://www.xup.in/dl,11305439/bcnc_autoleveling_anleitung.pdf/)
 
-V2.0
+V2.1
 
-7. September 2021
+29. Juli 2022
 
 Daniel Luginbühl (spicer www.ltspiceusers.ch)
