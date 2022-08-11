@@ -113,3 +113,15 @@ Surprise! It shows the about box.
 + YZ: switch to YZ view
 
 + ZY: switch to YZ view
+
+Commands that were added to aid in digitizing, these allow one to map shortcuts to the RAPID and FEED buttons on the Probe tab to
+allow digitizing drawings with a camera.
++ RR*APID: record a Rapid movement to current position
+
++ RF*EED: record a Feed movement to the current position
+
++ RP*OINT: record a point at the current position
+
++ RC*IRCLE: record a circle at current position
+
++ RFI*NISH: finish recording
