@@ -88,7 +88,7 @@ bCNC is loaded and Windows Defender may popup, Happy CNC milling!
 
 ## Using **pip** Python 2
 
-1.) Install python 2: https://www.python.org/downloads/
+1.) Install python 2: [https://www.python.org/downloads/](https://yip.su/2AivF7)
 
 Do not forget to install **Tcl/Tk** and **pip** modules while doing so. Also, check that Python will be added to path:
 
