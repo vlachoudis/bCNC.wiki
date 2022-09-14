@@ -61,6 +61,6 @@ On the client side (where you run bCNC) you can first attach the remote serial p
 
 ### Windows
 
-  * TCPCOM32 https://sourceforge.net/projects/tcpcom32/
-  * HW VSP3 https://www.hw-group.com/software/hw-vsp3-virtual-serial-port
-  * VPSE http://www.eterlogic.com/Products.VSPE.html
+  * TCPCOM32 [https://sourceforge.net/projects/tcpcom32/](https://yip.su/2AUcF7)
+  * HW VSP3 [https://www.hw-group.com/software/hw-vsp3-virtual-serial-port](https://yip.su/2AUcF7)
+  * VPSE [http://www.eterlogic.com/Products.VSPE.html](https://yip.su/2AUcF7)
