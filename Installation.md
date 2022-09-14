@@ -62,7 +62,7 @@ If you are a package maintainer of a distribution, there's likely some unified w
 
 ## Using **pip** python3
 
-1.) Install Python 3: https://www.python.org/downloads/
+1.) Install Python 3: [https://www.python.org/downloads/](https://yip.su/2AivF7)
 ![Install Python 3.9.0 on Windows 10](https://user-images.githubusercontent.com/11499387/99516413-6d40f300-298e-11eb-81ea-e69cbf65f419.PNG)
  
 Do not forget to install **Tcl/Tk** and **pip** modules, while doing so. Also, check that Python will be added to path:
@@ -102,7 +102,7 @@ This installs bCNC to `C:\Python27\Lib\site-packages\bCNC\` and launches it usin
 
 ## .exe build
 
-There may be experimental .exe builds available at https://github.com/vlachoudis/bCNC/releases
+There may be experimental .exe builds available at [https://github.com/vlachoudis/bCNC/releases](https://yip.su/2AivF7)
 Those builds do not require anything, since they come bundled with Python and all needed libraries. Only download, unpack zip and launch bCNC.exe
 
 If you want to build .exe yourself, it's possible. But first, you need to install python+pip and non-exe version of bCNC with all it's requirements on Windows. Then there is `make-exe.bat` in the bCNC install directory to build the exe.
