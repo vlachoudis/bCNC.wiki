@@ -46,7 +46,9 @@ Nun sollte es so aussehn:
 
 ![](https://github.com/ltspicer/bcnc_wiki_images/blob/main/bcnc5.png)
 
-Unten bei «**Ändern**» & «**Antasten**» die Maschinenkoordinaten (**M-Pos**) eintragen, wohin die Maschine fahren soll, um das Werkzeug zu wechseln. Da sollte (zumindest bei «Ändern» ) Z weit oben sein.
+Unten bei «**Ändern**» & «**Antasten**» die Maschinenkoordinaten (**M-Pos**) eintragen, wohin die Maschine fahren soll, um das Werkzeug zu wechseln.
+«**Abfragen**» übernimmt die aktuellen Koordinaten.
+Da sollte (zumindest bei «Ändern» ) Z weit oben sein.
 Es empfiehlt sich, die **Antast-Position** leicht **ausserhalb** (1mm) des **PCBs** zu setzen.
 Weil sonst beim Wiederaufsetzen des G-Code Programms (zBsp wenn Fräser kaputt gegangen ist) das Antasten in einem isolierten Bereich des PCBs stattfinden könnte, was einen Crash zur Folge hätte.
 Das sollte man auch im G-Code so vorsehn.
@@ -257,8 +259,8 @@ Viel Spass beim PCB Fräsen
 
 Hier das pdf von dieser Anleitung: [bcnc_autoleveling_anleitung.pdf](https://www.xup.in/dl,20411238/bcnc_autoleveling_anleitung.pdf/)
 
-V2.1
+V2.2
 
-29. Juli 2022
+26. November 2022
 
 Daniel Luginbühl (spicer www.ltspiceusers.ch)
