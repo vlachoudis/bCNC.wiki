@@ -42,7 +42,7 @@ Nun sollte es so aussehn:
 
 
 
-12.	Unter Tab «Antasten/Werkzeug» habe ich folgende Einstellungen:
+12.	Unter Tab «**Antasten/Werkzeug**» habe ich folgende Einstellungen:
 
 ![](https://github.com/ltspicer/bcnc_wiki_images/blob/main/bcnc5.png)
 
