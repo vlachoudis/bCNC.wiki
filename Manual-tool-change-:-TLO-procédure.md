@@ -73,3 +73,5 @@ On the machine, the gauge plane is materialized by the spindle nose.
 The procedure described is permanent as long as the bed of the machine is not modified or the measurement sensor is not replaced.
 
 [Calibration procedure](https://youtu.be/Jk0hZwJMfGI)
+
+Note: see thread #1775
