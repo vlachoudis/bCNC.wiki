@@ -74,4 +74,4 @@ The procedure described is permanent as long as the bed of the machine is not mo
 
 [Calibration procedure](https://youtu.be/Jk0hZwJMfGI)
 
-Note: see thread #1775
+Note: see thread #1775 #1827
