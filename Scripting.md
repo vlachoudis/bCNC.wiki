@@ -26,3 +26,7 @@ Now you can ask user to enter values during g-code execution via popup:
 Or via commandline:
 
 ![](https://user-images.githubusercontent.com/276504/61949059-e6525500-afa9-11e9-90c1-61414ab27b08.png)
+
+## User Buttons
+
+User configurable buttons in the Control tab can also have scripting.  When using buttons be sure to prefix anything that starts with with the **%** symbol with two **%%** symbols.
