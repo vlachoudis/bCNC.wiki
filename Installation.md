@@ -5,17 +5,15 @@ https://packaging.python.org/tutorials/installing-packages/
 
 # General approach to install bCNC on any system
 
-Only the last version of Python 2 is supported (2.7) and will be referred to as python2
-
-For Python 3, you need python3.**x**, where **x** should be >= 6 and will be referred to as python3
+Only python 3 is supported, you need python3.**x**, where **x** should be >= 6 and will be referred to as python3
 (lesser versions may work, but aren't tested/supported)
 
 ## From PyPI
 For both Python versions, you need **tkinter** support and working **pip**. Then, you can use `pip install bCNC` to install bCNC and all of it's dependencies (except for **tkinter**, which has to be installed/compiled as an integral part of **python**). After that, bCNC can be launched using `python -m bCNC` command.
 
-Note that if you have both python2 and python3 installed, you may need to use `python2` and/or `pip2` binaries, rather than just `python` and/or `pip`, to make sure that the correct version of python is used. The same may apply if using python3 on a system with python2 i.e. use `python3` and/or `pip3`. Also, if you read about installing packages (you certainly should have) you should also know that 2/3 could be 2.**x**/3.**x** or whatever was setup in your system.
+Note that if you have both python2 and python3 installed, you may need to use `python3` and/or `pip3` binaries, rather than just `python` and/or `pip`, to make sure that the correct version of python is used.
 
-**Update**: bCNC supports python2 and now python3. However, python2 was deprecated in 2020 (still supported, for now) and more modules are dropping python2 support (will likely to be phased out soon). Also, note that python3 dropped support for Windows XP and Windows 7 in python3.5 (users using those versions, YMMV)
+**Update**: bCNC supports python3. Also, note that python3 dropped support for Windows XP and Windows 7 in python3.5 (users using those versions, YMMV)
 
 If you don't have **pip** binary for the correct **python** version in your **PATH**, you can launch it by calling `python -m pip`, rather than just `pip`.
 
@@ -85,24 +83,9 @@ Press **Windows+R** to open **Run** box. Type **cmd** and then click **OK** to o
 bCNC is loaded and Windows Defender may popup, Happy CNC milling!
 ![Windows Defender](https://user-images.githubusercontent.com/11499387/99518672-31f3f380-2991-11eb-80ec-2d3e3bb6e97b.PNG)
 
-
-## Using **pip** Python 2
-
-1.) Install python 2: [https://www.python.org/downloads/](https://yip.su/2AivF7)
-
-Do not forget to install **Tcl/Tk** and **pip** modules while doing so. Also, check that Python will be added to path:
-
-![](https://user-images.githubusercontent.com/276504/48850922-09d55800-edaa-11e8-8311-93834719729b.png)
-
-2.) Open commandline and install bCNC using **pip**:
-
-![](https://user-images.githubusercontent.com/276504/48851023-515be400-edaa-11e8-83c1-eb7305b4a51d.png)
-
-This installs bCNC to `C:\Python27\Lib\site-packages\bCNC\` and launches it using `python -m bCNC`
-
 ## .exe build
 
-There may be experimental .exe builds available at [https://github.com/vlachoudis/bCNC/releases](https://yip.su/2AivF7)
+There may be OUTDATED experimental .exe builds available at [https://github.com/vlachoudis/bCNC/releases](https://yip.su/2AivF7)
 Those builds do not require anything, since they come bundled with Python and all needed libraries. Only download, unpack zip and launch bCNC.exe
 
 If you want to build .exe yourself, it's possible. But first, you need to install python+pip and non-exe version of bCNC with all it's requirements on Windows. Then there is `make-exe.bat` in the bCNC install directory to build the exe.
@@ -122,7 +105,7 @@ If you are going to report bugs in .exe version of bCNC,
 please check first if that bug occurs even when running directly in python (without .exe build).
 
 ## Windows support table
-Since python2 support is slowly being dropped by bCNC and/or it's submodules, the following table may need updating.
+Since python3 no longer supports old windows versions, the following table may need updating.
  
 | OS| Python | Notes |
 |:-------------:|----|----|
@@ -220,7 +203,7 @@ Type=Application
 Name=bCNC
 Comment=The CNC interface
 NoDisplay=false
-Exec=python -m bCNC --fullscreen  # python /python2 /python3
+Exec=python -m bCNC --fullscreen  # python /python3
 NotShowIn=GNOME;KDE;XFCE;
 ```
 Note that the pi must have autologin enabled for this to automatically show on the boot-screen.
